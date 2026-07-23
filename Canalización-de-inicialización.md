@@ -1,132 +1,132 @@
-# UPDATE:
-**I will not be updating this anymore. There are too many changes to track. I will instead write a script to retrieve functions based on init level, but thats about it.**
+# 🔄 ACTUALIZACIÓN:
+> [!WARNING]
+> **El equipo de desarrollo oficial no actualizará más esta lista debido a la gran cantidad de cambios en el código.**
 
-This page will be explanation of all the init levels we use in MAS, which should act as a helpful timeline of startup events.
-**NOTE:** While we previously listed functions/vars/constants/imports, we will no longer list those. Every `init` event will continue to be listed, but only summary information will be given instead of specifics. (If applicable)
+Esta página explica todos los niveles de inicialización (*init levels*) utilizados en MAS, sirviendo como una línea de tiempo para los eventos de inicio. ⏱️
+> [!NOTE]
+> Aunque anteriormente se listaban todas las funciones, variables y constantes de forma detallada, ahora solo se incluye información resumida de cada evento de inicialización.
 
-Init levels go from -999 -> 999. It is possible to use levels lower or higher than the limits, but renpy advises not to.
-Python early is even before -999, and happens before `persistent` is loaded.
+Los niveles de inicialización van desde -999 hasta 999. Es posible usar niveles inferiores o superiores, pero Ren'Py aconseja no hacerlo.
+La inicialización de Python temprana (*early*) ocurre incluso antes de -999, y antes de que se cargue la variable `persistent`.
 
-In general:
-1. `Event` framework created in early.
-2. Logging can be done after -990. Data verification functions can be used after -990.
-3. `persistent`s are backed up at -900. `persistent`s are also cleaned of useless data.
-4. Time travel is detected at -890.
-5. Data migration can happen at -897.
-6. Data verification occurs at -895.
-7. Bad update files from a failed update are cleaned at -894.
-8. DelayedActions can be built after -880.
-9. Pre-adding DelayedActions can happen after -880.
-10. DelayedAction creation functions need to be defined before -875
-11. Historical data saving happens at -800.
-12. The lock db can be used after -500.
-13. Docking Station can be used after -45.
-14. Affection's numerical value can be loaded after -10.
-15. Monika images can be built after -5.
-16. Databases are mapped to codes and yearsets are cleaned at 4.
-17. All topics are created at 5.
-18. EV functions can be used after 6.
-19. Update migration mapping is setup at 9.
-20. Update scripts run at 10.
-21. Affection functions can be used after 20.
-22. JSON-based sprites are loaded at 190.
-23. Selectable data is loaded from persistent at 200.
-24. Images are built at 500.
-25. Overlays can be hidden/shown/enabled/disabled after 501.
-26. Piano JSONS are loaded at 800.
-27. DelayedAction runtime map is loaded at 994.
-28. Init-stage DelayedActions are run at 995.
-29. Late update scripts are run at 999.
+En general:
+1. El framework de eventos (`Event`) se crea en early.
+2. El registro (logging) se puede realizar después de -990. Las funciones de verificación de datos se pueden usar después de -990.
+3. Las copias de seguridad de `persistent` se realizan en -900, limpiando además los datos obsoletos.
+4. La manipulación del reloj del sistema (Time travel) se detecta en -890.
+5. La migración de datos de guardado se realiza en -897.
+6. La verificación de consistencia de datos ocurre en -895.
+7. Los archivos residuales de actualizaciones fallidas se limpian en -894.
+8. Los DelayedActions se pueden construir después de -880.
+9. La pre-adición de DelayedActions ocurre después de -880.
+10. Las funciones constructoras de DelayedAction deben definirse antes de -875.
+11. El guardado de datos históricos se realiza en -800.
+12. La base de datos de bloqueos se puede usar después de -500.
+13. El sistema Docking Station (para llevar de viaje a Monika) se puede usar después de -45.
+14. El valor numérico de afecto se puede cargar después de -10.
+15. Las imágenes de los sprites de Monika se pueden construir después de -5.
+16. Las bases de datos se mapean a códigos y los conjuntos de años se limpian en 4.
+17. Todos los temas de diálogo (topics) se crean en el nivel 5.
+18. Las funciones de eventos (EV) se pueden usar después de 6.
+19. El mapeo de migración de actualizaciones se configura en 9.
+20. Los scripts de actualización del mod se ejecutan en 10.
+21. Las funciones de afecto se pueden usar después de 20.
+22. Los sprites basados en JSON se cargan en 190.
+23. Los datos de elementos seleccionables se cargan de persistent en 200.
+24. Las imágenes finales del juego se construyen en 500.
+25. Las superposiciones (overlays) se pueden ocultar, mostrar, habilitar o deshabilitar después de 501.
+26. Las canciones de piano en formato JSON se cargan en 800.
+27. El mapa en tiempo de ejecución de DelayedAction se carga en 994.
+28. Los DelayedActions de la etapa init se ejecutan en 995.
+29. Los scripts de actualización tardía se ejecutan en el nivel 999.
 
+# 📂 ENLACES RÁPIDOS
 
-# QUICKLINKS
+## Niveles
 
-## levels
+* [early](#early)
+* [-999](#-999)
+* [-990](#-990)
+* [-985](#-985)
+* [-950](#-950)
+* [-900](#-900)
+* [-897](#-897)
+* [-895](#-895)
+* [-894](#-894)
+* [-890](#-890)
+* [-880](#-880)
+* [-875](#-875)
+* [-876](#-876)
+* [-860](#-860)
+* [-850](#-850)
+* [-816](#-816)
+* [-815](#-815)
+* [-810](#-810)
+* [-800](#-800)
+* [-750](#-750)
+* [-600](#-600)
+* [-500](#-500)
+* [-150](#-150)
+* [-101](#-101)
+* [-100](#-100)
+* [-45](#-45)
+* [-21](#-21)
+* [-20](#-20)
+* [-11](#-11)
+* [-10](#-10)
+* [-9](#-9)
+* [-5](#-5)
+* [-4](#-4)
+* [-3](#-3)
+* [-2](#-2)
+* [-1](#-1)
+* [0](#0)
+* [1](#1)
+* [2](#2)
+* [4](#4)
+* [5](#5)
+* [9](#9)
+* [10](#10)
+* [11](#11)
+* [15](#15)
+* [20](#20)
+* [21](#21)
+* [100](#100)
+* [189](#189)
+* [190](#190)
+* [200](#200)
+* [205](#205)
+* [500](#500)
+* [501](#501)
+* [790](#790)
+* [800](#800)
+* [810](#810)
+* [899](#899)
+* [900](#900)
+* [970](#970)
+* [994](#994)
+* [995](#995)
+* [999](#999)
 
-* [early](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#early)
-* [-999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-999)
-* [-990](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-990)
-* [-985](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-985)
-* [-950](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-950)
-* [-900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-900)
-* [-897](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-897)
-* [-895](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-895)
-* [-894](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-894)
-* [-890](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-890)
-* [-880](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-880)
-* [-875](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-875)
-* [-876](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-876)
-* [-860](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-860)
-* [-850](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-850)
-* [-816](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-816)
-* [-815](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-815)
-* [-810](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-810)
-* [-800](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-800)
-* [-750](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-750)
-* [-600](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-600)
-* [-500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-500)
-* [-150](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-150)
-* [-101](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-101)
-* [-100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-100)
-* [-45](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-45)
-* [-21](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-21)
-* [-20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-20)
-* [-11](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-11)
-* [-10](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-10)
-* [-9](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-9)
-* [-5](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-5)
-* [-4](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-4)
-* [-3](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-3)
-* [-2](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-2)
-* [-1](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-1)
-* [0](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#0)
-* [1](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#1)
-* [2](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#2)
-* [4](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#4)
-* [5](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#5)
-* [9](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#9)
-* [10](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#10)
-* [11](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#11)
-* [15](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#15)
-* [20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#20)
-* [21](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#21)
-* [100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#100)
-* [189](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#189)
-* [190](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#190)
-* [200](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#200)
-* [205](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#205)
-* [500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#500)
-* [501](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#501)
-* [790](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#790)
-* [800](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#800)
-* [810](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#810)
-* [899](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#899)
-* [900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#900)
-* [970](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#970)
-* [994](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#994)
-* [995](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#995)
-* [999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#999)
-
----
-Now for the actual init levels.
+Ahora, los niveles de inicialización reales:
 
 # early
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
 The `Event`, `MASButtonDisplayable`, `MASQuipList` and `MASMailbox` classes are defined here.
-Also basically the Event framework.
+También incluye la estructura básica del framework Event.
 
-### imports
+### 📥 Importaciones
 * `singleton`
 * `datetime`
 
-### constants
+### 🏷️ Constantes
 * `MAS_MONIKA_Z` - zorder for monika display
 * `MAS_BACKGROUND_Z` - zorder for bg display
 * `EV_ACT*` - EV action constants + list of those constants
 
-### classes
+### 🧩 Clases
 * `Event` - core class that represents basically every topic
 * `MASButtonDisplayable` - core displayable that can act as a button in custom displayables
 * `MASQuipList` - quip manager class for easy quip management. Not used often, but can do random label launching nicely
@@ -137,46 +137,45 @@ Also basically the Event framework.
 * `MASInteractable` - base class for all interactble displayables that use clickzones
 
 ## `mas_ev_data_ver` (event-handler)
-Declares all verification functions
+Declara todas las funciones de verificación.
 
-### imports
+### 📥 Importaciones
 * `__builtin__`
 * `datetime`
 
 ## global (event-handler)
-Flowcheck (FC) constants are defined here
+Las constantes de Flowcheck (FC) se definen aquí.
 
-### constants
+### 🏷️ Constantes
 * `MAS_FC_*` - flowcheck constants and list of them for DelayedAction framework
 
 ## global (zz_backup)
-Does persistent checks and disables backup system if necessary.
+Realiza comprobaciones de persistent y desactiva el sistema de copias de seguridad si es necesario.
 
 # -999
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
 sets `not_finite_loop` checking to 120 seconds instead of 60.
-Also creates the log folder if it doesn't exist.
+También crea la carpeta log si no existe.
 
-### imports
+### 📥 Importaciones
 * `os`
 
 ## `_mas_dm_dm` (`zz_dm`)
-Contains all functions as well as the current data version for data migrations.
-All data migration functions should be here.
+Contiene todas las funciones así como la versión de datos actual para las migraciones de datos.
+Todas las funciones de migración de datos se ubican aquí.
 
-### imports
+### 📥 Importaciones
 * `store`
 
-
 # -990
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_utils` (definitions)
-Core utility functions are defined here
+Las funciones de utilidad principales se definen aquí.
 
-### imports
+### 📥 Importaciones
 * `store`
 * `os`
 * `stat`
@@ -188,25 +187,25 @@ Core utility functions are defined here
 * `expanduser` from `os.path`
 * `LogFile` from `renpy.log`
 
-### functions
-* `clean_gui_text` - cleans gui text by removing key symbols
-* `copyfile` - copies files from one location to another 
-* `getMASLog` - gets the appropriate log file to use for logging
-* `logrotate` - does a log rotation for a given log
+### ⚙️ Funciones
+* `clean_gui_text` - limpia el texto de la interfaz eliminando símbolos clave
+* `copyfile` - copia archivos de una ubicación a otra 
+* `getMASLog` - obtiene el archivo de registro apropiado para escribir logs
+* `logrotate` - realiza la rotación de registros para un log dado
 * `pdget` - Protected Dict GET. gets an item from a dict with protections for Nones and such
-* `trydel` - attempts to delete a file at a path
-* `tryparsedt` - attempts to parse a string into a datetime
-* `tryparseint` - attempts to parse a value into an int
-* `trywrite` - attempts to write a file
+* `trydel` - intenta eliminar un archivo en una ruta
+* `tryparsedt` - intenta parsear una cadena a un objeto datetime
+* `tryparseint` - intenta parsear un valor a entero
+* `trywrite` - intenta escribir un archivo
 * `writelog` - writes messages to mas log
 
 # -985
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
 Various important global functions
 
-### functions
+### ⚙️ Funciones
 * `mas_getAbsenceLength` - gets time difference between current session start and the last session end. always returns a `datetime.timedelta`
 * `mas_getCurrSeshStart` - gets the current session start. always returns a `datetime.datetime`
 * `mas_getFirstSesh` - gets the first session datetime. always returns a `datetime.datetime`
@@ -216,21 +215,21 @@ Various important global functions
 * `mas_TTDetected` - checks if time travel was detected 
 
 # -950
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_ev_data_ver` (event-handler)
 Declares curried verify objects
 
-### imports
+### 📥 Importaciones
 * `store`
 
 # -900
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_affection` (script-affection)
 Affection constants and core functions
 
-### constants
+### 🏷️ Constantes
 * `BROKEN` - broken aff state
 * `DISTRESSED` - distressed aff state
 * `UPSET` - upset aff state
@@ -251,61 +250,61 @@ Deletes christmas.rpy and rpyc.
 ## global (zz_backup)
 Runs the `persistent` backup system. All code here is not intended for runtime usage.
 
-### imports
+### 📥 Importaciones
 * os
 * mas_utils
 
 ## `mas_ics` (`zz_dockingstation`)
 Initializes image checksums and file maps for decoding images at runtime
 
-### imports
+### 📥 Importaciones
 * `os`
 
 # -897
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (`zz_dm`)
 Data migration that happens after backup. Data versions should be set 
 
 # -895
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_ev_data_ver` (event-handler)
 Verifies persistent event data
 
 # -894
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `global` (`updater`)
 cleans bad update files
 
 # -890
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_globals` (`script-ch30`)
 time travel is detected
 
-### imports
+### 📥 Importaciones
 * `datetime`
 * `store`
 
-### vars
+### 💾 Variables
 * `tt_detected` - True if time travel was detected. This is limited to checking if we went back in time.
 
 # -880
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `global` (`event-handler`)
 Sets up the `MASDelayedAction` framework core.
 
-### vars
+### 💾 Variables
 * `persistent._mas_delayed_action_list` - static list of `MASDelayedAction` ids. initialized if None
 * `mas_delayed_action_map` - runtime map of `MASDelayedActions`
 
-### classes
+### 🧩 Clases
 * `MASDelayedAction` - class used for the DelayedAction framework
 
-### functions
+### ⚙️ Funciones
 * `mas_removeDelayedAction` - functions used for removing/dequeing DelayedActions
 * `mas_runDelayedAction` - attempts to run DelayedActions
 * `mas_addDelayedAction` - functions used for adding/queueing DelayedActions
@@ -313,15 +312,15 @@ Sets up the `MASDelayedAction` framework core.
 ## `mas_delact` (`event-handler`)
 Declares a special function for adding `MASDelayedAction` ids early in the pipeline.
 
-### imports
+### 📥 Importaciones
 * `store`
 
-### functions
+### ⚙️ Funciones
 * `_MDA_safeadd` - special function for early adding of `MASDelayedAction`. Normal users should use the approved add/remove functions instead of this.
 * `_MDA_saferm` - special function for early removing of `MASDelayedAction`. Normal users should use the approved add/remove functions instead of this.
 
 # -876
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 In general, all `MASDelayedAction` constructor functions are built here.
 
@@ -338,44 +337,44 @@ Contains `MASDelayedAction` constructor functions for the islands event
 Contains `MASDelayedAction` constructor functions for the bday events. Also contains the action callables for those `MASDelayedActions`.
 
 # -875
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_delact` (`event-handler`)
 Contains a map mapping `MASDelayedAction` creation functions to IDs.
 Because of this, all `MASDelayedAction` creation functions need to be created before this init level.
 
-### imports
+### 📥 Importaciones
 * `datetime`
 
 # -860
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_history` (`zz_history`)
 Declares main history saver functions and constants, as well as some `persistents`
 
-### imports
+### 📥 Importaciones
 * `store`
 * `datetime`
 
-### constants
+### 🏷️ Constantes
 * `L_FOUND` - found data in the archives
 * `L_NO_YEAR` - did not find year in the archives
 * `L_NO_KEY` - did not find key in the archives
 
-### functions
+### ⚙️ Funciones
 * `addMHS` - adds a `MASHistorySaver` object to the database.
 * `getMHS` - retrieves a `MASHistorySaver` object based on ID
 
 # -850
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `global` (`zz_history`)
 Declares public history saver functions and the main class
 
-### classes
+### 🧩 Clases
 * `MASHistorySaver` - history saving object that automates data migration as well as other things
 
-### functions
+### ⚙️ Funciones
 * `mas_HistLookup` - looks up data in the archives
 * `mas_HistLookup_k` - key-centric version of `mas_HistLookup`
 * `mas_HistLookup_ot` - looks up data in the archives, over multiple years
@@ -385,12 +384,12 @@ Declares public history saver functions and the main class
 * `mas_HistVerify_k` - key-centric version of `mas_HistVerify`
 
 # -816
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 `MASDelayedAction` callbacks can be defined here, but it's better to define them closer to where they are needed.
 
 # -815
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_history` (script-holidays)
 Where programming points for `MASHistorySaver` objects for holidays are defined.
@@ -398,11 +397,11 @@ Where programming points for `MASHistorySaver` objects for holidays are defined.
 ## `mas_history` (`zz_history`)
 Where programming points for `MASHistorySaver` objects can be defined.
 
-### imports
+### 📥 Importaciones
 * `_MDA_safeadd, _MDA_saferm` from `mas_delact`
 
 # -810
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 Most `MASHistorySaver` objects are created here.
 
@@ -413,40 +412,38 @@ Creates the `MASHistorySaver` object for o31, d25, nye, player bday, f14
 Creates the `MASHistorySaver` object for player model variables and bday.
 
 # -800
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_history` (`zz_history`)
 Runs the `MASHistorySaver` algorithm.
 
 # -750
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_threading` (`zz_threading`)
 Declares the `MASAsyncWrapper` class
 
-### imports
+### 📥 Importaciones
 * `threading`
 
-### classes
+### 🧩 Clases
 * `MASAsyncWrapper` - class that does nicely abstracted multithreading / async functions
 
 # -600
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
-
-
+[volver arriba ⬆️](#quicklinks)
 
 ## mas_delact (event-handler)
 
-### imports
+### 📥 Importaciones
 * store
 
 # -500
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (event-handler)
 Initializes the LOCK DB portion of the `Event` framework.
 
-### vars
+### 💾 Variables
 * `mas_init_lockdb_template` - lockdb template (designed to be modified when adding properties)
 * `persistent._mas_event_init_lockdb` - actual database for lock data. Initialized if None
 * `persistent._mas_event_init_lockdb_template` - stored lockdb template (used to check if properties have been added to the Event framework)
@@ -455,37 +452,37 @@ Initializes the LOCK DB portion of the `Event` framework.
 ## `mas_dockstat` (`zz_dockingstation`)
 initializes key dockstat constants
 
-### constants
+### 🏷️ Constantes
 * `blocksize` - irl blocksize we should be using for any file I/O
 * `b64_blocksize` - irl blocksize we should be using for file I/O with base64 encoded files
 * `MAS_PKG_*` - monika status constants
 * `MAS_SBD_*` - monika surprise party constants
 
 # -150
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_selspr` (`zz_selector`)
 Selector rules should be defined here
 
 # -101
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites` (`sprite-chart`)
 `ACSTemplate`s are defined here
 
 # -100
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_utils` (definitions)
 Initializes utility functions, mainly ones not needed super early
 
-### imports
+### 📥 Importaciones
 * `datetime`
 * `ctypes`
 * `random`
 * `cStringIO.StringIO`
 
-### functions
+### ⚙️ Funciones
 * `add_years` - date adjusting function
 * `add_months` - date adjusting function
 * `am3` - takes a datetime object and returns it with time set to 3am
@@ -497,52 +494,52 @@ Initializes utility functions, mainly ones not needed super early
 * `tryparsefloat` - attempts parsing a value into a float
 
 ## global (splash)
-checks if the DDLC archives are in the game folder.
+verifica si los archivos de DDLC están en la carpeta game.
 
 ## `mas_selspr` (`zz_selector`)
-sets up prompt map
+configura el mapa de indicaciones (prompts)
 
-### imports
+### 📥 Importaciones
 * `store`
 * `mas_utils`
 
-### functions
+### ⚙️ Funciones
 * `get_prompt` - gets prompt for a selector topic via key
 * `in_prompt_map` - checks if a prompt selector exists for a key
 * `set_propmt` - sets prompt for a selector topic via key
 
 # -45
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (zz_dockingstation)
-Initializes the DockingStation framework.
+Inicializa el framework DockingStation.
 
-### imports
+### 📥 Importaciones
 * `os`
 
-### vars
+### 💾 Variables
 * `mas_docking_station` - instance of `MASDockingStation`, centered around the characters folder
 
-### classes
+### 🧩 Clases
 * `MASDockingStation` - class designed for easy base64 file i/o + checksums. (think giving files and taking monika out)
 
 # -21
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites_json` (`zz_sprites_json`)
-Defines key constants and maps for JSON-based sprites
+Define constantes clave y mapas para sprites basados en JSON.
 
 # -20
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_background` (`zz_backgrounds`)
 declares key `MASBackground` loading/saving functions. 
 **NOTE:** `MASBackground` is foolishly declared later in the pipline so do not call anything in here until after `-10`.
 
 ## `global` (`zz_selector`)
-Declares selectable classes.
+Declara las clases seleccionables. -> Declara las clases seleccionables.
 
-### classes
+### 🧩 Clases
 * `MASSelectableAccessory` - Selectable class for accessories
 * `MASSelectableHair` - Selectable class for hair
 * `MASSelectableClothes` - Selectable class for clothes
@@ -550,37 +547,37 @@ Declares selectable classes.
 ## `mas_weather` (`zz_weather`)
 Important weather data + weather programming points
 
-### imports
+### 📥 Importaciones
 * `random`
 * `datetime`
 * `store`
 
-### constants
+### 🏷️ Constantes
 * `WEATHER_MAP` - database of weather objects
 
-### functions
+### ⚙️ Funciones
 * `loadMWData` - loads weather data from persistent
 * `saveMWData` - saves weather data to persistentnt
 * `unlockedWeathers` - returns number of unlocked weather items
 * `weatherProgress` - changes weather for progressive weather if appropriate
 
 # -11
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_o31_event` (`script-holidays`)
 Sets up the o31 event vars and image decoder
 
-### imports
+### 📥 Importaciones
 * `store`
 * `mas_dockstat`
 * `mas_ics`
 
-### vars
+### 💾 Variables
 * `o31_cg_station` - MASDockingStation instance centered around the o31 cg folder
 * `o31_cg_decoded` - True if we decoded the cg, False otherwise
 * `mas_return_from_tt` - True if we just returned from the Trick/Treat farewell
 
-### functions
+### ⚙️ Funciones
 * `decodeImage` - decodes a specific cg image
 * `removeImages` - removes all cg images
 * `isMonikaInCostume` - True if monika is in costume, False otherwise
@@ -590,51 +587,51 @@ Sets up the o31 event vars and image decoder
 ## global (script-holidays)
 1 function
 
-### functions
+### ⚙️ Funciones
 * `mas_player_bday_curr` - sets date of current year bday, accounting for leap year
 
 ## `mas_player_bday_event` (script-holidays)
 Image functions
 
-### functions
+### ⚙️ Funciones
 * `show_player_bday_Visuals` - shows player bday visuals
 * `hide_player_bday_Visuals` - hides player bday visuals
 
 ## `mas_island_event` (`script-islands-event`)
 Sets up the island event image decoder function
 
-### imports
+### 📥 Importaciones
 * `store`
 * `mas_dockstat`
 * `mas_ics`
 
-### vars
+### 💾 Variables
 * `islands_station` - MASDockingStation instance centered around the islands folder
 
-### functions
+### ⚙️ Funciones
 * `decodeImages` - decodes island images
 * `removeImages` - removes island images
 
 ## `mas_dockstat` (`zz_dockingstation`)
 sets up image decoder functions
 
-### imports
+### 📥 Importaciones
 * `mas_utils`
 
-### functions
+### ⚙️ Funciones
 * `decodeImages` - generic image decoder
 * `removeImages` - generic image remover
 
 ## `mas_filereacts` (`zz_reactions`)
 Sets up the file reactions framework
 
-### imports
+### 📥 Importaciones
 * `store`
 * `mas_utils`
 * `datetime`
 * `random`
 
-### vars
+### 💾 Variables
 * `filereact_db` - File reaction `Event` database
 * `filereact_map` - mapping filenames to file reaction events.
 * `foundreact_map` - volitaile map containing reactable filenames to on disk filenames.
@@ -642,11 +639,11 @@ Sets up the file reactions framework
 * `connectors` - `MASQuipList` of connectors for file reactions
 * `gift_connectors` - `MASQuipList` of gift connectors for file reactions
 
-### functions
+### ⚙️ Funciones
 * `addReaction` - adds a file reaction (this is internalized, there is a global variant)
 
 # -10
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 All Date-related functions should be init'd here. Please move them here if not already done so.
 
@@ -659,7 +656,7 @@ Apology database is initialized here
 ## global (script-ch30)
 Initializtion of `mas_idle_mailbox` (the idle mailbox)
 
-### vars
+### 💾 Variables
 * `mas_idle_mailbox` - the idle mailbox
 
 ## `mas_fun_facts` (`script-fun-facts`)
@@ -668,7 +665,7 @@ fun-fact database and types
 ## global (script-holidays)
 Date checking functions for holidays
 
-### functions
+### ⚙️ Funciones
 * `mas_isO31` - determines if the given date is o31
 * `mas_isD25` - determines if given date is d25
 * `mas_isD25Eve` - determines if given date is d25 eve
@@ -686,7 +683,7 @@ Date checking functions for holidays
 ## global (script-islands-event)
 Decodes images.
 
-### vars
+### 💾 Variables
 * mas_cannot_decode_images - True if we failed to decode the images, False otherwise
 
 ## `mas_songs` (`script-songs`)
@@ -695,7 +692,7 @@ song database defined hre
 ## global (updates)
 sets up some flags used by the updater. these things are mostly legacy for updating from super old versions.
 
-### vars
+### 💾 Variables
 * found_monik_ani - True means `persistent`.monika_anniversary is set. super old
 * no_topics_list - True means we dont have the old random topics list. not really important anymore.
 
@@ -705,16 +702,16 @@ Defines the `MASBackground` class
 ## mas_calendar (zz_calendar)
 calendar constants
 
-### constants
+### 🏷️ Constantes
 * CAL_TYPE_* - calendar Event types
 
 ## mas_hotkeys (zz_hotkeys)
 state vars for enabling certain functions
 
-### vars
+### 💾 Variables
 * allow_dismiss - True enables dismissing, False disables
 
-### functions
+### ⚙️ Funciones
 * allowdismiss - returns state of allow_dismiss
 
 ## `mas_interactions` (`zz_interactions`)
@@ -727,28 +724,28 @@ Also generic selector dialgoue
 ## global (zz_transforms)
 only one thing. the image existence checker
 
-### functions
+### ⚙️ Funciones
 * getCharacterImage - retrieves the Displayable of a character + expression
 
 ## `mas_windowreacts` (`zz_windowreacts`)
 initial vars and database
 
-### vars
+### 💾 Variables
 * `can_show_notifs` - True if we can show notifs, False if we cannot
 
 # -9
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (`zz_interactions`)
 `MASBoopInteractable` defined here, but unused.
 
 # -5 
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites` (`sprite-chart`)
 Declares all the functions and constants used for DynamicDisplayable creation
 
-### constants
+### 🏷️ Constantes
 **NOTE:** There are lots of constants here. Only including the ones that might need to be changed often.
 * `POSES` - list of non-leaning poses
 * `L_POSES` - list of leaning poses
@@ -758,10 +755,10 @@ Declares all the functions and constants used for DynamicDisplayable creation
 * `EXPROP_TOPIC_MAP` - maps an exprop to list of related topics
 * `ACSTYPE_TOPIC_MAP` - maps asc type to its selector topic
 
-### vars
+### 💾 Variables
 * `lean_acs_blacklist` - list of accessories that should disable leaning
 
-### functions
+### ⚙️ Funciones
 **NOTE:** there are lots of image generation functions here. Only including functions that might be used outside of here.
 * `init_acs` - initializes an accessory for later use. **required for all accessories**
 * `init_hair` - initalizes a hairstyle for later use. **required for all hairstyles**
@@ -776,58 +773,58 @@ Declares all the functions and constants used for DynamicDisplayable creation
 * `get_sprite` - returns sprite object given sprite name and sprite type
 
 # -4
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (zz_poemgame)
 initializes some poemgame classes and functions
 
-### classes
+### 🧩 Clases
 * MASPoemWord - version of PoemWord that includes Monika
 * MASPoemWordList - encapsulates MASPoemWords into a list
 
-### functions
+### ⚙️ Funciones
 * glitchWord - glitches the given text with odds for space / unicode. better to use giltchtext for fully glitched text.
 
 # -3
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## mas_piano_keys (zz_pianokeys)
 initializes lots of backing framework for the piano game + menus
 
-### imports
+### 📥 Importaciones
 * pygame
 * os
 
-### constants
+### 🏷️ Constantes
 **NOTE:** contains a huge amount of constants. None are really useful outside of piano. Only going to mention somewhat important ones here.
 * NOTE_SIZE - controls how many notes are played before we try matching when not in SONG_MODE
 
-### vars
+### 💾 Variables
 * log - log purely for piano keys. Dont use unless its piano related.
 * pnml_db - PianoNoteMatchList main database. Used to show what songs can be played
 * pnml_bk_db - PianoNoteMatchList backup database. Used for song matching in freestyle.
 
-### classes
+### 🧩 Clases
 * PianoNoteMatch - represents a note phrase + lyrics in piano
 * PianoNoteMatchList - represents a list of PianoNoteMatches (aka a song) in piano
 
-### functions
+### ⚙️ Funciones
 **NOTE:** contains a huge amount of functions needed for JSON converting. None are useful outside of piano.
 
 # -2
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_anni` (`script-anniversary`)
 Declares helper anniversary build functions
 **NOTE:** contains a pointer copy to `persistent`
 
-### imports
+### 📥 Importaciones
 * `evhand`
 * `mas_calendar`
 * `mas_utils`
 * `datetime`
 
-### functions
+### ⚙️ Funciones
 * `build_anni` - builds an anniversary date using the `first_session` datetime and the given advancers
 * `build_anni_end` - same as `build_anni`, except gets the ending datetime of an anniversary
 * `isAnni` - checks if the today is an anniversary, using the given milestone
@@ -845,7 +842,7 @@ Declares helper anniversary build functions
 ## mas_topics (script-topics)
 Initializes topic-related constants and helper functions
 
-### constants
+### 🏷️ Constantes
 * S_MOST_SEEN - percentage of seen topics. used in calculations for dividing topics into the seen groups. think of this as a percentage of the collection.
 * S_TOP_SEEN - percentage of seen topics considered to be the most often seen. used in calculations for dividing topics into seen groups. think of this as an upper percentile.
 * S_TOP_LIMIT - if the percentage of topics that fall under S_TOP_SEEN percentile is greater than this amount, then we use the S_MOST_SEEN percentage in dividing topics into seen groups.
@@ -856,11 +853,11 @@ Initializes topic-related constants and helper functions
 ## global (sprite-chart)
 Initializes MASMonika character object for hair/clothing/acs framework
 
-### imports
+### 📥 Importaciones
 * `math`
 * `namedtuple` (UNUSED)
 
-### classes
+### 🧩 Clases
 * `MASMonika` - represents Monika's clothes and hair and accessories
 * `MASPoseMap` - helper class for mapping poses to images.
 * `MASSpriteBase` - base class for all object-represented sprite sets
@@ -869,13 +866,13 @@ Initializes MASMonika character object for hair/clothing/acs framework
 * `MASHair` - class representation of a hairstyle
 * `MASClothes` - class representation of clothes
 
-### functions
+### ⚙️ Funciones
 * `mas_drawmonika` - drawing function used for DynamicDisplayables
 
 ## `mas_sprites` (sprite-chart)
 Programming points for sprites
 
-### imports
+### 📥 Importaciones
 * `store`
 
 ## `mas_background` (`zz_backgrounds`)
@@ -889,16 +886,16 @@ Everything here is suitable only for the poemgame, so not going to mention them 
 general-use progpoints
 
 # -1
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `_mas_root` (definitions)
 contains very powerful functions. not for the faint of heart
 
-### imports
+### 📥 Importaciones
 * `store`
 * `datetime`
 
-### functions
+### ⚙️ Funciones
 * `glitchtext` - copy of the existing glitchtext function. This was before I knew about `store`
 * `mangleFile` - mangles a file by messing with its bytes
 * `resetPlayerData` - resets `persistent` data. pretty dangerous
@@ -908,11 +905,11 @@ contains very powerful functions. not for the faint of heart
 basically 4 billion startup-related stuff. Mostly small things that dont go anywhere else.
 Also is where some base keymap stuff is set (not custom keymaps).
 
-### imports
+### 📥 Importaciones
 * `datetime`
 * `os`
 
-### functions
+### ⚙️ Funciones
 * `get_procs` - retreives list of running processes if on windows
 * `is_running` - checks if a process in the given list of process names is currently running
 * `is_file_present` - checks if a file is present
@@ -940,22 +937,22 @@ Also is where some base keymap stuff is set (not custom keymaps).
 ## evhand (`event-handler`)
 Event menu constants and key functions. also contains some `Event` databases
 
-### imports
+### 📥 Importaciones
 * `store`
 * `namedtuple`
 * `datetime`
 
-### constants
+### 🏷️ Constantes
 * `LAST_SEEN_DELTA` - time delta used for determining if a topic has been seen recently
 * `RESTART_BLKLST` - list of topics that should **NOT** be pushed to the event stack on a restart if they were interrupted.
 * `IDLE_WHITELIST` - list of labels that are allowed in idle
 
-### vars
+### 💾 Variables
 * `event_database` - `Event` database of main topics (random + pool)
 * `farewell_database` - `Event` database of farewells
 * `greeting_database` - `Event` database of greetings
 
-### functions
+### ⚙️ Funciones
 * `addIfNew` - adds items to a list of they are not in there already
 * `addYearsetBlacklist` - adds an event label to the yearset blacklist
 * `isYearsetBlacklisted` - checks if an event label is yearset blacklisted
@@ -966,15 +963,15 @@ Event menu constants and key functions. also contains some `Event` databases
 ## global (event-rules)
 Initialzes static classes used for creating rule tuples for `Event`s
 
-### imports
+### 📥 Importaciones
 * `datetime`
 * `mas_utils`
 
-### constants
+### 🏷️ Constantes
 * `EV_RULE_...` - rule type identifiers for the rule dicts in Event objects
 * `EV_NUM_...` - numerical repeat rule constants + list of them
 
-### classes
+### 🧩 Clases
 * `MASNumericalRepeatRule` - creates / modifies / checks numerical repeat rules. aka repeat every x days/weeks/months/year
 * `MASSelectiveRepeatRule` - creates / modifies / checks selective repeat rules. aka repeat when today matches this date/time criteria
 * `MASGreetingRule` - creates / modifies / checks greeting rules. These are for deciding random chance of a greeting and/or should skip visuals
@@ -991,7 +988,7 @@ Contains some label constants for pong. Nothing here would be useful outside of 
 layout vars for the confirm quit popup, screens, and screen styles
 **NOTE:** screens and styles here are done via init_offset rules
 
-### vars
+### 💾 Variables
 * layout.QUIT_YES - message shown when user hits yes to the confirm quit popup
 * layout.QUIT_NO - message shown when user hits no to the confirm quit popup
 
@@ -1007,25 +1004,25 @@ layout vars for the confirm quit popup, screens, and screen styles
 * mas_background_timed_jump - screen used to do timed menus
 * mas_generic_restart - a very generic retart menu. forgot what this is for
 
-### classes
+### 🧩 Clases
 * PauseDisplayable - custom Displayable that acts as a much better pause
 
 ## mas_affection (script-affection)
 Audit log for the affection system.
 
-### imports
+### 📥 Importaciones
 * os
 * datetime
 * mas_utils
 * store
 
-### functions
+### ⚙️ Funciones
 * `audit` - function for affection change auditing
 
 ## `mas_globals` (`script-ch30`)
 Meant to initalize globals. not really used though.
 
-### vars
+### 💾 Variables
 * `dlg_workflow` - True if we are in the middle of dialogue, False otherwise
 * `show_vignette` - True if we should show the vignette mask everywhere, False means do not show
 * `show_lightning` - True if we should show lightning during idle, False means do not show
@@ -1043,35 +1040,35 @@ Meant to initalize globals. not really used though.
 ## mas_compliments (script-compliments)
 initializes compliment menu constants, the compliment database, and compliment quips
 
-### vars
+### 💾 Variables
 * compliment_database - `Event` database of compliments
 * thanking_quips - single line quips used to thank player for compliments
 
 ## mas_farewells (script-farewells)
 Sets up the farewell selection function
 
-### functions
+### ⚙️ Funciones
 * selectFarewell - selects the farewell to use. This does a bunch of algorithm stuff.
 
 ## `mas_greetings` (script-greetings)
 Sets up greeting types and the greeting selection function
 
-### imports
+### 📥 Importaciones
 * `store.mas_ev_data_ver` as `mas_edv`
 * `store`
 * `datetime`
 * `random`
 
-### constants
+### 🏷️ Constantes
 * `TYPE_...` - greeting type constants
 
-### functions
+### ⚙️ Funciones
 * `selectGreeting` - selects a greeting to use. This does a bunch of algorithm stuff
 
 ## global (script-introduction)
 Not sure why this is here.
 
-### imports
+### 📥 Importaciones
 * mas_affection
 
 ## global (`script-holidays`)
@@ -1080,25 +1077,25 @@ holiday functions
 ## mas_moods (script-moods)
 mood constants / database / functions
 
-### constants
+### 🏷️ Constantes
 * TYPE_* - mood types
 
-### vars
+### 💾 Variables
 * mood_db - `Event` database for moods
 
-### functions
+### ⚙️ Funciones
 * getMoodType - gets the mood type for a given mood label
 
 ## mas_ptod (script-python)
 Creates the console for python teaching
 
-### imports
+### 📥 Importaciones
 * mas_utils
 
-### constants
+### 🏷️ Constantes
 **NOTE:** all constants in here are purely for the console. No usage outside of this store.
 
-### functions
+### ⚙️ Funciones
 * clr_cn - short variation of clear console function
 * ex_cn - short variation of exit console function
 * rst_cn - short variation of restart console function
@@ -1115,21 +1112,21 @@ Creates the console for python teaching
 ## `mas_stories` (script-stories)
 story constants and database
 
-### imports
+### 📥 Importaciones
 * `store`
 
-### vars
+### 💾 Variables
 * `story_database` - `Event` database of stories
 
 ## `global` (`script-topics`)
 functions core to the topic selection algorithm. Also seeds random.
 
-### imports
+### 📥 Importaciones
 * `random`
 * `songs`
 * `evhand`
 
-### functions
+### ⚙️ Funciones
 * `remove_seen_labels` - removes labels that have already been seen from the given list
 * `mas_randomSelectAndRemove` - randomly selects an element from the given list and removes it from the list
 * `mas_randomSelectAndPush` - like `mas_randomSelectAndRemove`, but also pushes the event to the stack
@@ -1143,13 +1140,13 @@ functions core to the topic selection algorithm. Also seeds random.
 ## global (updater)
 Creates the custom displayable updater screen
 
-### classes
+### 🧩 Clases
 * MASUpdaterDisplayable - custom displayable that does better update checking than the stock update check screen
 
 ## global (updates_topics)
 one function
 
-### functions
+### ⚙️ Funciones
 * clearUpdateStructs - deletes update data to save space
 
 ## global (`zz_backgrounds`)
@@ -1158,24 +1155,24 @@ the default spaceroom is defined as a `MASBackground` here.
 ## global (zz_calendar)
 Initializes calendar displayable
 
-### imports
+### 📥 Importaciones
 * json
 
-### classes
+### 🧩 Clases
 * MASCalendar - displayable that allows for a selectable calendar or a viewing calendar
 
 ## mas_calendar (zz_calendar)
 Calendar database and functions for it
 
-### imports
+### 📥 Importaciones
 * datetime
 * json
 * renpy
 
-### vars
+### 💾 Variables
 * calendar_database - complicated dict of dicts for storing calendar events. See the code for more info.
 
-### functions
+### ⚙️ Funciones
 * genFriendlyDispDate - creates display friendly date/time from a datetime (its a bit more complicated than that though)
 * save/loadCalendarDatabase - saving and loading
 * addEvent* - functions for adding Events to the calendar
@@ -1186,31 +1183,31 @@ Calendar database and functions for it
 ## global (zz_graphicsmenu)
 creates the custom graphics menu displayable
 
-### classes
+### 🧩 Clases
 MASGraphicsMenu - custom displayable for changing the render
 
 ## `mas_hangman` (`zz_hangman`)
 initializes some hangman constants
 
-### imports
+### 📥 Importaciones
 * `store`
 * `copy`
 * `random`
 
-### constants
+### 🏷️ Constantes
 * `MONI_WORDS` - list of monika's words
 * `EASY_MODE` - constant for easy hangman mode
 * `NORM_MODE` - constant for normal hangman mode
 * `HARD_MODE` - constant for hard hangman mode
 
-### vars
+### 💾 Variables
 * `hm_words` - dict of current selectable words by difficulty
 * `all_hm_words` - dict of all hangman words by difficulty
 
 ## hkb_button (zz_hotkey_buttons)
 state vars for button enabling
 
-### vars
+### 💾 Variables
 * talk_enabled - True enables talk button, False disables
 * music_enabled - True enables music button, False disables
 * play_enabled - True enables play button, False disables
@@ -1219,7 +1216,7 @@ state vars for button enabling
 ## `mas_hotkeys` (`zz_hotkeys`)
 state vars for hotkey enabling
 
-### vars
+### 💾 Variables
 * `talk_enabled` - True enables talk hotkey, False disables
 * `music_enabled` - True enables music hotkey, False disables
 * `play_enabled` - True enables play hotkey, False disables
@@ -1231,24 +1228,24 @@ state vars for hotkey enabling
 ## songs (zz_music_selector)
 sets up music functions and the music menu
 
-### imports
+### 📥 Importaciones
 * os
 * mutagen.mp3
 * mutagen.oggopus
 * mutagen.oggvorbis
 
-### constants
+### 🏷️ Constantes
 **NOTE:** all song names and filepaths are constants here (official songs, not custom songs)
 * PAGE_LIMIT - number of songs per page
 
-### vars
+### 💾 Variables
 * current_track - currently playing song
 * selected_track - last selected track
 * menu_open - True if the music menu is open, False otherwise
 * music_choices - contains the music list
 * music_pages - paginated music list
 
-### functions
+### ⚙️ Funciones
 * adjustVolume - adjusts volume of an audio channel
 * getVolume - gets volume of an audio channel
 * getPlayingMusicName - gets the name of the currently playing song
@@ -1258,13 +1255,13 @@ sets up music functions and the music menu
 ## `global` (`zz_selector`)
 Declares displayable for selectables
 
-### imports
+### 📥 Importaciones
 * `random`
 
-### classes
+### 🧩 Clases
 * `MASSelectableImageButtonDisplayable` - displayable for an image button that is associated with selectable.
 
-### functions
+### ⚙️ Funciones
 * `mas_filterUnlockGroup` - unlocks a selector for a group if it passes certain criteria
 
 ## global (`zz_sprite_objects`)
@@ -1274,7 +1271,7 @@ initializes `MASAccessory`, `MASHair`, and `MASClothes` objects
 Weather objects are declared here. We also load weather data.
 
 # 0
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 This is considered the default init level when no number is provided.
 Additionally this init level covers:
@@ -1291,7 +1288,7 @@ inits chess constants. None are useful outside of here.
 ## global (definitions)
 inits a **ton** of stuff. Not going to list them here since there's just too many
 
-### functions (key ones) 
+### ⚙️ Funciones (key ones) 
 **NOTE: we should move these out of here. init 0 should be avoided for all functions.**
 * `mas_passedILY`
 * `mas_ILY` - sets ILY vars
@@ -1315,11 +1312,11 @@ constants for amount of XP gained for things
 ## global (event-handler)
 inits import `Event` related functions
 
-### imports
+### 📥 Importaciones
 * evhand
 * datetime
 
-### functions
+### ⚙️ Funciones
 * `addEvent` - adds an `Event` object to an `Event` database. Core function used for every `Event` init.
 * `mas_hideEvent` - locks/derandoms/depools/deconditionals an event
 * `mas_hideEventLabel` - same as above but for an event label
@@ -1346,7 +1343,7 @@ inits import `Event` related functions
 ## global (import_ddlc)
 1 function lol
 
-### functions
+### ⚙️ Funciones
 * dumpPersistentToFile - does what it says
 
 ## config (options)
@@ -1364,24 +1361,24 @@ key preferences
 ## global (pong)
 pong's displayable as well as other pong-stuff
 
-### imports
+### 📥 Importaciones
 * random
 * math
 
-### classes
+### 🧩 Clases
 * PongDisplayable - displayable that runs pong
 
 ## global (progression)
 key functions for xp system
 
-### functions
+### ⚙️ Funciones
 * grant_xp - give some experience
 * get_level - returns the user's current level
 
 ## global (screens)
 a couple of functions
 
-### functions
+### ⚙️ Funciones
 * RigMouse - aka the mouse movement glitch
 * FinishEnterName 
 * FileActionMod - shows that save dialogue thing
@@ -1389,28 +1386,28 @@ a couple of functions
 ## mas_layout (screens)
 Inits constants for layout adjustments, and some helper functions for them too
 
-### imports
+### 📥 Importaciones
 * store
 * mas_affection
 
-### constants
+### 🏷️ Constantes
 **NOTE:** this makes a ton of constants, only going to mention important ones here
 * QUIT_MAP - mapping of affection levels to what their QUIT messages should be
 
 ## global (script-affection)
 affection state vars, the final farewell displayable, surprise text code
 
-### vars
+### 💾 Variables
 * `mas_curr_affection` - current affection state
 * `mas_curr_affection_group` - current affection state group
 
-### classes
+### 🧩 Clases
 * MASFinalNoteDisplayable - displayable for the final farewell poem
 
 ## global (script-apology)
 just apology related functions
 
-### functions
+### ⚙️ Funciones
 * `mas_checkApologies` - checks apologies and removes old ones
 
 ## global (script-ch30)
@@ -1418,7 +1415,7 @@ Very wide variety of things. Kind of like definitions 2.
 Also retrieves currentuser, checks playername vars, checks for battery support, registers the background audio channel.
 Only going to mention some of the stuff here.
 
-### imports
+### 📥 Importaciones
 * subprocess
 * os
 * eliza
@@ -1429,10 +1426,10 @@ Only going to mention some of the stuff here.
 * `hkb_button`
 * `mas_globals`
 
-### vars
+### 💾 Variables
 * `morning_flag` - True if it's currently morning, False if not. this is more like a previous state var.
 
-### functions
+### ⚙️ Funciones
 * `show_dialogue_box` - jumps to the talk menu
 * `pick_game` - jumps to Play menu
 * `mas_enable_quitbox` - enables monika's quit dialogue warning
@@ -1459,21 +1456,21 @@ Only going to mention some of the stuff here.
 ## gmr (script-greetings)
 Stuff related to the Listen option in the opendoor greeting
 
-### vars
+### 💾 Variables
 * eardoor - list of unseen (or all) Listen options
 * `eardoor_all` - list of all the Listen options
 
 ## opendoor (script-greetings)
 Stuff related to the opendoor greeting
 
-### constants
+### 🏷️ Constantes
 * `MAX_DOOR` - I dont remember what this is for
 * `chance` - 1 out of x chance this greeting will appear
 
 ## global (`script-topics`)
 bookmark and derandom functions
 
-### functions
+### ⚙️ Funciones
 * `mas_derandom_topic` - derandoms a topic
 * `mas_bookmark_topic` - bookmarks a topic
 * `mas_hasBookmarks` - checks if we have bookmarked topics
@@ -1493,21 +1490,21 @@ Coffee-related vars are defined here
 ## `mas_updater` (updater)
 inits a ton of updater related stuff
 
-### constants
+### 🏷️ Constantes
 * regular - update link
 * unstable - unstable link
 * timeout - timeout for update checking
 
-### vars
+### 💾 Variables
 * force - set to True to force an update check
 
-### functions
+### ⚙️ Funciones
 * checkUpdate - checks for an update using Renpy's update checker
 
 ## global (updates)
 functions related to update script migrations
 
-### functions
+### ⚙️ Funciones
 * removeTopicID - unsees a topic if it has been seen
 * `mas_eraseTopic` - removes an Event from its persistent database and lock db
 * `mas_transferTopic` - transfers an Event's data and lock db data to another Event
@@ -1519,17 +1516,17 @@ functions related to update script migrations
 ## updates (updates_topics)
 mapping system for update script migrations
 
-### vars
+### 💾 Variables
 * `version_updates` - dict that maps a version to its next update version
 * `topics` - dict that maps a version to the topic adjustments it requires
 
 ## global (zz_calendar)
 declares some runtime functions, adds Repeatables to the calendar.
 
-### imports
+### 📥 Importaciones
 * mas_calendar
 
-### functions
+### ⚙️ Funciones
 * `mas_calDropOverlayShield` - enables input for the calendar overlay
 * `mas_calHideOverlay` - hides the calendar overlay
 * `mas_calIsVisible_ovl` - checks if the calendar overlay is visible
@@ -1539,17 +1536,17 @@ declares some runtime functions, adds Repeatables to the calendar.
 ## `mas_dockstat` (`zz_dockingstation`)
 not core, but still important functions
 
-### imports
+### 📥 Importaciones
 * `store`
 * `cPickle`
 
-### functions
+### ⚙️ Funciones
 * `setMoniSize` - does some calculating to figure out the appropriate Monika filesize
 
 ## global (`zz_hotkeys`)
 basically all the hotkey-related functions are here. I'm only listing the public ones.
 
-### functions
+### ⚙️ Funciones
 * `mas_HKRaiseShield` - disables the t/m/p hotkeys
 * `mas_HKDropShield` - enables the t/m/p hotkeys
 * `mas_HKIsEnabled` - checks if the t/m/p hotkeys are enabled
@@ -1561,7 +1558,7 @@ basically all the hotkey-related functions are here. I'm only listing the public
 ## global (`zz_hotkey_buttons`)
 inits runtime hotkey button functions, as well as shows the buttons
 
-### functions
+### ⚙️ Funciones
 * `HKBHideButtons` - hides the buttons
 * `HKBShowButtons` - shows the buttons
 * `mas_HKBRaiseShield` - disables the buttons
@@ -1574,10 +1571,10 @@ inits runtime hotkey button functions, as well as shows the buttons
 ## global (`zz_music_selector`)
 declars music-related functions
 
-### imports
+### 📥 Importaciones
 * songs
 
-### functions
+### ⚙️ Funciones
 * `dec_musicvol` - decreases music channel volume
 * `inc_musicvol` - increases music channel volume
 * `mute_music` - mutes music channel
@@ -1591,7 +1588,7 @@ defines poems database
 ## global (`zz_shields`)
 defines shield functions
 
-### functions
+### ⚙️ Funciones
 * `mas_DropShield_core` - enables core interactions
 * `mas_RaiseShield_core` - disables core interactions
 * `mas_DropShield_dlg` - enables dialogue-breaking interactions
@@ -1609,7 +1606,7 @@ defines shield functions
 ## global (`zz_reactions`)
 Public versions of some key reaction functions
 
-### functions
+### ⚙️ Funciones
 * `addReaction` - adds file reactions
 * `mas_checkReactions` - checks file reactions
 * `mas_getSpriteObjInfo` - gets sprite info from sprite reactions list
@@ -1618,24 +1615,24 @@ Public versions of some key reaction functions
 ## `global` (`zz_weather`)
 functions for rolling weather chances
 
-### functions
+### ⚙️ Funciones
 * `shouldRainToday` - checks if it should rain today
 
 ## `global` (`zz_windowreacts`)
 checks for window reactability
 
-### imports
+### 📥 Importaciones
 * `os`
 * `sys` - windows only
 * `win32gui` - windows only
 * `win32api` - windows only
 * `balloontip` - nix only
 
-### vars
+### 💾 Variables
 * `win_notif_quips` - notification quips for windows
 * `other_notif_quips` - notification quips for nix
 
-### functions
+### ⚙️ Funciones
 * `mas_canCheckActiveWindow` - checks if we can check the active window
 * `mas_getActiveWindow` - gets the active window name
 * `mas_isFocused` - checks if MAS is currently focused
@@ -1652,20 +1649,20 @@ checks for window reactability
 * `mas_tryShowNotificationLinux` - trys to show a notification on linux
 
 # 1
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## mas_chess (chess)
 huge number of chess constants, chess dialogue vars, as well as chess checking functions.
 Also initializes the dialogue actions map and the chess quiplists
 
-### imports
+### 📥 Importaciones
 * `os`
 * `chess.png`
 
-### vars
+### 💾 Variables
 * `quit_game` - enables quitting a chess match
 
-### functions
+### ⚙️ Funciones
 * `isInProgressGame` - checks if a pgn game is valid and in progress
 
 ## global (defintions)
@@ -1674,7 +1671,7 @@ Properly sets `persistent.steam`
 ## mas_randchat (definitions)
 Sets up the random chatter functions and constants
 
-### functions
+### ⚙️ Funciones
 * `adjustRandFreq` - adjusts random chatter frequency given a slider value
 * `getRandChatDisp` - converts random chatter frequency into a display string
 
@@ -1682,12 +1679,12 @@ Sets up the random chatter functions and constants
 Core action functions for `Event`'s usage. All of this stuff should be internal only.
 
 # 2
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
 Creates coffee related functions, also various other functions
 
-### functions
+### ⚙️ Funciones
 * `mas_brewCoffee` - starts brewing coffee
 * `mas_drinkCoffee` - starts drinking coffee
 * `mas_isCoffeeTime` - checks if its coffee time
@@ -1705,7 +1702,7 @@ Creates coffee related functions, also various other functions
 Creates the final farewell poem
 
 # 4
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
 makes the `mas_randchat` store globally available
@@ -1713,18 +1710,18 @@ makes the `mas_randchat` store globally available
 ## `global` (`event-handler`)
 Maps event databases to codes and cleans yearset baclkist
 
-### functions
+### ⚙️ Funciones
 * `mas_lastSeenInYear` - checks if an event label was last seen in a given year
 * `mas_lastSeenLastYear` - checks if an event label was last seen last year
 
 ## `mas_gtod` (`script-grammar`)
 grammar tip helper functions
 
-### imports
+### 📥 Importaciones
 * `datetime`
 * `evhand`
 
-### functions
+### ⚙️ Funciones
 * `has_day_past_tip` - checks if a tip has been seen and a day has past
 
 ## global (script-holidays)
@@ -1736,11 +1733,11 @@ adjust islands flag if needed
 ## `mas_ptod` (`script-python`)
 declares helper functions for python tips
 
-### imports
+### 📥 Importaciones
 * `datetime`
 * `evhand`
 
-### functions
+### ⚙️ Funciones
 * `has_day_past_tip` - checks if a tip has been seen and a day has past
 * `has_day_past_tips` - multiple arg version of above function
 
@@ -1750,22 +1747,22 @@ Runs pre-script topics update code. Not really used
 ## `mas_calendar` (`zz_calendar`)
 calendar functions and season setting
 
-### functions
+### ⚙️ Funciones
 * `addSeasonEvents` - adds seasons to calendar
 
 # 5
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 Every topic is created at this init level. Avoid using this init level for anything else.
 We also use this init to generate the backup notes.
 
 # 6
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `global` (`event-handler`)
 Creates all event database, also key functions
 
-### functions
+### ⚙️ Funciones
 * `mas_getEV` - gets an event object via label
 * `mas_getEVCL` - only for calendar use.
 * `mas_hideEVL` - hides an event, using a code to determine database
@@ -1775,24 +1772,24 @@ Creates all event database, also key functions
 * `mas_unlockEVL` - unlocks an event, using a code to determine database`
 
 # 9
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (updates_topics)
 Runs the label that inits the `updates` store with update mapping data.
 
 # 10
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## mas_anni (script-anniversary)
 Sets up anniversary database as well as key anniversary adjusting functions
 
-### constants
+### 🏷️ Constantes
 * `ANNI_LIST` - list of anniversaries in order of potential appearance
 
-### vars
+### 💾 Variables
 * `anni_db` - `Event` database for anniversaries
 
-### functions
+### ⚙️ Funciones
 * `_month_adjuster` - adjusts months for a new start date
 * `_day_adjuster` - adjust days for a new start date
 * `add_cal_annis` - adds anniversaries to the calendar
@@ -1806,7 +1803,7 @@ This is just for the Listen option for the greetings. It removes seen labels and
 ## global (updater)
 Declares the background update check function
 
-### functions
+### ⚙️ Funciones
 * `mas_backgroundUpdateCheck` - launches the background update check thread
 
 ## global (updates)
@@ -1827,16 +1824,16 @@ defines `MASPoem` class
 ## global (`zz_weather`)
 Weather class
 
-### classes
+### 🧩 Clases
 * `MASWeather` - weather object class
 
 # 11
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (script-topics)
 Initializes the seen lists. They are not built until later.
 
-### vars
+### 💾 Variables
 * `mas_rev_unseen` - list of unseen `Event`s
 * `mas_rev_seen` - list of seen `Event`s
 * `mas_rev_mostseen` - list of most seen `Event`s
@@ -1845,7 +1842,7 @@ Initializes the seen lists. They are not built until later.
 defines key poem-realted functions
 
 # 15
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_affection` (`script-affection`)
 Contains all the affection programming points, the logic to run those programming points, and wrapper functions around the core affection state comparators.
@@ -1853,31 +1850,31 @@ Also initializes the variying talk / play menu quips
 **NOTE:** Makes a reference copy of the `persistent`
 **NOTE:** Makes a reference copy of the `layout` store.
 
-### imports
+### 📥 Importaciones
 * `store`
 * `evhand`
 * `mas_layout`
 
-### functions
+### ⚙️ Funciones
 **NOTE:** Most of these are programming points. No need to list them here
 * `runAffPPs` - runs the affection state programming points
 * `runAffGPPs` - runs the affection state group programming points
 
 # 20
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (script-affection)
 Declares all the globally available affection functions and poems
 
-### imports
+### 📥 Importaciones
 * `datetime`
 * `mas_affection`
 * `mas_utils`
 
-### vars
+### 💾 Variables
 * `mas_apology_reason` - the reason to apologize
 
-### functions
+### ⚙️ Funciones
 * `mas_FreezeGoodAffExp` - freezes affection gains
 * `mas_FreezeBadAffExp` - freezes affection losses
 * `mas_FreezeBothAffExp` - freezes affection gains and losses
@@ -1910,17 +1907,17 @@ Declares all the globally available affection functions and poems
 * `_mas_getTodayExp` - gest today aff exp setting
 
 # 21
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites_json` (`zz_spritejsons`)
 Initializes key sprite json related constants
 
-### imports
+### 📥 Importaciones
 * `json` 
 * `store`
 * `mas_utils`
 
-### constants
+### 🏷️ Constantes
 * `SP_ACS` - sprite type for ACS
 * `SP_HAIR` - sprite type for hair
 * `SP_CLOTHES` - sprite type for clothes
@@ -1930,12 +1927,12 @@ Initializes key sprite json related constants
 * `SP_PP` - sprite type to prog point format
 * `SP_RL` - sprite type to reaction label format
 
-### vars
+### 💾 Variables
 * `giftname_map` - maps giftnames to sprite type and name
 * `namegift_map` - maps sprite type and name to giftname
 
 # 100
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (screens)
 sets up the appropriate layout vars for ui text
@@ -1943,32 +1940,32 @@ sets up the appropriate layout vars for ui text
 ## global (zz_calendar)
 declars a function for adjusting the conditional of the start date `Event`
 
-### functions
+### ⚙️ Funciones
 * `mas_chgCalEVul` - literally just changes conditional for the state date `Event`
 
 # 189
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites_json` (`zz_spritejsons`)
 json parsing functions
 
-### imports
+### 📥 Importaciones
 * `mas_sprites` as `sms`
 * `mas_selspr` as `sml`
 
 # 190
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites_json` (`zz_spritejsons`)
 Checks for JSON sprites and adds them
 
 # 200
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_dockstat` (`zz_dockingstation`)
 Declares Monika's dockingstation function
 
-### imports
+### 📥 Importaciones
 * `store`
 * `cStringIO`
 * `os`
@@ -1980,7 +1977,7 @@ Declares Monika's dockingstation function
 * `datetime`
 * `threading`
 
-### functions
+### ⚙️ Funciones
 * `generateMonika` - generates monika's new character file
 * `findMonika` - finds Monika's character file
 * `init_findMonka` - find Monika, init version
@@ -1996,54 +1993,54 @@ Declares Monika's dockingstation function
 Loads selectable data.
 
 # 205
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## `mas_dockstat` (`zz_dockingstation`)
 Declares async promises.
 
-### imports
+### 📥 Importaciones
 * `mas_threading`
 
-### vars
+### 💾 Variables
 * `monikagen_promise` - `MASAsyncWrapper` object for generation Monika
 * `monikafind_promise` - `MASAsyncWrapper` object for finding Monika
 
-### functions
+### ⚙️ Funciones
 * `abortGenPromise` - specifically aborts the generation promise in case we aborted it.
 
 # 500
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 All images are built at this init level. 
 
 # 501
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (zz_overlays)
 Declares overlay-related functions
 
-### functions
+### ⚙️ Funciones
 * `mas_OVLDropShield` - enables all overlay screens
 * `mas_OVLHide` - hides all overlay screens
 * `mas_OVLRaiseShield` - disables all overlay screens
 * `mas_OVLShow` - shows all overlay screens
 
 # 790
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## mas_piano_keys (zz_pianokeys)
 Holds the functions for adding JSON songs to piano
 
-### imports
+### 📥 Importaciones
 * `json`
 
-### functions
+### ⚙️ Funciones
 * `addSong` - adds a song to the `PianoNoteMatchList` database
 * `addCustomSongs` - parses the custom song folder for songs and adds them to the `PianoNoteMatchList` database
 * `addStockSongs` - adds a preset list of songs to the `PianoNoteMatchList` database
 
 # 800
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (`zz_backgrounds`)
 background changing functions
@@ -2051,7 +2048,7 @@ background changing functions
 ## `mas_piano_keys` (`zz_pianokeys`)
 Adds the stock and custom songs to the `PianoNoteMatchList` database. Also declares a function for generating the piano song menu.
 
-### functions
+### ⚙️ Funciones
 * `getSongChoices` - generates a list of tuples for the piano song selection menu
 
 ## global (`zz_reactions`)
@@ -2060,34 +2057,34 @@ Deletes files of reactions that failed to be deleted.
 ## global (`zz_weather`)
 Global weather functions, as well as setting the initial weather
 
-### functions
+### ⚙️ Funciones
 * `mas_setWeather` - sets the weather without calling exit programming points
 * `mas_changeWeather` - sets the weather calling both entry and exit programming points
 
 # 810
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (zz_pianokeys)
 Creates the piano displayable
 
-### imports
+### 📥 Importaciones
 * `mas_piano_keys`
 
-### classes
+### 🧩 Clases
 * `PianoDisplayable` - displayable that runs the piano
 
-### functions
+### ⚙️ Funciones
 * `pnmlLoadTuples` - loads `PianoNoteMatchList` data from `persistent` into corresponding objects in the `PianoNoteMatchList` database
 * `pnmlSaveTuples` - saves `PianoNoteMatchList` data into `persistent` from corresponding objects in the `PianoNoteMatchList` database
 
 # 899
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (chess)
 inits the chess quiplist
 
 # 900
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 In general, all DelayedAction constructor functions are built here.
 
@@ -2095,7 +2092,7 @@ In general, all DelayedAction constructor functions are built here.
 Inits the quit messages for layout
 
 # 970
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (script-ch30)
 Checks for:
@@ -2104,30 +2101,30 @@ Checks for:
 * bday stuff
 * o31 stuff
 
-### imports
+### 📥 Importaciones
 * `mas_filereacts`
 
 # 994
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## mas_delact (event-handler)
 Sets up the DelayedAction map 
 
-### constants
+### 🏷️ Constantes
 * `MAP` - Maps DelayedAction IDs to constructor functions
 
-### functions
+### ⚙️ Funciones
 * `loadDelayedActionMap` - generates the runtime map of DelayedActions from `persistent`
 * `saveDelayedActionMap` - saves the runtime map of DelayedActions to `persistent`
 
 # 995
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (event-handler)
 Runs DelayedActions at the init stage
 
 # 999
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+[volver arriba ⬆️](#quicklinks)
 
 ## global (updates)
 Runs the late update scripts

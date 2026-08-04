@@ -49,12 +49,6 @@ Siguiendo los pasos anteriores, intentemos regalarle un **lazo rojo** (`redribbo
 
 Una vez colocado el archivo correcto, inicia Monika After Story y Monika reaccionará al recibir su regalo: 🎁
 
-![](https://cdn.discordapp.com/attachments/536903849152217100/536910992802578442/Gift_1.png)
-
-![](https://cdn.discordapp.com/attachments/536903849152217100/536911024658579466/Gift_2.png)
-
-![](https://cdn.discordapp.com/attachments/536903849152217100/536911172125982740/Gift_3.png)
-
 ## 📊 Tabla de regalos
 
 * 💖 **Regalos buenos:** Otorgan afecto al ser entregados.

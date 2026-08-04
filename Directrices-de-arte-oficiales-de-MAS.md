@@ -117,8 +117,9 @@ Todas las entregas de arte de la comunidad deben cumplir con:
 * ☀️ **Iluminación:** Únicamente versiones de día (el motor aplica el filtro nocturno automáticamente).
 * 🔀 **Poses:** Incluir versión normal y apoyada en la mesa (*leaning*).
 * 📁 **Formato:** Archivos `.psd` o imágenes `.png` individuales exportadas por capas.
-  > [!IMPORTANT]
-  > Los archivos PSD **deben** ser compatibles con Photoshop CS6.
+
+> [!IMPORTANT]
+> Los archivos PSD **deben** ser compatibles con Photoshop CS6.
 
 ## 💇 Directrices para peinados (Hair)
 

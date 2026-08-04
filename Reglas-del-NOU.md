@@ -12,10 +12,10 @@ Recibirás una pista dentro del juego, tras lo cual aparecerá una carta con las
 * **Puntuación:** Cada ronda otorga al ganador una cantidad de [puntos](Reglas-del-NOU#tabla-de-costo-de-cartas) equivalente a la suma de los valores de las cartas que le queden al oponente en la mano.
   - Es posible ganar una ronda pero no sumar puntos si el oponente no tiene cartas de valor acumulable, y viceversa.
   - El primer jugador en alcanzar la meta de puntos (200 por defecto) gana la partida.
-* > [!IMPORTANT]
-  > **Antes** de jugar tu penúltima carta (es decir, antes de colocarla en el montón de descarte, quedándote con una sola carta en la mano), el jugador **debe decir "NOU"**.
-  > * Si lo olvidas y tu oponente te descubre antes de jugar su carta, te penalizará haciéndote robar **2 cartas** de la pila.
-  > * Solo se puede penalizar al oponente **antes** de jugar una carta en tu turno.
+> [!IMPORTANT]
+> **Antes** de jugar tu penúltima carta (es decir, antes de colocarla en el montón de descarte, quedándote con una sola carta en la mano), el jugador **debe decir "NOU"**.
+> * Si lo olvidas y tu oponente te descubre antes de jugar su carta, te penalizará haciéndote robar **2 cartas** de la pila.
+> * Solo se puede penalizar al oponente **antes** de jugar una carta en tu turno.
 * Si en tu turno no puedes (o no quieres) jugar ninguna carta que coincida en número, color o símbolo, debes robar una carta de la pila.
   - No estás obligado a jugar la carta robada en ese momento y puedes simplemente pasar el turno.
 * Por defecto, los jugadores pueden **reflejar** (*reflect*, nota: **no** acumular) ciertas cartas de acción si tienen una carta correspondiente en su mano. Ver la [Tabla de reflejo de cartas](Reglas-del-NOU#tabla-de-reflejo-de-cartas).

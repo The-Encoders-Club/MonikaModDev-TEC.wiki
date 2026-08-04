@@ -329,8 +329,9 @@ Las rutas y archivos asociados se organizarían de esta manera:
 
 ### 📌 Propiedades compartidas:
 * `version`: (`int`) Versión de la estructura de archivos.
-  > [!IMPORTANT]
-  > Usa la **versión 4** para la estructura de archivos basada en carpetas (v0.12.16+).
+
+> [!IMPORTANT]
+> Usa la **versión 4** para la estructura de archivos basada en carpetas (v0.12.16+).
 * `type`: (`int`) Tipo de sprite:
   - `0` - Accesorio (ACS).
   - `1` - Cabello/Peinado (Hair).

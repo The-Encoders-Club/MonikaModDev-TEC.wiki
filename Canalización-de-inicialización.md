@@ -114,7 +114,7 @@ Ahora, los niveles de inicialización reales:
 [volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
-The `Event`, `MASButtonDisplayable`, `MASQuipList` and `MASMailbox` classes are defined here.
+Aquí se definen las clases `Event`, `MASButtonDisplayable`, `MASQuipList` y `MASMailbox`.
 También incluye la estructura básica del framework Event.
 
 ### 📥 Importaciones
@@ -122,19 +122,19 @@ También incluye la estructura básica del framework Event.
 * `datetime`
 
 ### 🏷️ Constantes
-* `MAS_MONIKA_Z` - zorder for monika display
-* `MAS_BACKGROUND_Z` - zorder for bg display
-* `EV_ACT*` - EV action constants + list of those constants
+* `MAS_MONIKA_Z` - orden z (zorder) para la visualización de Monika
+* `MAS_BACKGROUND_Z` - orden z (zorder) para la visualización del fondo (bg)
+* `EV_ACT*` - constantes de acción de EV + lista de esas constantes
 
 ### 🧩 Clases
 * `Event` - core class that represents basically every topic
-* `MASButtonDisplayable` - core displayable that can act as a button in custom displayables
-* `MASQuipList` - quip manager class for easy quip management. Not used often, but can do random label launching nicely
-* `MASMailbox` - async communication helper for comms between objects. Users should extend this rather than use directly.
-* `MASLinearForm` - class to represent linear functions. used in clickzones
-* `MASEdge` - class to represent an line with 2 points (edge). used in clickzones
-* `MASClickZone` - polygon zone that react if clicked in. Capable of using an arbitrary list of verticies.
-* `MASInteractable` - base class for all interactble displayables that use clickzones
+* `MASButtonDisplayable` - visualizable principal que puede actuar como un botón en elementos visualizables personalizados
+* `MASQuipList` - clase gestora de frases rápidas (quips) para una administración sencilla. No se usa a menudo, pero puede lanzar etiquetas aleatorias de forma limpia
+* `MASMailbox` - ayudante de comunicación asíncrona entre objetos. Los usuarios deberían extender esta clase en lugar de usarla directamente.
+* `MASLinearForm` - clase para representar funciones lineales, utilizada en zonas de clic (clickzones)
+* `MASEdge` - clase para representar una línea de 2 puntos (borde), utilizada en zonas de clic (clickzones)
+* `MASClickZone` - zona poligonal que reacciona al hacer clic dentro. Capaz de usar una lista de vértices arbitraria.
+* `MASInteractable` - clase base para todos los elementos visualizables interactivos que usan zonas de clic (clickzones)
 
 ## `mas_ev_data_ver` (event-handler)
 Declara todas las funciones de verificación.
@@ -147,7 +147,7 @@ Declara todas las funciones de verificación.
 Las constantes de Flowcheck (FC) se definen aquí.
 
 ### 🏷️ Constantes
-* `MAS_FC_*` - flowcheck constants and list of them for DelayedAction framework
+* `MAS_FC_*` - constantes de comprobación de flujo (flowcheck) y lista de las mismas para el framework de DelayedAction
 
 ## global (zz_backup)
 Realiza comprobaciones de persistent y desactiva el sistema de copias de seguridad si es necesario.
@@ -156,7 +156,7 @@ Realiza comprobaciones de persistent y desactiva el sistema de copias de segurid
 [volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
-sets `not_finite_loop` checking to 120 seconds instead of 60.
+Establece la comprobación de `not_finite_loop` a 120 segundos en lugar de 60.
 También crea la carpeta log si no existe.
 
 ### 📥 Importaciones
@@ -192,33 +192,33 @@ Las funciones de utilidad principales se definen aquí.
 * `copyfile` - copia archivos de una ubicación a otra 
 * `getMASLog` - obtiene el archivo de registro apropiado para escribir logs
 * `logrotate` - realiza la rotación de registros para un log dado
-* `pdget` - Protected Dict GET. gets an item from a dict with protections for Nones and such
+* `pdget` - GET de diccionario protegido (Protected Dict GET). Obtiene un elemento de un diccionario con protección para Nones y similares
 * `trydel` - intenta eliminar un archivo en una ruta
 * `tryparsedt` - intenta parsear una cadena a un objeto datetime
 * `tryparseint` - intenta parsear un valor a entero
 * `trywrite` - intenta escribir un archivo
-* `writelog` - writes messages to mas log
+* `writelog` - escribe mensajes en el registro (log) de MAS
 
 # -985
 [volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
-Various important global functions
+Varias funciones globales importantes.
 
 ### ⚙️ Funciones
-* `mas_getAbsenceLength` - gets time difference between current session start and the last session end. always returns a `datetime.timedelta`
-* `mas_getCurrSeshStart` - gets the current session start. always returns a `datetime.datetime`
-* `mas_getFirstSesh` - gets the first session datetime. always returns a `datetime.datetime`
-* `mas_getLastSeshEnd` - gest the last session end. always returns a `datetime.datetime`
-* `mas_getSessionLength` - gets length of the current session. always returns a `datetime.timedelta`
-* `mas_isFirstSeshPast` - checks if first session is past a given date
-* `mas_TTDetected` - checks if time travel was detected 
+* `mas_getAbsenceLength` - obtiene la diferencia de tiempo entre el inicio de la sesión actual y el final de la última sesión. Siempre devuelve un `datetime.timedelta`
+* `mas_getCurrSeshStart` - obtiene el inicio de la sesión actual. Siempre devuelve un `datetime.datetime`
+* `mas_getFirstSesh` - obtiene la fecha y hora de la primera sesión. Siempre devuelve un `datetime.datetime`
+* `mas_getLastSeshEnd` - obtiene el final de la última sesión. Siempre devuelve un `datetime.datetime`
+* `mas_getSessionLength` - obtiene la duración de la sesión actual. Siempre devuelve un `datetime.timedelta`
+* `mas_isFirstSeshPast` - comprueba si la primera sesión ha pasado de una fecha dada
+* `mas_TTDetected` - comprueba si se detectó viaje en el tiempo (time travel)
 
 # -950
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_ev_data_ver` (event-handler)
-Declares curried verify objects
+Declara objetos de verificación currificados (curried).
 
 ### 📥 Importaciones
 * `store`
@@ -227,7 +227,7 @@ Declares curried verify objects
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_affection` (script-affection)
-Affection constants and core functions
+Constantes de afecto y funciones principales.
 
 ### 🏷️ Constantes
 * `BROKEN` - broken aff state
@@ -238,24 +238,24 @@ Affection constants and core functions
 * `AFFECTIONATE` - aff aff state
 * `ENAMORED` - enamored aff state
 * `LOVE` - love aff state
-* `_aff_order` - affection states in the "natural order" of affection, from lowest to highest
-* `_aff_level_map` - map of affection states, used in validations.
-* `_aff_cascade_map` - affection states in a map that routes an affection state to the next state closest to NORMAL
-* `_affg_order` - affection group states in the "natural order" of affection, from lowest to highest
-* `_affg_cascade_map` - affection group states in a map that routes an affection group to the next group state cloest to G_NORMAL
+* `_aff_order` - estados de afecto en el "orden natural" de afecto, de menor a mayor
+* `_aff_level_map` - mapa de estados de afecto, utilizado en validaciones.
+* `_aff_cascade_map` - estados de afecto en un mapa que dirige un estado de afecto al siguiente estado más cercano a NORMAL
+* `_affg_order` - estados de grupos de afecto en el "orden natural" de afecto, de menor a mayor
+* `_affg_cascade_map` - estados de grupos de afecto en un mapa que dirige un grupo de afecto al siguiente estado de grupo más cercano a G_NORMAL
 
 ## global (script-holidays)
-Deletes christmas.rpy and rpyc.
+Elimina `christmas.rpy` y `rpyc`.
 
 ## global (zz_backup)
-Runs the `persistent` backup system. All code here is not intended for runtime usage.
+Ejecuta el sistema de copias de seguridad de `persistent`. Todo el código aquí no está destinado a su uso en tiempo de ejecución.
 
 ### 📥 Importaciones
 * os
 * mas_utils
 
 ## `mas_ics` (`zz_dockingstation`)
-Initializes image checksums and file maps for decoding images at runtime
+Inicializa las sumas de comprobación de imágenes y los mapas de archivos para decodificar imágenes en tiempo de ejecución.
 
 ### 📥 Importaciones
 * `os`
@@ -264,84 +264,84 @@ Initializes image checksums and file maps for decoding images at runtime
 [volver arriba ⬆️](#quicklinks)
 
 ## global (`zz_dm`)
-Data migration that happens after backup. Data versions should be set 
+Migración de datos que ocurre después de la copia de seguridad. Las versiones de datos deben ser establecidas. 
 
 # -895
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_ev_data_ver` (event-handler)
-Verifies persistent event data
+Verifica los datos de eventos de persistent.
 
 # -894
 [volver arriba ⬆️](#quicklinks)
 
 ## `global` (`updater`)
-cleans bad update files
+Limpia archivos de actualización corruptos/incorrectos.
 
 # -890
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_globals` (`script-ch30`)
-time travel is detected
+Se detecta viaje en el tiempo (Time travel).
 
 ### 📥 Importaciones
 * `datetime`
 * `store`
 
 ### 💾 Variables
-* `tt_detected` - True if time travel was detected. This is limited to checking if we went back in time.
+* `tt_detected` - Verdadero si se detectó viaje en el tiempo. Esto se limita a verificar si retrocedimos en el tiempo.
 
 # -880
 [volver arriba ⬆️](#quicklinks)
 
 ## `global` (`event-handler`)
-Sets up the `MASDelayedAction` framework core.
+Configura el núcleo del framework `MASDelayedAction`.
 
 ### 💾 Variables
-* `persistent._mas_delayed_action_list` - static list of `MASDelayedAction` ids. initialized if None
-* `mas_delayed_action_map` - runtime map of `MASDelayedActions`
+* `persistent._mas_delayed_action_list` - lista estática de IDs de `MASDelayedAction`. Inicializada si es None
+* `mas_delayed_action_map` - mapa en tiempo de ejecución de `MASDelayedActions`
 
 ### 🧩 Clases
-* `MASDelayedAction` - class used for the DelayedAction framework
+* `MASDelayedAction` - clase utilizada para el framework de DelayedAction
 
 ### ⚙️ Funciones
-* `mas_removeDelayedAction` - functions used for removing/dequeing DelayedActions
-* `mas_runDelayedAction` - attempts to run DelayedActions
-* `mas_addDelayedAction` - functions used for adding/queueing DelayedActions
+* `mas_removeDelayedAction` - funciones utilizadas para eliminar/desencolar DelayedActions
+* `mas_runDelayedAction` - intenta ejecutar las DelayedActions
+* `mas_addDelayedAction` - funciones utilizadas para añadir/encolar DelayedActions
 
 ## `mas_delact` (`event-handler`)
-Declares a special function for adding `MASDelayedAction` ids early in the pipeline.
+Declara una función especial para añadir IDs de `MASDelayedAction` de forma temprana en el flujo.
 
 ### 📥 Importaciones
 * `store`
 
 ### ⚙️ Funciones
-* `_MDA_safeadd` - special function for early adding of `MASDelayedAction`. Normal users should use the approved add/remove functions instead of this.
-* `_MDA_saferm` - special function for early removing of `MASDelayedAction`. Normal users should use the approved add/remove functions instead of this.
+* `_MDA_safeadd` - función especial para añadir de forma temprana `MASDelayedAction`. Los usuarios normales deberían usar las funciones aprobadas para añadir/eliminar en su lugar.
+* `_MDA_saferm` - función especial para eliminar de forma temprana `MASDelayedAction`. Los usuarios normales deberían usar las funciones aprobadas para añadir/eliminar en su lugar.
 
 # -876
 [volver arriba ⬆️](#quicklinks)
 
-In general, all `MASDelayedAction` constructor functions are built here.
+En general, todas las funciones constructoras de `MASDelayedAction` se crean aquí.
 
 ## `mas_delact` (`script-greetings`)
-Contains `MASDelayedAction` constructor functions for greetings
+Contiene las funciones constructoras de `MASDelayedAction` para saludos.
 
 ## `mas_delact` (script-holidays)
-Contains `MASDelayedAction` constructor functions for holiday events
+Contiene las funciones constructoras de `MASDelayedAction` para eventos festivos.
 
 ## `mas_delact` (`script-islands-event`)
-Contains `MASDelayedAction` constructor functions for the islands event
+Contiene las funciones constructoras de `MASDelayedAction` para el evento de las islas.
 
 ## `mas_delact` (`script-story-events`)
-Contains `MASDelayedAction` constructor functions for the bday events. Also contains the action callables for those `MASDelayedActions`.
+Contiene las funciones constructoras de `MASDelayedAction` para los eventos de cumpleaños. También contiene los ejecutables de acción para esas `MASDelayedActions`.
 
 # -875
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_delact` (`event-handler`)
-Contains a map mapping `MASDelayedAction` creation functions to IDs.
-Because of this, all `MASDelayedAction` creation functions need to be created before this init level.
+Contiene un mapa que asocia las funciones de creación de `MASDelayedAction` con sus respectivos IDs.
+Debido a esto, todas las funciones de creación de `MASDelayedAction` deben ser creadas antes de este nivel de init.
 
 ### 📥 Importaciones
 * `datetime`
@@ -350,52 +350,52 @@ Because of this, all `MASDelayedAction` creation functions need to be created be
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_history` (`zz_history`)
-Declares main history saver functions and constants, as well as some `persistents`
+Declara las funciones y constantes principales del guardado de historial, así como algunos persistents.
 
 ### 📥 Importaciones
 * `store`
 * `datetime`
 
 ### 🏷️ Constantes
-* `L_FOUND` - found data in the archives
-* `L_NO_YEAR` - did not find year in the archives
-* `L_NO_KEY` - did not find key in the archives
+* `L_FOUND` - datos encontrados en los archivos
+* `L_NO_YEAR` - no se encontró el año en los archivos
+* `L_NO_KEY` - no se encontró la clave en los archivos
 
 ### ⚙️ Funciones
-* `addMHS` - adds a `MASHistorySaver` object to the database.
+* `addMHS` - añade un objeto `MASHistorySaver` a la base de datos.
 * `getMHS` - retrieves a `MASHistorySaver` object based on ID
 
 # -850
 [volver arriba ⬆️](#quicklinks)
 
 ## `global` (`zz_history`)
-Declares public history saver functions and the main class
+Declara las funciones públicas del guardado de historial y la clase principal.
 
 ### 🧩 Clases
-* `MASHistorySaver` - history saving object that automates data migration as well as other things
+* `MASHistorySaver` - objeto de guardado de historial que automatiza la migración de datos así como otras cosas
 
 ### ⚙️ Funciones
-* `mas_HistLookup` - looks up data in the archives
-* `mas_HistLookup_k` - key-centric version of `mas_HistLookup`
-* `mas_HistLookup_ot` - looks up data in the archives, over multiple years
-* `mas_HistLookup_otl` - looks up data in the archives, given a list of years
-* `mas_HistLookup_otl_k` - key-centric version of `mas_HistLookup_otl`
-* `mas_HistVerify` - checks if some data matches what was stored in the archives at one point. (checks multiple years)
-* `mas_HistVerify_k` - key-centric version of `mas_HistVerify`
+* `mas_HistLookup` - busca datos en los archivos
+* `mas_HistLookup_k` - versión centrada en claves de `mas_HistLookup`
+* `mas_HistLookup_ot` - busca datos en los archivos, a lo largo de múltiples años
+* `mas_HistLookup_otl` - busca datos en los archivos, dada una lista de años
+* `mas_HistLookup_otl_k` - versión centrada en claves de `mas_HistLookup_otl`
+* `mas_HistVerify` - comprueba si algunos datos coinciden con lo que se almacenó en los archivos en algún momento (comprueba múltiples años)
+* `mas_HistVerify_k` - versión centrada en claves de `mas_HistVerify`
 
 # -816
 [volver arriba ⬆️](#quicklinks)
 
-`MASDelayedAction` callbacks can be defined here, but it's better to define them closer to where they are needed.
+Los callbacks de `MASDelayedAction` se pueden definir aquí, pero es mejor definirlos más cerca de donde se necesitan.
 
 # -815
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_history` (script-holidays)
-Where programming points for `MASHistorySaver` objects for holidays are defined.
+Donde se definen los puntos de programación para los objetos `MASHistorySaver` de días festivos.
 
 ## `mas_history` (`zz_history`)
-Where programming points for `MASHistorySaver` objects can be defined.
+Donde se pueden definir los puntos de programación para los objetos `MASHistorySaver`.
 
 ### 📥 Importaciones
 * `_MDA_safeadd, _MDA_saferm` from `mas_delact`
@@ -406,28 +406,28 @@ Where programming points for `MASHistorySaver` objects can be defined.
 Most `MASHistorySaver` objects are created here.
 
 ## `global` (`script-holidays`)
-Creates the `MASHistorySaver` object for o31, d25, nye, player bday, f14
+Crea el objeto `MASHistorySaver` para o31, d25, nye, cumpleaños del jugador, f14.
 
 ## `global` (`zz_history`)
-Creates the `MASHistorySaver` object for player model variables and bday.
+Crea el objeto `MASHistorySaver` para las variables del modelo del jugador y su cumpleaños.
 
 # -800
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_history` (`zz_history`)
-Runs the `MASHistorySaver` algorithm.
+Ejecuta el algoritmo `MASHistorySaver`.
 
 # -750
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_threading` (`zz_threading`)
-Declares the `MASAsyncWrapper` class
+Declara la clase `MASAsyncWrapper`.
 
 ### 📥 Importaciones
 * `threading`
 
 ### 🧩 Clases
-* `MASAsyncWrapper` - class that does nicely abstracted multithreading / async functions
+* `MASAsyncWrapper` - clase que realiza multihilo / funciones asíncronas de manera abstracta y limpia
 
 # -600
 [volver arriba ⬆️](#quicklinks)
@@ -441,20 +441,20 @@ Declares the `MASAsyncWrapper` class
 [volver arriba ⬆️](#quicklinks)
 
 ## global (event-handler)
-Initializes the LOCK DB portion of the `Event` framework.
+Inicializa la parte de LOCK DB del framework de `Event`.
 
 ### 💾 Variables
-* `mas_init_lockdb_template` - lockdb template (designed to be modified when adding properties)
-* `persistent._mas_event_init_lockdb` - actual database for lock data. Initialized if None
-* `persistent._mas_event_init_lockdb_template` - stored lockdb template (used to check if properties have been added to the Event framework)
-* `Event.INIT_LOCKDB` - sets this to the lock database
+* `mas_init_lockdb_template` - plantilla de lockdb (diseñada para modificarse al añadir propiedades)
+* `persistent._mas_event_init_lockdb` - base de datos real para los datos de bloqueo. Inicializada si es None
+* `persistent._mas_event_init_lockdb_template` - plantilla de lockdb almacenada (usada para comprobar si se han añadido propiedades al framework de Event)
+* `Event.INIT_LOCKDB` - establece esto en la base de datos de bloqueo
 
 ## `mas_dockstat` (`zz_dockingstation`)
-initializes key dockstat constants
+Inicializa constantes clave de dockstat.
 
 ### 🏷️ Constantes
-* `blocksize` - irl blocksize we should be using for any file I/O
-* `b64_blocksize` - irl blocksize we should be using for file I/O with base64 encoded files
+* `blocksize` - tamaño de bloque en la vida real (irl) que deberíamos usar para cualquier E/S (I/O) de archivos
+* `b64_blocksize` - tamaño de bloque en la vida real (irl) que deberíamos usar para E/S (I/O) de archivos con archivos codificados en base64
 * `MAS_PKG_*` - monika status constants
 * `MAS_SBD_*` - monika surprise party constants
 
@@ -462,19 +462,19 @@ initializes key dockstat constants
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_selspr` (`zz_selector`)
-Selector rules should be defined here
+Las reglas de selección deben definirse aquí.
 
 # -101
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites` (`sprite-chart`)
-`ACSTemplate`s are defined here
+Se definen las `ACSTemplate`s aquí.
 
 # -100
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_utils` (definitions)
-Initializes utility functions, mainly ones not needed super early
+Inicializa funciones de utilidad, principalmente aquellas que no se necesitan de forma muy temprana.
 
 ### 📥 Importaciones
 * `datetime`
@@ -485,12 +485,12 @@ Initializes utility functions, mainly ones not needed super early
 ### ⚙️ Funciones
 * `add_years` - date adjusting function
 * `add_months` - date adjusting function
-* `am3` - takes a datetime object and returns it with time set to 3am
-* `log_entry` - logs historical entries into the given log
-* `mdnt` - takes a datetime object and returns it with time set to midnight
-* `normalize_points` - normalizes a list of points with offsets
-* `sod` - takes a datetime object and returns it with time set to the "start of day"
-* `randomblob` - generates a random blob of data in a StringIO buffer
+* `am3` - toma un objeto datetime y lo devuelve con la hora establecida en las 3 a.m.
+* `log_entry` - registra entradas históricas en el registro dado
+* `mdnt` - toma un objeto datetime y lo devuelve con la hora establecida en la medianoche
+* `normalize_points` - normaliza una lista de puntos con desplazamientos (offsets)
+* `sod` - toma un objeto datetime y lo devuelve con la hora establecida en el "inicio del día"
+* `randomblob` - genera un fragmento de datos aleatorios en un búfer StringIO
 * `tryparsefloat` - attempts parsing a value into a float
 
 ## global (splash)
@@ -504,9 +504,9 @@ configura el mapa de indicaciones (prompts)
 * `mas_utils`
 
 ### ⚙️ Funciones
-* `get_prompt` - gets prompt for a selector topic via key
-* `in_prompt_map` - checks if a prompt selector exists for a key
-* `set_propmt` - sets prompt for a selector topic via key
+* `get_prompt` - obtiene el texto de solicitud (prompt) para un tema selector mediante la clave
+* `in_prompt_map` - comprueba si existe un selector de solicitudes para una clave
+* `set_propmt` - establece el texto de solicitud (prompt) para un tema selector mediante la clave
 
 # -45
 [volver arriba ⬆️](#quicklinks)
@@ -518,10 +518,10 @@ Inicializa el framework DockingStation.
 * `os`
 
 ### 💾 Variables
-* `mas_docking_station` - instance of `MASDockingStation`, centered around the characters folder
+* `mas_docking_station` - instancia de `MASDockingStation`, centrada en la carpeta characters
 
 ### 🧩 Clases
-* `MASDockingStation` - class designed for easy base64 file i/o + checksums. (think giving files and taking monika out)
+* `MASDockingStation` - clase diseñada para facilitar la E/S (I/O) de archivos base64 + sumas de comprobación (piensa en dar archivos y sacar a Monika)
 
 # -21
 [volver arriba ⬆️](#quicklinks)
@@ -533,16 +533,16 @@ Define constantes clave y mapas para sprites basados en JSON.
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_background` (`zz_backgrounds`)
-declares key `MASBackground` loading/saving functions. 
-**NOTE:** `MASBackground` is foolishly declared later in the pipline so do not call anything in here until after `-10`.
+Declara funciones clave para cargar/guardar `MASBackground`. 
+**NOTE:** `MASBackground` se declara tontamente más tarde en el flujo, por lo que no debes llamar a nada aquí hasta después de `-10`.
 
 ## `global` (`zz_selector`)
 Declara las clases seleccionables. -> Declara las clases seleccionables.
 
 ### 🧩 Clases
-* `MASSelectableAccessory` - Selectable class for accessories
-* `MASSelectableHair` - Selectable class for hair
-* `MASSelectableClothes` - Selectable class for clothes
+* `MASSelectableAccessory` - clase seleccionable para accesorios
+* `MASSelectableHair` - clase seleccionable para peinados
+* `MASSelectableClothes` - clase seleccionable para ropa
 
 ## `mas_weather` (`zz_weather`)
 Important weather data + weather programming points
@@ -553,19 +553,19 @@ Important weather data + weather programming points
 * `store`
 
 ### 🏷️ Constantes
-* `WEATHER_MAP` - database of weather objects
+* `WEATHER_MAP` - base de datos de objetos climáticos
 
 ### ⚙️ Funciones
 * `loadMWData` - loads weather data from persistent
-* `saveMWData` - saves weather data to persistentnt
-* `unlockedWeathers` - returns number of unlocked weather items
-* `weatherProgress` - changes weather for progressive weather if appropriate
+* `saveMWData` - guarda datos climáticos en persistent
+* `unlockedWeathers` - devuelve el número de elementos climáticos desbloqueados
+* `weatherProgress` - cambia el clima para climas progresivos si corresponde
 
 # -11
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_o31_event` (`script-holidays`)
-Sets up the o31 event vars and image decoder
+Configura las variables del evento o31 y el decodificador de imágenes.
 
 ### 📥 Importaciones
 * `store`
@@ -573,22 +573,22 @@ Sets up the o31 event vars and image decoder
 * `mas_ics`
 
 ### 💾 Variables
-* `o31_cg_station` - MASDockingStation instance centered around the o31 cg folder
-* `o31_cg_decoded` - True if we decoded the cg, False otherwise
-* `mas_return_from_tt` - True if we just returned from the Trick/Treat farewell
+* `o31_cg_station` - instancia de `MASDockingStation` centrada en la carpeta o31 cg
+* `o31_cg_decoded` - Verdadero si decodificamos la cg, Falso en caso contrario
+* `mas_return_from_tt` - Verdadero si acabamos de regresar de la despedida de Truco o Trato
 
 ### ⚙️ Funciones
 * `decodeImage` - decodes a specific cg image
 * `removeImages` - removes all cg images
-* `isMonikaInCostume` - True if monika is in costume, False otherwise
-* `isTTGreeting` - True if we have a greeting type associated with a Trick/Treat farewell
-* `spentO31` - True if user spent o31 with the player, False if not
+* `isMonikaInCostume` - Verdadero si Monika está disfrazada, Falso en caso contrario
+* `isTTGreeting` - Verdadero si tenemos un tipo de saludo asociado con una despedida de Truco o Trato
+* `spentO31` - Verdadero si el usuario pasó Halloween (o31) con el jugador, Falso si no
 
 ## global (script-holidays)
 1 function
 
 ### ⚙️ Funciones
-* `mas_player_bday_curr` - sets date of current year bday, accounting for leap year
+* `mas_player_bday_curr` - establece la fecha del cumpleaños del año actual, teniendo en cuenta los años bisiestos
 
 ## `mas_player_bday_event` (script-holidays)
 Image functions
@@ -598,7 +598,7 @@ Image functions
 * `hide_player_bday_Visuals` - hides player bday visuals
 
 ## `mas_island_event` (`script-islands-event`)
-Sets up the island event image decoder function
+Configura la función decodificadora de imágenes del evento de las islas.
 
 ### 📥 Importaciones
 * `store`
@@ -606,14 +606,14 @@ Sets up the island event image decoder function
 * `mas_ics`
 
 ### 💾 Variables
-* `islands_station` - MASDockingStation instance centered around the islands folder
+* `islands_station` - instancia de `MASDockingStation` centrada en la carpeta islands
 
 ### ⚙️ Funciones
 * `decodeImages` - decodes island images
 * `removeImages` - removes island images
 
 ## `mas_dockstat` (`zz_dockingstation`)
-sets up image decoder functions
+Configura las funciones decodificadoras de imágenes.
 
 ### 📥 Importaciones
 * `mas_utils`
@@ -623,7 +623,7 @@ sets up image decoder functions
 * `removeImages` - generic image remover
 
 ## `mas_filereacts` (`zz_reactions`)
-Sets up the file reactions framework
+Configura el framework de reacciones a archivos.
 
 ### 📥 Importaciones
 * `store`
@@ -633,14 +633,14 @@ Sets up the file reactions framework
 
 ### 💾 Variables
 * `filereact_db` - File reaction `Event` database
-* `filereact_map` - mapping filenames to file reaction events.
-* `foundreact_map` - volitaile map containing reactable filenames to on disk filenames.
-* `th_foundreact_map` - threaded variant of `foundreact_map`
-* `connectors` - `MASQuipList` of connectors for file reactions
-* `gift_connectors` - `MASQuipList` of gift connectors for file reactions
+* `filereact_map` - mapea nombres de archivos a eventos de reacción a archivos.
+* `foundreact_map` - mapa volátil que contiene nombres de archivos reaccionables a nombres de archivos en disco.
+* `th_foundreact_map` - variante con hilos (threaded) de `foundreact_map`
+* `connectors` - `MASQuipList` de conectores para reacciones a archivos
+* `gift_connectors` - `MASQuipList` de conectores de regalos para reacciones a archivos
 
 ### ⚙️ Funciones
-* `addReaction` - adds a file reaction (this is internalized, there is a global variant)
+* `addReaction` - añade una reacción a archivos (esto es interno, hay una variante global)
 
 # -10
 [volver arriba ⬆️](#quicklinks)
@@ -648,56 +648,56 @@ Sets up the file reactions framework
 All Date-related functions should be init'd here. Please move them here if not already done so.
 
 ## global (script-affection)
-Declares affection loading/saving functions.
+Declara las funciones para cargar/guardar afecto.
 
 ## `mas_apology` (script-apologies)
-Apology database is initialized here
+La base de datos de disculpas se inicializa aquí.
 
 ## global (script-ch30)
-Initializtion of `mas_idle_mailbox` (the idle mailbox)
+Inicialización de `mas_idle_mailbox` (el buzón de inactividad).
 
 ### 💾 Variables
-* `mas_idle_mailbox` - the idle mailbox
+* `mas_idle_mailbox` - el buzón de inactividad
 
 ## `mas_fun_facts` (`script-fun-facts`)
-fun-fact database and types
+Base de datos de datos curiosos (fun-fact) y tipos.
 
 ## global (script-holidays)
-Date checking functions for holidays
+Funciones de comprobación de fechas para días festivos.
 
 ### ⚙️ Funciones
-* `mas_isO31` - determines if the given date is o31
-* `mas_isD25` - determines if given date is d25
-* `mas_isD25Eve` - determines if given date is d25 eve
-* `mas_isD25Season` - determines if given date is in d25 season
-* `mas_isD25Post` - determines if given date is in d25 season but after d25
-* `mas_isD25PreNYE` - determines if given date is in d25 season but before nye
-* `mas_isD25PostNYD` - determines if given date is in d25 season but after nyd
-* `mas_isD25Gift` - determines if given date is in range of days where gifts can be considered d25 gifts
-* `mas_isD25Outfit` - determines if given date is in range of days where Monika wears the santa outfit
-* `mas_isNYE` - determines if given date is nye
-* `mas_isNYD` - determines if given date is nyd
-* `mas_isplayer_bday` - determines if given date is player birthday
-* `mas_isF14` - determines if given date is f14
+* `mas_isO31` - determina si la fecha dada es Halloween (o31)
+* `mas_isD25` - determina si la fecha dada es Navidad (d25)
+* `mas_isD25Eve` - determina si la fecha dada es Nochebuena (d25 eve)
+* `mas_isD25Season` - determina si la fecha dada está en la temporada navideña
+* `mas_isD25Post` - determina si la fecha dada está en la temporada navideña pero después de Navidad
+* `mas_isD25PreNYE` - determina si la fecha dada está en la temporada navideña pero antes de Año Nuevo
+* `mas_isD25PostNYD` - determina si la fecha dada está en la temporada navideña pero después del día de Año Nuevo
+* `mas_isD25Gift` - determina si la fecha dada está en el rango de días donde los regalos se consideran regalos navideños
+* `mas_isD25Outfit` - determina si la fecha dada está en el rango de días donde Monika usa el traje de Santa
+* `mas_isNYE` - determina si la fecha dada es Nochevieja (nye)
+* `mas_isNYD` - determina si la fecha dada es el día de Año Nuevo (nyd)
+* `mas_isplayer_bday` - determina si la fecha dada es el cumpleaños del jugador
+* `mas_isF14` - determina si la fecha dada es San Valentín (f14)
 
 ## global (script-islands-event)
 Decodes images.
 
 ### 💾 Variables
-* mas_cannot_decode_images - True if we failed to decode the images, False otherwise
+* `mas_cannot_decode_images` - Verdadero si no se pudieron decodificar las imágenes, Falso en caso contrario.
 
 ## `mas_songs` (`script-songs`)
 song database defined hre
 
 ## global (updates)
-sets up some flags used by the updater. these things are mostly legacy for updating from super old versions.
+Configura algunos flags utilizados por el actualizador. La mayoría son legacy para actualizar desde versiones muy antiguas.
 
 ### 💾 Variables
-* found_monik_ani - True means `persistent`.monika_anniversary is set. super old
-* no_topics_list - True means we dont have the old random topics list. not really important anymore.
+* `found_monik_ani` - Verdadero significa que `persistent.monika_anniversary` está configurado. Muy antiguo.
+* `no_topics_list` - Verdadero significa que no tenemos la antigua lista aleatoria de temas. Ya no es relevante.
 
 ## global (`zz_backgrounds`)
-Defines the `MASBackground` class
+Define la clase `MASBackground`.
 
 ## mas_calendar (zz_calendar)
 calendar constants
@@ -706,32 +706,32 @@ calendar constants
 * CAL_TYPE_* - calendar Event types
 
 ## mas_hotkeys (zz_hotkeys)
-state vars for enabling certain functions
+Variables de estado para habilitar ciertas funciones.
 
 ### 💾 Variables
 * allow_dismiss - True enables dismissing, False disables
 
 ### ⚙️ Funciones
-* allowdismiss - returns state of allow_dismiss
+* `allowdismiss` - devuelve el estado de allow_dismiss.
 
 ## `mas_interactions` (`zz_interactions`)
-Key functions and constants for interactables
+Funciones clave y constantes para elementos interactivos.
 
 ## `mas_selspr` (`zz_selector`)
-Declares selection screen constants and functions, and the selectable mailbox class.
+Declares constantes y funciones de la pantalla de selección, y la clase del buzón seleccionable.
 Also generic selector dialgoue
 
 ## global (zz_transforms)
-only one thing. the image existence checker
+Solo una cosa: el verificador de existencia de imágenes.
 
 ### ⚙️ Funciones
-* getCharacterImage - retrieves the Displayable of a character + expression
+* `getCharacterImage` - obtiene el Displayable de un personaje + expresión.
 
 ## `mas_windowreacts` (`zz_windowreacts`)
-initial vars and database
+Variables iniciales y base de datos.
 
 ### 💾 Variables
-* `can_show_notifs` - True if we can show notifs, False if we cannot
+* `can_show_notifs` - Verdadero si podemos mostrar notificaciones, Falso si no
 
 # -9
 [volver arriba ⬆️](#quicklinks)
@@ -743,80 +743,80 @@ initial vars and database
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites` (`sprite-chart`)
-Declares all the functions and constants used for DynamicDisplayable creation
+Declara todas las funciones y constantes usadas para la creación de DynamicDisplayable.
 
 ### 🏷️ Constantes
-**NOTE:** There are lots of constants here. Only including the ones that might need to be changed often.
-* `POSES` - list of non-leaning poses
-* `L_POSES` - list of leaning poses
-* `SP_ACS` - sprite code for ACS (pulled from sprite jsons)
-* `SP_HAIR` - sprite code for HAIR (pulled from sprite jsons)
-* `SP_CLOTHES` - sprite code for CLOTHES (pulled from sprite jsons)
-* `EXPROP_TOPIC_MAP` - maps an exprop to list of related topics
-* `ACSTYPE_TOPIC_MAP` - maps asc type to its selector topic
+**NOTA:** Hay muchas constantes aquí. Solo se incluyen las que podrían necesitar cambiarse a menudo.
+* `POSES` - lista de poses sin apoyarse (non-leaning)
+* `L_POSES` - lista de poses apoyándose (leaning)
+* `SP_ACS` - código de sprite para ACS (extraído de los archivos JSON de sprites)
+* `SP_HAIR` - código de sprite para HAIR (peinado) (extraído de los archivos JSON de sprites)
+* `SP_CLOTHES` - código de sprite para CLOTHES (ropa) (extraído de los archivos JSON de sprites)
+* `EXPROP_TOPIC_MAP` - asocia un exprop a una lista de temas relacionados
+* `ACSTYPE_TOPIC_MAP` - asocia un tipo de accesorio a su tema selector
 
 ### 💾 Variables
-* `lean_acs_blacklist` - list of accessories that should disable leaning
+* `lean_acs_blacklist` - lista de accesorios que deberían deshabilitar el apoyarse (leaning)
 
 ### ⚙️ Funciones
-**NOTE:** there are lots of image generation functions here. Only including functions that might be used outside of here.
-* `init_acs` - initializes an accessory for later use. **required for all accessories**
-* `init_hair` - initalizes a hairstyle for later use. **required for all hairstyles**
-* `init_clothes_` - initializes clothes for later use. **required for all clothes**
-* `tryparsehair` - checks if the given hair string exists
-* `tryparseclothes` - checks if the given clothes string exists
-* `rm_acs` - removes an acs from the map
-* `lock_exprop_topics` - locks topics related to an exprop
-* `lock_acstype_topics` - locks topics related to an acs type
-* `unlock_exprop_topics` - unlocks topics related to an exprop
-* `unlock_acstype_topics` - unlocks topics related to an acs type
-* `get_sprite` - returns sprite object given sprite name and sprite type
+**NOTA:** Hay muchas funciones de generación de imágenes aquí. Solo se incluyen las funciones que podrían usarse fuera de este archivo.
+* `init_acs` - inicializa un accesorio para su uso posterior. **Requerido para todos los accesorios**
+* `init_hair` - inicializa un peinado para su uso posterior. **Requerido para todos los peinados**
+* `init_clothes_` - inicializa la ropa para su uso posterior. **Requerido para toda la ropa**
+* `tryparsehair` - comprueba si existe la cadena del peinado dado
+* `tryparseclothes` - comprueba si existe la cadena de la ropa dada
+* `rm_acs` - elimina un accesorio (acs) del mapa
+* `lock_exprop_topics` - bloquea los temas relacionados con un exprop
+* `lock_acstype_topics` - bloquea los temas relacionados con un tipo de accesorio (acs)
+* `unlock_exprop_topics` - desbloquea los temas relacionados con un exprop
+* `unlock_acstype_topics` - desbloquea los temas relacionados con un tipo de accesorio (acs)
+* `get_sprite` - devuelve el objeto sprite dado el nombre y tipo del sprite
 
 # -4
 [volver arriba ⬆️](#quicklinks)
 
 ## global (zz_poemgame)
-initializes some poemgame classes and functions
+Inicializa algunas clases y funciones del juego de poemas (poemgame).
 
 ### 🧩 Clases
-* MASPoemWord - version of PoemWord that includes Monika
+* `MASPoemWord` - versión de PoemWord que incluye a Monika.
 * MASPoemWordList - encapsulates MASPoemWords into a list
 
 ### ⚙️ Funciones
-* glitchWord - glitches the given text with odds for space / unicode. better to use giltchtext for fully glitched text.
+* `glitchWord` - aplica glitch al texto dado con probabilidades de espacio / unicode. Es mejor usar glitchtext para texto completamente glitcheado.
 
 # -3
 [volver arriba ⬆️](#quicklinks)
 
 ## mas_piano_keys (zz_pianokeys)
-initializes lots of backing framework for the piano game + menus
+Inicializa gran parte del framework del minijuego de piano y sus menús.
 
 ### 📥 Importaciones
 * pygame
 * os
 
 ### 🏷️ Constantes
-**NOTE:** contains a huge amount of constants. None are really useful outside of piano. Only going to mention somewhat important ones here.
-* NOTE_SIZE - controls how many notes are played before we try matching when not in SONG_MODE
+**NOTA:** Contiene una gran cantidad de constantes. Ninguna es realmente útil fuera del piano. Solo se mencionan las más importantes.
+* `NOTE_SIZE` - controla cuántas notas se tocan antes de intentar coincidir cuando no se está en SONG_MODE.
 
 ### 💾 Variables
-* log - log purely for piano keys. Dont use unless its piano related.
-* pnml_db - PianoNoteMatchList main database. Used to show what songs can be played
-* pnml_bk_db - PianoNoteMatchList backup database. Used for song matching in freestyle.
+* `log` - registro de depuración puramente para las teclas de piano. No usar a menos que esté relacionado con el piano.
+* `pnml_db` - base de datos principal de PianoNoteMatchList. Usada para mostrar qué canciones se pueden tocar.
+* `pnml_bk_db` - base de datos de respaldo de PianoNoteMatchList. Usada para coincidencia de canciones en modo libre.
 
 ### 🧩 Clases
-* PianoNoteMatch - represents a note phrase + lyrics in piano
-* PianoNoteMatchList - represents a list of PianoNoteMatches (aka a song) in piano
+* `PianoNoteMatch` - representa una frase de notas + letra en el piano.
+* `PianoNoteMatchList` - representa una lista de PianoNoteMatches (es decir, una canción) en el piano.
 
 ### ⚙️ Funciones
-**NOTE:** contains a huge amount of functions needed for JSON converting. None are useful outside of piano.
+**NOTA:** Contiene una gran cantidad de funciones necesarias para la conversión JSON. Ninguna es útil fuera del piano.
 
 # -2
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_anni` (`script-anniversary`)
-Declares helper anniversary build functions
-**NOTE:** contains a pointer copy to `persistent`
+Declara funciones auxiliares de construcción de aniversarios.
+**NOTA:** contiene una copia de puntero a `persistent`.
 
 ### 📥 Importaciones
 * `evhand`
@@ -825,62 +825,62 @@ Declares helper anniversary build functions
 * `datetime`
 
 ### ⚙️ Funciones
-* `build_anni` - builds an anniversary date using the `first_session` datetime and the given advancers
-* `build_anni_end` - same as `build_anni`, except gets the ending datetime of an anniversary
-* `isAnni` - checks if the today is an anniversary, using the given milestone
-* `isAnniWeek` - checks if today is a 1 week anniversary
-* `isAnniOneMonth` - checks if today is a 1 month anni
-* `isAnniThreeMonth` - checks if today is a 3 month anni
-* `isAnniSixMonth` - checks if today is a 6 month anni
-* `isAnniAny` - checks if today is any anni
-* `anniCount` - returns how many years the player has been with monika
-* `pastOneWeek` - True if player has been with monika for at least 1 week
-* `pastOneMonth` - True if player has been with monika for at least 1 month
-* `pastThreeMonths` - True if player has been with monika for at least 3 months
-* `pastSixMonths` - True if player has been with monika for at least six months
+* `build_anni` - construye una fecha de aniversario utilizando la fecha y hora de `first_session` y los avances dados
+* `build_anni_end` - igual que `build_anni`, excepto que obtiene la fecha y hora de finalización de un aniversario
+* `isAnni` - comprueba si hoy es un aniversario, utilizando el hito (milestone) dado
+* `isAnniWeek` - comprueba si hoy es un aniversario de 1 semana
+* `isAnniOneMonth` - comprueba si hoy es un aniversario de 1 mes
+* `isAnniThreeMonth` - comprueba si hoy es un aniversario de 3 meses
+* `isAnniSixMonth` - comprueba si hoy es un aniversario de 6 meses
+* `isAnniAny` - comprueba si hoy es cualquier aniversario
+* `anniCount` - devuelve cuántos años ha estado el jugador con Monika
+* `pastOneWeek` - Verdadero si el jugador ha estado con Monika por al menos 1 semana
+* `pastOneMonth` - Verdadero si el jugador ha estado con Monika por al menos 1 mes
+* `pastThreeMonths` - Verdadero si el jugador ha estado con Monika por al menos 3 meses
+* `pastSixMonths` - Verdadero si el jugador ha estado con Monika por al menos 6 meses
 
 ## mas_topics (script-topics)
-Initializes topic-related constants and helper functions
+Inicializa constantes relacionadas con temas y funciones auxiliares.
 
 ### 🏷️ Constantes
-* S_MOST_SEEN - percentage of seen topics. used in calculations for dividing topics into the seen groups. think of this as a percentage of the collection.
-* S_TOP_SEEN - percentage of seen topics considered to be the most often seen. used in calculations for dividing topics into seen groups. think of this as an upper percentile.
-* S_TOP_LIMIT - if the percentage of topics that fall under S_TOP_SEEN percentile is greater than this amount, then we use the S_MOST_SEEN percentage in dividing topics into seen groups.
-* UNSEEN - chance out of 100 that we select an unseen topic
-* SEEN - chance out of 100 that we select an already seen topic
-* MOST_SEEN - chance out of 100 that we select a topic that has is considered over-seen
+* `S_MOST_SEEN` - porcentaje de temas vistos. Usado en los cálculos para dividir los temas en los grupos de vistos. Piensa en esto como un porcentaje de la colección.
+* `S_TOP_SEEN` - porcentaje de temas vistos considerados como los más vistos. Usado en los cálculos para dividir los temas en grupos de vistos. Piensa en esto como un percentil superior.
+* `S_TOP_LIMIT` - si el porcentaje de temas que caen bajo el percentil S_TOP_SEEN es mayor que esta cantidad, entonces usamos el porcentaje S_MOST_SEEN al dividir los temas en grupos de vistos.
+* `UNSEEN` - probabilidad entre 100 de seleccionar un tema no visto.
+* `SEEN` - probabilidad entre 100 de seleccionar un tema ya visto.
+* `MOST_SEEN` - probabilidad entre 100 de seleccionar un tema que se considera sobre-visto.
 
 ## global (sprite-chart)
-Initializes MASMonika character object for hair/clothing/acs framework
+Inicializa el objeto de personaje MASMonika para el framework de peinado/ropa/accesorios.
 
 ### 📥 Importaciones
 * `math`
 * `namedtuple` (UNUSED)
 
 ### 🧩 Clases
-* `MASMonika` - represents Monika's clothes and hair and accessories
-* `MASPoseMap` - helper class for mapping poses to images.
-* `MASSpriteBase` - base class for all object-represented sprite sets
-* `MASSpriteFallbackBase` - base class for all object-represented sprite sets that can use `MASPoseMap` as a fallback system
-* `MASAccessory` - class representation of an accessory
-* `MASHair` - class representation of a hairstyle
-* `MASClothes` - class representation of clothes
+* `MASMonika` - representa la ropa, peinado y accesorios de Monika
+* `MASPoseMap` - clase auxiliar para mapear poses a imágenes.
+* `MASSpriteBase` - clase base para todos los conjuntos de sprites representados por objetos
+* `MASSpriteFallbackBase` - clase base para todos los conjuntos de sprites representados por objetos que pueden usar `MASPoseMap` como sistema de respaldo (fallback)
+* `MASAccessory` - representación en clase de un accesorio
+* `MASHair` - representación en clase de un peinado
+* `MASClothes` - representación en clase de la ropa
 
 ### ⚙️ Funciones
-* `mas_drawmonika` - drawing function used for DynamicDisplayables
+* `mas_drawmonika` - función de dibujo utilizada para DynamicDisplayables
 
 ## `mas_sprites` (sprite-chart)
-Programming points for sprites
+Puntos de programación para sprites.
 
 ### 📥 Importaciones
 * `store`
 
 ## `mas_background` (`zz_backgrounds`)
-prog points for `MASBackground`s should be defined here
+Los puntos de programación para `MASBackground`s deben definirse aquí.
 
 ## mas_poemgame_fun (zz_poemgame)
 Poemgame-related functions initalized here
-Everything here is suitable only for the poemgame, so not going to mention them here.
+Todo aquí es adecuado solo para el juego de poemas (poemgame), por lo que no se mencionará aquí.
 
 ## `mas_sprites` (`zz_spriteobjects`)
 general-use progpoints
@@ -889,53 +889,53 @@ general-use progpoints
 [volver arriba ⬆️](#quicklinks)
 
 ## `_mas_root` (definitions)
-contains very powerful functions. not for the faint of heart
+Contiene funciones muy potentes. No apto para cardíacos.
 
 ### 📥 Importaciones
 * `store`
 * `datetime`
 
 ### ⚙️ Funciones
-* `glitchtext` - copy of the existing glitchtext function. This was before I knew about `store`
+* `glitchtext` - copia de la función glitchtext existente. Esto fue antes de que supiera de `store`
 * `mangleFile` - mangles a file by messing with its bytes
 * `resetPlayerData` - resets `persistent` data. pretty dangerous
-* `initialSessionData` - resets session data to default
+* `initialSessionData` - restablece los datos de la sesión por defecto
 
 ## global (definitions)
 basically 4 billion startup-related stuff. Mostly small things that dont go anywhere else.
-Also is where some base keymap stuff is set (not custom keymaps).
+También es donde se configuran algunas distribuciones de teclado base (no personalizadas).
 
 ### 📥 Importaciones
 * `datetime`
 * `os`
 
 ### ⚙️ Funciones
-* `get_procs` - retreives list of running processes if on windows
-* `is_running` - checks if a process in the given list of process names is currently running
-* `is_file_present` - checks if a file is present
-* `mas_cvToDHM` - converts miniutes into a displayable form of hour / minutes
-* `mas_cvToHM` - converts minutes into hour / minutes
-* `mas_genDateRange` - generates a list of dates within a given range (exclusive)
-* `mas_isSTtoAny` - checks if a time object is within a suntime amount and an hour / minute amount
-* `mas_isSRtoAny` - checks if a time object is within sunrise and an hour / minute amount
-* `mas_isSStoAny` - checks if a time object is within sunset and an hour / minute amount
-* `mas_isAnytoST` - checks if a time object is within an hour / minute amount and a suntime amount
-* `mas_isAnytoSR` - checks if a time object is within an hour / minute amount and sunrise
-* `mas_isAnytoSS` - checks if a time object is within an hour / minute amount and sunset
-* `mas_isMNtoSR` - checks if a time object is wtihin midnight to sunrise
-* `mas_isSRtoN` - checks if a time object is within sunrise to noon
-* `mas_isNtoSS` - checks if a time object is within noon to sunset
-* `mas_isSStoMN` - checks if a time object is within sunset to midnight
-* `mas_isSunny` - checks if a time object is within sunrise to sunset
-* `mas_isNight` - checks if a time object is not within sunrise to sunset
-* `get_pos` - gets position of currently playing music
-* `delete_all_saves` - deletes all saved games. (basically useless)
-* `delete_character` - deletes a character file. (basically useless)
-* `pause` - seems to be a variant of pause? unsure of usage
-* `enumerate_steam` - returns installed Steam IDs from a steam install. Untested, unused, probably buggy
+* `get_procs` - recupera la lista de procesos en ejecución si está en Windows
+* `is_running` - comprueba si un proceso en la lista dada de nombres de procesos se está ejecutando actualmente
+* `is_file_present` - comprueba si un archivo está presente
+* `mas_cvToDHM` - convierte minutos en un formato visualizable de horas / minutos
+* `mas_cvToHM` - convierte minutos en horas / minutos
+* `mas_genDateRange` - genera una lista de fechas dentro de un rango dado (exclusivo)
+* `mas_isSTtoAny` - comprueba si un objeto de hora está dentro de una cantidad de suntime y una cantidad de hora / minuto
+* `mas_isSRtoAny` - comprueba si un objeto de hora está dentro del amanecer y una cantidad de hora / minuto
+* `mas_isSStoAny` - comprueba si un objeto de hora está dentro del atardecer y una cantidad de hora / minuto
+* `mas_isAnytoST` - comprueba si un objeto de hora está dentro de una cantidad de hora / minuto y una cantidad de suntime
+* `mas_isAnytoSR` - comprueba si un objeto de hora está dentro de una cantidad de hora / minuto y el amanecer
+* `mas_isAnytoSS` - comprueba si un objeto de hora está dentro de una cantidad de hora / minuto y el atardecer
+* `mas_isMNtoSR` - comprueba si un objeto de hora está dentro de la medianoche al amanecer
+* `mas_isSRtoN` - comprueba si un objeto de hora está dentro del amanecer al mediodía
+* `mas_isNtoSS` - comprueba si un objeto de hora está dentro del mediodía al atardecer
+* `mas_isSStoMN` - comprueba si un objeto de hora está dentro del atardecer a la medianoche
+* `mas_isSunny` - comprueba si un objeto de hora está dentro del amanecer al atardecer
+* `mas_isNight` - comprueba si un objeto de hora no está dentro del amanecer al atardecer
+* `get_pos` - obtiene la posición de la música que se está reproduciendo actualmente
+* `delete_all_saves` - elimina todas las partidas guardadas (básicamente inútil)
+* `delete_character` - elimina un archivo de personaje (básicamente inútil)
+* `pause` - parece ser una variante de pausa. Uso no confirmado
+* `enumerate_steam` - devuelve IDs de Steam instalados desde una instalación de Steam. No probado, no usado, probablemente con errores
 
 ## evhand (`event-handler`)
-Event menu constants and key functions. also contains some `Event` databases
+Constantes del menú de eventos y funciones clave. También contiene algunas bases de datos de `Event`.
 
 ### 📥 Importaciones
 * `store`
@@ -943,72 +943,72 @@ Event menu constants and key functions. also contains some `Event` databases
 * `datetime`
 
 ### 🏷️ Constantes
-* `LAST_SEEN_DELTA` - time delta used for determining if a topic has been seen recently
-* `RESTART_BLKLST` - list of topics that should **NOT** be pushed to the event stack on a restart if they were interrupted.
-* `IDLE_WHITELIST` - list of labels that are allowed in idle
+* `LAST_SEEN_DELTA` - diferencia de tiempo (time delta) utilizada para determinar si un tema se ha visto recientemente
+* `RESTART_BLKLST` - lista de temas que **NO** deberían añadirse a la pila de eventos al reiniciar si fueron interrumpidos.
+* `IDLE_WHITELIST` - lista de etiquetas que están permitidas en el modo inactivo (idle)
 
 ### 💾 Variables
-* `event_database` - `Event` database of main topics (random + pool)
-* `farewell_database` - `Event` database of farewells
-* `greeting_database` - `Event` database of greetings
+* `event_database` - base de datos de `Event` para los temas principales (aleatorios + pool)
+* `farewell_database` - base de datos de `Event` para las despedidas
+* `greeting_database` - base de datos de `Event` para los saludos
 
 ### ⚙️ Funciones
-* `addIfNew` - adds items to a list of they are not in there already
-* `addYearsetBlacklist` - adds an event label to the yearset blacklist
-* `isYearsetBlacklisted` - checks if an event label is yearset blacklisted
-* `tuplizeEventLabelList` - takes a list of keys and an `Event` database and returns a (prompt, label) list suitable for menu displaying
-* internalized versions of `isFuture`/`isPresent`/`isPast` (`Event` date comparison functions)
-* internalized versions of `hideEvent*`/`lockEvent*`/`unlockEvent*` (Easy `Event` hiding / locking / unlocking functions)
+* `addIfNew` - añade elementos a una lista si aún no están en ella
+* `addYearsetBlacklist` - añade una etiqueta de evento a la lista negra del conjunto de años
+* `isYearsetBlacklisted` - comprueba si una etiqueta de evento está en la lista negra del conjunto de años
+* `tuplizeEventLabelList` - toma una lista de claves y una base de datos de `Event` y devuelve una lista de (prompt, etiqueta) adecuada para mostrar en un menú
+* versiones internalizadas de `isFuture`/`isPresent`/`isPast` (funciones de comparación de fechas de `Event`)
+* versiones internalizadas de `hideEvent*`/`lockEvent*`/`unlockEvent*` (funciones fáciles para ocultar / bloquear / desbloquear `Event`s)
 
 ## global (event-rules)
-Initialzes static classes used for creating rule tuples for `Event`s
+Inicializa clases estáticas utilizadas para crear tuplas de reglas para `Event`s.
 
 ### 📥 Importaciones
 * `datetime`
 * `mas_utils`
 
 ### 🏷️ Constantes
-* `EV_RULE_...` - rule type identifiers for the rule dicts in Event objects
-* `EV_NUM_...` - numerical repeat rule constants + list of them
+* `EV_RULE_...` - identificadores de tipo de regla para los diccionarios de reglas en los objetos `Event`
+* `EV_NUM_...` - constantes de regla de repetición numérica + lista de ellas
 
 ### 🧩 Clases
-* `MASNumericalRepeatRule` - creates / modifies / checks numerical repeat rules. aka repeat every x days/weeks/months/year
-* `MASSelectiveRepeatRule` - creates / modifies / checks selective repeat rules. aka repeat when today matches this date/time criteria
-* `MASGreetingRule` - creates / modifies / checks greeting rules. These are for deciding random chance of a greeting and/or should skip visuals
-* `MASFarewellRule` - creates / modifies / checks farewell rules. These are for deciding random chance of a farewell
-* `MASAffectionRule` - creates / modifies/ checks affection rules. These are used to determine if farewells should be shown **NOT UNLOCKED**
-* `MASPriorityRule` - gives Events priority values. Usage may vary.
-* `MASUndoActionRule` - allows events to undo changes to their `action` property when outside a date range
-* `MASStripDatesRule` - clears `start_date` and `end_date` from events when outside a date range
+* `MASNumericalRepeatRule` - crea / modifica / comprueba reglas de repetición numérica. Es decir, repetir cada x días/semanas/meses/año
+* `MASSelectiveRepeatRule` - crea / modifica / comprueba reglas de repetición selectivas. Es decir, repetir cuando el día de hoy coincida con los criterios de fecha/hora
+* `MASGreetingRule` - crea / modifica / comprueba reglas de saludo. Estas sirven para decidir la probabilidad aleatoria de un saludo y/o si se deben omitir los elementos visuales
+* `MASFarewellRule` - crea / modifica / comprueba reglas de despedida. Estas sirven para decidir la probabilidad aleatoria de una despedida
+* `MASAffectionRule` - crea / modifica / comprueba reglas de afecto. Estas se utilizan para determinar si se deben mostrar las despedidas **NO DESBLOQUEADO**
+* `MASPriorityRule` - otorga valores de prioridad a los eventos (`Event`s). El uso puede variar.
+* `MASUndoActionRule` - permite que los eventos deshagan los cambios en su propiedad `action` cuando están fuera de un rango de fechas
+* `MASStripDatesRule` - limpia las propiedades `start_date` y `end_date` de los eventos cuando están fuera de un rango de fechas
 
 ## mas_pong (pong)
-Contains some label constants for pong. Nothing here would be useful outside of pong. These are mainly to help with label replacing API, but this is a bad idea for efficiency, so probably dont follow this paradigm. There is a renpy-native way of label mapping/replacing, so we should use that for api purposes.
+Contiene algunas constantes de etiquetas para pong. Nada aquí es útil fuera del juego de pong.
 
 ## global (screens)
-layout vars for the confirm quit popup, screens, and screen styles
-**NOTE:** screens and styles here are done via init_offset rules
+Variables de diseño para el mensaje de confirmación de salida, pantallas y estilos de pantalla.
+**NOTA:** Las pantallas y estilos aquí se realizan a través de reglas de init_offset.
 
 ### 💾 Variables
-* layout.QUIT_YES - message shown when user hits yes to the confirm quit popup
-* layout.QUIT_NO - message shown when user hits no to the confirm quit popup
+* `layout.QUIT_YES` - mensaje que se muestra cuando el usuario responde sí al cuadro de confirmación de salida.
+* `layout.QUIT_NO` - mensaje que se muestra cuando el usuario responde no al cuadro de confirmación de salida.
 
 ### styles
-**NOTE:** a large amount of styles. Not going to put them here.
+**NOTA:** Una gran cantidad de estilos. No se listarán aquí.
 
 ### screens
-**NOTE:** large amount of screens here. Only going to mention the custom / important ones.
-* preferences - this is where we add custom settings
-* twopane_scrollable_menu - the double paned scrollable menu, used int he Talk menu
-* scrollable_menu - single paned scrollable menu. Not generalized, so dont use this
-* mas_gen_scrollable_menu - generalized scrollable menu. Use this
-* mas_background_timed_jump - screen used to do timed menus
-* mas_generic_restart - a very generic retart menu. forgot what this is for
+**NOTA:** Gran cantidad de pantallas aquí. Solo se mencionarán las personalizadas / importantes.
+* preferences - aquí es donde añadimos ajustes personalizados
+* twopane_scrollable_menu - el menú desplazable de doble panel, usado en el menú de hablar
+* scrollable_menu - menú desplazable de un solo panel. No está generalizado, por lo que no debe usarse
+* mas_gen_scrollable_menu - menú desplazable generalizado. Úsalo
+* mas_background_timed_jump - pantalla utilizada para hacer menús temporizados
+* mas_generic_restart - un menú de reinicio genérico.
 
 ### 🧩 Clases
-* PauseDisplayable - custom Displayable that acts as a much better pause
+* PauseDisplayable - visualizable personalizado que actúa como una pausa mucho mejor
 
 ## mas_affection (script-affection)
-Audit log for the affection system.
+Registro de auditoría (Audit log) para el sistema de afecto.
 
 ### 📥 Importaciones
 * os
@@ -1017,41 +1017,41 @@ Audit log for the affection system.
 * store
 
 ### ⚙️ Funciones
-* `audit` - function for affection change auditing
+* `audit` - función para la auditoría de cambios de afecto
 
 ## `mas_globals` (`script-ch30`)
-Meant to initalize globals. not really used though.
+Pensado para inicializar variables globales. Aunque no se usa realmente.
 
 ### 💾 Variables
-* `dlg_workflow` - True if we are in the middle of dialogue, False otherwise
-* `show_vignette` - True if we should show the vignette mask everywhere, False means do not show
-* `show_lightning` - True if we should show lightning during idle, False means do not show
-* `lightning_chance` - 1 out of x chance that lightning will show during idle
-* `lightning_s_chance` - 1 out of x chance that the sayori lightning egg will show during idle
-* `show_s_light` - True if we show the sayori thunder egg, False if not
-* `text_speed_enabled` - True if text speed is enabled, False if not
-* `in_idle_mode` - True if in idle mode, False if not
-* `late_farewell` - True if a late farewell just happened
-* `last_minute_dt` - last minute calendar-related events were checked
-* `last_hour` - number of the hour we last ran `ch30_hour`
-* `last_day` - number of the day we last ran `ch30_day`
-* `returned_home_this_sesh` - True if this session started with a return home
+* `dlg_workflow` - Verdadero si estamos en medio de un diálogo, Falso en caso contrario
+* `show_vignette` - Verdadero si se debe mostrar la máscara de viñeta en todas partes, Falso si no
+* `show_lightning` - Verdadero si se deben mostrar relámpagos durante la inactividad, Falso si no
+* `lightning_chance` - 1 probabilidad entre x de que se muestren relámpagos durante la inactividad
+* `lightning_s_chance` - 1 probabilidad entre x de que se muestre el huevo de pascua del relámpago de Sayori durante la inactividad
+* `show_s_light` - Verdadero si se muestra el huevo de pascua del trueno de Sayori, Falso si no
+* `text_speed_enabled` - Verdadero si la velocidad del texto está habilitada, Falso si no
+* `in_idle_mode` - Verdadero si está en modo inactivo (idle), Falso si no
+* `late_farewell` - Verdadero si acaba de ocurrir una despedida tardía
+* `last_minute_dt` - último minuto en que se comprobaron los eventos relacionados con el calendario
+* `last_hour` - número de la hora en la que se ejecutó `ch30_hour` por última vez
+* `last_day` - número del día en el que se ejecutó `ch30_day` por última vez
+* `returned_home_this_sesh` - Verdadero si esta sesión comenzó con un regreso a casa
 
 ## mas_compliments (script-compliments)
-initializes compliment menu constants, the compliment database, and compliment quips
+Inicializa las constantes del menú de cumplidos, la base de datos de cumplidos y los diálogos de cumplidos.
 
 ### 💾 Variables
-* compliment_database - `Event` database of compliments
-* thanking_quips - single line quips used to thank player for compliments
+* `compliment_database` - base de datos de `Event` para los cumplidos.
+* `thanking_quips` - líneas de texto cortas utilizadas para agradecer al jugador por los cumplidos.
 
 ## mas_farewells (script-farewells)
-Sets up the farewell selection function
+Configura la función de selección de despedidas.
 
 ### ⚙️ Funciones
-* selectFarewell - selects the farewell to use. This does a bunch of algorithm stuff.
+* `selectFarewell` - selecciona la despedida a usar. Esto realiza varios procesos algorítmicos.
 
 ## `mas_greetings` (script-greetings)
-Sets up greeting types and the greeting selection function
+Configura los tipos de saludo y la función de selección de saludos.
 
 ### 📥 Importaciones
 * `store.mas_ev_data_ver` as `mas_edv`
@@ -1063,10 +1063,10 @@ Sets up greeting types and the greeting selection function
 * `TYPE_...` - greeting type constants
 
 ### ⚙️ Funciones
-* `selectGreeting` - selects a greeting to use. This does a bunch of algorithm stuff
+* `selectGreeting` - selecciona un saludo para usar. Esto realiza varios procesos algorítmicos
 
 ## global (script-introduction)
-Not sure why this is here.
+No estoy seguro de por qué está esto aquí.
 
 ### 📥 Importaciones
 * mas_affection
@@ -1081,45 +1081,45 @@ mood constants / database / functions
 * TYPE_* - mood types
 
 ### 💾 Variables
-* mood_db - `Event` database for moods
+* `mood_db` - base de datos de `Event` para los estados de ánimo.
 
 ### ⚙️ Funciones
-* getMoodType - gets the mood type for a given mood label
+* `getMoodType` - obtiene el tipo de estado de ánimo para una etiqueta de estado de ánimo dada.
 
 ## mas_ptod (script-python)
-Creates the console for python teaching
+Crea la consola para la enseñanza de Python.
 
 ### 📥 Importaciones
 * mas_utils
 
 ### 🏷️ Constantes
-**NOTE:** all constants in here are purely for the console. No usage outside of this store.
+**NOTA:** Todas las constantes aquí son puramente para la consola. No se usan fuera de este almacenamiento.
 
 ### ⚙️ Funciones
-* clr_cn - short variation of clear console function
-* ex_cn - short variation of exit console function
-* rst_cn - short variation of restart console function
-* w_cmd - short variation of write command function
-* x_cmd - short variation of execute command function
-* wx_cmd - does both writing and executing of a command
-* write_command - writes a command to the console. **Does NOT execute**
-* clear_console - clears the console history and the current line
-* restart_console - clears console history, current line, also displays the version text
-* exit_console - disables the console
-* exec_command - executes the currently written command. like pressing Enter
-* get_last_line - gets last line from console history
+* `clr_cn` - variante corta de la función de limpiar consola.
+* `ex_cn` - variante corta de la función de salir de la consola.
+* `rst_cn` - variante corta de la función de reiniciar la consola.
+* `w_cmd` - variante corta de la función de escribir comando.
+* `x_cmd` - variante corta de la función de ejecutar comando.
+* `wx_cmd` - realiza tanto la escritura como la ejecución de un comando.
+* `write_command` - escribe un comando en la consola. **NO lo ejecuta**.
+* `clear_console` - limpia el historial de la consola y la línea actual.
+* `restart_console` - limpia el historial de la consola, la línea actual y muestra el texto de la versión.
+* `exit_console` - desactiva la consola.
+* `exec_command` - ejecuta el comando actualmente escrito (como presionar Enter).
+* `get_last_line` - obtiene la última línea del historial de la consola.
 
 ## `mas_stories` (script-stories)
-story constants and database
+Constantes de historia y base de datos.
 
 ### 📥 Importaciones
 * `store`
 
 ### 💾 Variables
-* `story_database` - `Event` database of stories
+* `story_database` - base de datos de `Event` para las historias
 
 ## `global` (`script-topics`)
-functions core to the topic selection algorithm. Also seeds random.
+Funciones centrales para el algoritmo de selección de temas. También inicializa la semilla de aleatoriedad (seed).
 
 ### 📥 Importaciones
 * `random`
@@ -1127,42 +1127,42 @@ functions core to the topic selection algorithm. Also seeds random.
 * `evhand`
 
 ### ⚙️ Funciones
-* `remove_seen_labels` - removes labels that have already been seen from the given list
-* `mas_randomSelectAndRemove` - randomly selects an element from the given list and removes it from the list
-* `mas_randomSelectAndPush` - like `mas_randomSelectAndRemove`, but also pushes the event to the stack
-* `mas_insertSort` - insertion sort an item into a list
-* `mas_splitSeenEvents` - splits a list of seen events into seen and most seen
-* `mas_splitRandomEvents` - splits dict of events into seen and unseen
-* `mas_buildEventLists` - builds the unseen / seen / most seen event lists
-* `mas_buildSeenEventLists` - builds the seen / most seen event lists
-* `mas_rebuildEventLists` - rebuilds the unseen / seen / most seen event lists
+* `remove_seen_labels` - elimina de la lista dada las etiquetas que ya se han visto
+* `mas_randomSelectAndRemove` - selecciona aleatoriamente un elemento de la lista dada y lo elimina de la misma
+* `mas_randomSelectAndPush` - similar a `mas_randomSelectAndRemove`, pero también añade el evento a la pila (stack)
+* `mas_insertSort` - ordena por inserción un elemento en una lista
+* `mas_splitSeenEvents` - divide una lista de eventos vistos en "vistos" y "más vistos"
+* `mas_splitRandomEvents` - divide un diccionario de eventos en "vistos" y "no vistos"
+* `mas_buildEventLists` - construye las listas de eventos no vistos / vistos / más vistos
+* `mas_buildSeenEventLists` - construye las listas de eventos vistos / más vistos
+* `mas_rebuildEventLists` - reconstruye las listas de eventos no vistos / vistos / más vistos
 
 ## global (updater)
-Creates the custom displayable updater screen
+Crea la pantalla personalizada del actualizador.
 
 ### 🧩 Clases
-* MASUpdaterDisplayable - custom displayable that does better update checking than the stock update check screen
+* `MASUpdaterDisplayable` - visualizable personalizado que realiza una mejor verificación de actualizaciones que la pantalla estándar.
 
 ## global (updates_topics)
 one function
 
 ### ⚙️ Funciones
-* clearUpdateStructs - deletes update data to save space
+* `clearUpdateStructs` - elimina datos de actualización obsoletos para ahorrar espacio.
 
 ## global (`zz_backgrounds`)
-the default spaceroom is defined as a `MASBackground` here.
+La habitación espacial (spaceroom) por defecto se define como un `MASBackground` aquí.
 
 ## global (zz_calendar)
-Initializes calendar displayable
+Inicializa el calendario visualizable.
 
 ### 📥 Importaciones
 * json
 
 ### 🧩 Clases
-* MASCalendar - displayable that allows for a selectable calendar or a viewing calendar
+* `MASCalendar` - visualizable que permite un calendario interactivo o un calendario de solo lectura.
 
 ## mas_calendar (zz_calendar)
-Calendar database and functions for it
+Base de datos del calendario y funciones correspondientes.
 
 ### 📥 Importaciones
 * datetime
@@ -1170,24 +1170,24 @@ Calendar database and functions for it
 * renpy
 
 ### 💾 Variables
-* calendar_database - complicated dict of dicts for storing calendar events. See the code for more info.
+* `calendar_database` - diccionario complejo para almacenar eventos del calendario. Consulta el código para más detalles.
 
 ### ⚙️ Funciones
-* genFriendlyDispDate - creates display friendly date/time from a datetime (its a bit more complicated than that though)
-* save/loadCalendarDatabase - saving and loading
-* addEvent* - functions for adding Events to the calendar
-* addRepeatable* - functions for adding Repeatables to the calendar
-* removeEvent* - functions for removing Events from the calendar
-* removeRepeatable* - functions for removing Repeatables from the calendar
+* `genFriendlyDispDate` - genera una fecha/hora amigable para mostrar a partir de un objeto datetime (aunque es un poco más complejo que eso).
+* `save/loadCalendarDatabase` - guardar y cargar la base de datos.
+* `addEvent*` - funciones para añadir eventos al calendario.
+* `addRepeatable*` - funciones para añadir eventos repetibles al calendario.
+* `removeEvent*` - funciones para eliminar eventos del calendario.
+* `removeRepeatable*` - funciones para eliminar eventos repetibles del calendario.
 
 ## global (zz_graphicsmenu)
-creates the custom graphics menu displayable
+Crea el menú de configuración gráfica personalizado.
 
 ### 🧩 Clases
-MASGraphicsMenu - custom displayable for changing the render
+`MASGraphicsMenu` - visualizable personalizado para cambiar la configuración gráfica.
 
 ## `mas_hangman` (`zz_hangman`)
-initializes some hangman constants
+Inicializa algunas constantes del ahorcado (hangman).
 
 ### 📥 Importaciones
 * `store`
@@ -1195,17 +1195,17 @@ initializes some hangman constants
 * `random`
 
 ### 🏷️ Constantes
-* `MONI_WORDS` - list of monika's words
-* `EASY_MODE` - constant for easy hangman mode
-* `NORM_MODE` - constant for normal hangman mode
-* `HARD_MODE` - constant for hard hangman mode
+* `MONI_WORDS` - lista de palabras de Monika
+* `EASY_MODE` - constante para el modo fácil del ahorcado (hangman)
+* `NORM_MODE` - constante para el modo normal del ahorcado (hangman)
+* `HARD_MODE` - constante para el modo difícil del ahorcado (hangman)
 
 ### 💾 Variables
-* `hm_words` - dict of current selectable words by difficulty
-* `all_hm_words` - dict of all hangman words by difficulty
+* `hm_words` - diccionario de palabras seleccionables actuales por dificultad
+* `all_hm_words` - diccionario de todas las palabras del ahorcado por dificultad
 
 ## hkb_button (zz_hotkey_buttons)
-state vars for button enabling
+Variables de estado para habilitar botones.
 
 ### 💾 Variables
 * talk_enabled - True enables talk button, False disables
@@ -1214,7 +1214,7 @@ state vars for button enabling
 * movie_buttons_enabled - True enables play button, False disables (unused)
 
 ## `mas_hotkeys` (`zz_hotkeys`)
-state vars for hotkey enabling
+Variables de estado para habilitar combinaciones de teclas (hotkeys).
 
 ### 💾 Variables
 * `talk_enabled` - True enables talk hotkey, False disables
@@ -1226,7 +1226,7 @@ state vars for hotkey enabling
 * `no_window_hiding` - True disables window hiding, False enables
 
 ## songs (zz_music_selector)
-sets up music functions and the music menu
+Configura las funciones de música y el menú de música.
 
 ### 📥 Importaciones
 * os
@@ -1235,37 +1235,37 @@ sets up music functions and the music menu
 * mutagen.oggvorbis
 
 ### 🏷️ Constantes
-**NOTE:** all song names and filepaths are constants here (official songs, not custom songs)
-* PAGE_LIMIT - number of songs per page
+**NOTA:** Todos los nombres de canciones y rutas de archivo aquí son constantes (canciones oficiales, no personalizadas).
+* `PAGE_LIMIT` - número de canciones por página.
 
 ### 💾 Variables
 * current_track - currently playing song
 * selected_track - last selected track
-* menu_open - True if the music menu is open, False otherwise
-* music_choices - contains the music list
+* `menu_open` - Verdadero si el menú de música está abierto, Falso en caso contrario.
+* `music_choices` - contiene la lista de canciones.
 * music_pages - paginated music list
 
 ### ⚙️ Funciones
-* adjustVolume - adjusts volume of an audio channel
-* getVolume - gets volume of an audio channel
-* getPlayingMusicName - gets the name of the currently playing song
-* initMusicChoices - initializes the music menu
-* isInMusicList - checks if a song is int he music menu list
+* `adjustVolume` - ajusta el volumen de un canal de audio.
+* `getVolume` - obtiene el volumen de un canal de audio.
+* `getPlayingMusicName` - obtiene el nombre de la canción que se está reproduciendo actualmente.
+* `initMusicChoices` - inicializa el menú de música.
+* `isInMusicList` - comprueba si una canción está en la lista del menú de música.
 
 ## `global` (`zz_selector`)
-Declares displayable for selectables
+Declara el visualizable para los elementos seleccionables.
 
 ### 📥 Importaciones
 * `random`
 
 ### 🧩 Clases
-* `MASSelectableImageButtonDisplayable` - displayable for an image button that is associated with selectable.
+* `MASSelectableImageButtonDisplayable` - visualizable para un botón de imagen que está asociado con un elemento seleccionable.
 
 ### ⚙️ Funciones
-* `mas_filterUnlockGroup` - unlocks a selector for a group if it passes certain criteria
+* `mas_filterUnlockGroup` - desbloquea un selector para un grupo si cumple con ciertos criterios
 
 ## global (`zz_sprite_objects`)
-initializes `MASAccessory`, `MASHair`, and `MASClothes` objects
+Inicializa los objetos `MASAccessory`, `MASHair` y `MASClothes`.
 
 ## global (`zz_weather`)
 Weather objects are declared here. We also load weather data.
@@ -1273,7 +1273,7 @@ Weather objects are declared here. We also load weather data.
 # 0
 [volver arriba ⬆️](#quicklinks)
 
-This is considered the default init level when no number is provided.
+Este se considera el nivel de init predeterminado cuando no se proporciona un número.
 Additionally this init level covers:
 - `default` statements
 - `define` statements
@@ -1283,31 +1283,31 @@ Additionally this init level covers:
 - transforms (unless changed by init offset)
 
 ## mas_chess (chess)
-inits chess constants. None are useful outside of here.
+Inicializa constantes de ajedrez. Ninguna es útil fuera de aquí.
 
 ## global (definitions)
-inits a **ton** of stuff. Not going to list them here since there's just too many
+Inicializa una **tonelada** de cosas. No se listarán aquí porque son demasiadas.
 
 ### ⚙️ Funciones (key ones) 
-**NOTE: we should move these out of here. init 0 should be avoided for all functions.**
+**NOTA: deberíamos mover esto fuera de aquí. init 0 debe evitarse para todas las funciones.**
 * `mas_passedILY`
-* `mas_ILY` - sets ILY vars
+* `mas_ILY` - establece las variables de ILY (I Love You)
 * `mas_shouldKiss` 
 
 ## config (definitions)
 inits some config vars
 
 ## audio (definitions)
-all stock audio is defined here. Rain is added to this store as well.
+Todo el audio predeterminado se define aquí. La lluvia también se añade a este almacenamiento.
 
 ## mas_suntime (definitions)
-suntime-related constants and vars are defined here
+Las constantes y variables relacionadas con la posición del sol se definen aquí.
 
 ## times (definitions)
-times used in idle exp calcs
+Tiempos utilizados en los cálculos de experiencia por inactividad.
 
 ## xp (definitions)
-constants for amount of XP gained for things
+Constantes para la cantidad de experiencia ganada por diversas acciones.
 
 ## global (event-handler)
 inits import `Event` related functions
@@ -1317,34 +1317,34 @@ inits import `Event` related functions
 * datetime
 
 ### ⚙️ Funciones
-* `addEvent` - adds an `Event` object to an `Event` database. Core function used for every `Event` init.
+* `addEvent` - añade un objeto `Event` a una base de datos de `Event`. Función principal utilizada para cada init de `Event`.
 * `mas_hideEvent` - locks/derandoms/depools/deconditionals an event
-* `mas_hideEventLabel` - same as above but for an event label
+* `mas_hideEventLabel` - lo mismo que lo anterior pero para una etiqueta de evento
 * `mas_showEvent` - unlocks/randoms/pools an event
-* `mas_showEventLabel` - same as above but for an event label
+* `mas_showEventLabel` - lo mismo que lo anterior pero para una etiqueta de evento
 * `mas_lockEvent` - locks an event
-* `mas_lockEventLabel` - same as above but for an event label
+* `mas_lockEventLabel` - lo mismo que lo anterior pero para una etiqueta de evento
 * `mas_unlockEvent` - unlocks an event
-* `mas_unlockEventLabel` - same as bove but for an event label
-* global versions of isFuture/isPresent/isPast functions
-* `pushEvent` - push an Event to the Event stack
-* `queueEvent` - queues an Event to the Event stack
-* `popEvent` - pops the next Event from the stack.
-* `seen_event` - checks if an Event has been seen or is currently in the Event stack
-* `restartEvent` - pushes an interuppted Event back onto the Event stack if its not in the blacklist
-* `mas_isRstBlk` - checks if the given label is part of the blacklist
-* `mas_cleanJustSeen*` - functions for cleaning an Event list of things that were seen recently
-* `mas_unlockPrompt` - attempts to unlock a Pool Event
-* `mas_findEVL` - gets index of an eventlabel in the event list
-* `mas_inEVL` - checks if an eventlabel is in the event list
-* `mas_rmEVL` - removes an event label from the event list
-* `mas_rmallEVL` - removes all occurrences of an event label from event list
+* `mas_unlockEventLabel` - lo mismo que lo anterior pero para una etiqueta de evento
+* versiones globales de las funciones `isFuture`/`isPresent`/`isPast`
+* `pushEvent` - añade un evento a la pila de eventos
+* `queueEvent` - encola un evento en la pila de eventos
+* `popEvent` - extrae (pop) el siguiente evento de la pila.
+* `seen_event` - comprueba si un evento ha sido visto o está actualmente en la pila de eventos
+* `restartEvent` - devuelve un evento interrumpido a la pila de eventos si no está en la lista negra
+* `mas_isRstBlk` - comprueba si la etiqueta dada es parte de la lista negra
+* `mas_cleanJustSeen*` - funciones para limpiar una lista de eventos de cosas que se han visto recientemente
+* `mas_unlockPrompt` - intenta desbloquear un evento de tipo Pool
+* `mas_findEVL` - obtiene el índice de una etiqueta de evento en la lista de eventos
+* `mas_inEVL` - comprueba si una etiqueta de evento está en la lista de eventos
+* `mas_rmEVL` - elimina una etiqueta de evento de la lista de eventos
+* `mas_rmallEVL` - elimina todas las ocurrencias de una etiqueta de evento de la lista de eventos
 
 ## global (import_ddlc)
 1 function lol
 
 ### ⚙️ Funciones
-* dumpPersistentToFile - does what it says
+* dumpPersistentToFile - vuelca el persistente a un archivo
 
 ## config (options)
 key configuration vars
@@ -1366,54 +1366,54 @@ pong's displayable as well as other pong-stuff
 * math
 
 ### 🧩 Clases
-* PongDisplayable - displayable that runs pong
+* `PongDisplayable` - visualizable que ejecuta el minijuego de pong.
 
 ## global (progression)
-key functions for xp system
+Funciones clave para el sistema de experiencia (XP).
 
 ### ⚙️ Funciones
 * grant_xp - give some experience
-* get_level - returns the user's current level
+* `get_level` - devuelve el nivel actual del usuario.
 
 ## global (screens)
-a couple of functions
+Un par de funciones.
 
 ### ⚙️ Funciones
-* RigMouse - aka the mouse movement glitch
+* `RigMouse` - también conocido como el glitch del movimiento del mouse.
 * FinishEnterName 
 * FileActionMod - shows that save dialogue thing
 
 ## mas_layout (screens)
-Inits constants for layout adjustments, and some helper functions for them too
+Inicializa constantes para ajustes de diseño, y también algunas funciones auxiliares para ellas.
 
 ### 📥 Importaciones
 * store
 * mas_affection
 
 ### 🏷️ Constantes
-**NOTE:** this makes a ton of constants, only going to mention important ones here
-* QUIT_MAP - mapping of affection levels to what their QUIT messages should be
+**NOTA:** Esto crea una gran cantidad de constantes, solo se mencionarán las importantes aquí.
+* `QUIT_MAP` - mapeo de los niveles de afecto a lo que deberían ser sus mensajes de salida.
 
 ## global (script-affection)
-affection state vars, the final farewell displayable, surprise text code
+Variables de estado de afecto, el visualizable de la despedida final y el código de texto sorpresa.
 
 ### 💾 Variables
 * `mas_curr_affection` - current affection state
 * `mas_curr_affection_group` - current affection state group
 
 ### 🧩 Clases
-* MASFinalNoteDisplayable - displayable for the final farewell poem
+* `MASFinalNoteDisplayable` - visualizable para el poema de despedida final.
 
 ## global (script-apology)
 just apology related functions
 
 ### ⚙️ Funciones
-* `mas_checkApologies` - checks apologies and removes old ones
+* `mas_checkApologies` - comprueba las disculpas y elimina las antiguas
 
 ## global (script-ch30)
-Very wide variety of things. Kind of like definitions 2.
-Also retrieves currentuser, checks playername vars, checks for battery support, registers the background audio channel.
-Only going to mention some of the stuff here.
+Una variedad muy amplia de elementos. Algo así como una segunda parte de definitions.
+También recupera el usuario del sistema, comprueba las variables del nombre del jugador, verifica el soporte de batería y registra el canal de audio de fondo.
+Solo se mencionarán algunos elementos aquí.
 
 ### 📥 Importaciones
 * subprocess
@@ -1427,53 +1427,53 @@ Only going to mention some of the stuff here.
 * `mas_globals`
 
 ### 💾 Variables
-* `morning_flag` - True if it's currently morning, False if not. this is more like a previous state var.
+* `morning_flag` - Verdadero si es de mañana actualmente, Falso si no. Esto actúa más como una variable de estado previo.
 
 ### ⚙️ Funciones
-* `show_dialogue_box` - jumps to the talk menu
-* `pick_game` - jumps to Play menu
+* `show_dialogue_box` - salta al menú de hablar
+* `pick_game` - salta al menú de jugar
 * `mas_enable_quitbox` - enables monika's quit dialogue warning
 * `mas_disable_quitbox` - disables monika's quit dialogue warning
 * `mas_enable_quit` - enables quitting without monika knowing
 * `mas_disable_quit` - disables quitting without monika knowing
-* `mas_drawSpaceroomMasks` - draws the approrpriate window masks
-* `show_calendar` - shows the calendar. this is the callback for clicking the calendar button
-* `slow_dismiss` - callback for when Monika talks
-* `mas_isMorning` - checks if it's currently morning
-* `mas_shouldRain` - checks if it should rain based on current affection
-* `mas_forceRain` - forces rain art, sounds, and locks rain topics
+* `mas_drawSpaceroomMasks` - dibuja las máscaras de ventana apropiadas
+* `show_calendar` - muestra el calendario. Esta es la función de retorno (callback) al hacer clic en el botón del calendario
+* `slow_dismiss` - función de retorno (callback) para cuando Monika habla
+* `mas_isMorning` - comprueba si es de mañana actualmente
+* `mas_shouldRain` - comprueba si debería llover basado en el afecto actual
+* `mas_forceRain` - fuerza el arte y sonidos de lluvia, y bloquea los temas de lluvia
 * `mas_lockHair` - locks hair topics
 * `mas_resetIdleMode` - resets idle mode vars
 * `mas_enableTextSpeed` - enables text speed
 * `mas_disableTextSpeed` - disables text speed
 * `mas_resetTextSpeed` - enables or disables text speed depending on environment vars
-* `mas_isTextSpeedEnabled` - returns True if text speed is enabled, False if not
-* `mas_isGameUnlocked` - checks if given game is unlocked
-* `mas_unlockGame` - unlocks the given game
-* `mas_shouldChangeTime` - checks if we should change to day or night
-* `mas_check_player_derand` - checks saved derandom prefs and derandoms those topics
+* `mas_isTextSpeedEnabled` - devuelve Verdadero si la velocidad del texto está habilitada, Falso si no
+* `mas_isGameUnlocked` - comprueba si el juego dado está desbloqueado
+* `mas_unlockGame` - desbloquea el juego dado
+* `mas_shouldChangeTime` - comprueba si deberíamos cambiar a día o noche
+* `mas_check_player_derand` - comprueba las preferencias guardadas de charlar y des-aleatoriza esos temas
 
 ## gmr (script-greetings)
-Stuff related to the Listen option in the opendoor greeting
+Elementos relacionados con la opción de escuchar en el saludo de abrir la puerta.
 
 ### 💾 Variables
-* eardoor - list of unseen (or all) Listen options
-* `eardoor_all` - list of all the Listen options
+* `eardoor` - lista de opciones de escuchar no vistas (o todas).
+* `eardoor_all` - lista de todas las opciones de escuchar
 
 ## opendoor (script-greetings)
-Stuff related to the opendoor greeting
+Elementos relacionados con el saludo de abrir la puerta.
 
 ### 🏷️ Constantes
-* `MAX_DOOR` - I dont remember what this is for
-* `chance` - 1 out of x chance this greeting will appear
+* `MAX_DOOR` - no recuerdo para qué sirve esto
+* `chance` - 1 probabilidad entre x de que aparezca este saludo
 
 ## global (`script-topics`)
-bookmark and derandom functions
+Funciones de marcadores y des-aleatorización.
 
 ### ⚙️ Funciones
 * `mas_derandom_topic` - derandoms a topic
 * `mas_bookmark_topic` - bookmarks a topic
-* `mas_hasBookmarks` - checks if we have bookmarked topics
+* `mas_hasBookmarks` - comprueba si tenemos temas marcados como favoritos
 
 ## global (shake)
 We dont use this
@@ -1482,56 +1482,56 @@ We dont use this
 Splash messages are defined here
 
 ## global (sprite-chart)
-All of Monika's images are defined here
+Todas las imágenes de Monika se definen aquí.
 
 ## `mas_coffee` (sprite-chart)
 Coffee-related vars are defined here
 
 ## `mas_updater` (updater)
-inits a ton of updater related stuff
+Inicializa una tonelada de cosas relacionadas con el actualizador.
 
 ### 🏷️ Constantes
 * regular - update link
 * unstable - unstable link
-* timeout - timeout for update checking
+* `timeout` - tiempo de espera para comprobar actualizaciones.
 
 ### 💾 Variables
-* force - set to True to force an update check
+* `force` - establecido en Verdadero para forzar una comprobación de actualizaciones.
 
 ### ⚙️ Funciones
-* checkUpdate - checks for an update using Renpy's update checker
+* `checkUpdate` - comprueba si hay actualizaciones utilizando el actualizador nativo de Ren'Py.
 
 ## global (updates)
-functions related to update script migrations
+Funciones relacionadas con las migraciones de scripts de actualización.
 
 ### ⚙️ Funciones
-* removeTopicID - unsees a topic if it has been seen
-* `mas_eraseTopic` - removes an Event from its persistent database and lock db
-* `mas_transferTopic` - transfers an Event's data and lock db data to another Event
-* `mas_transferTopicSeen` - transfers an Event's seen data to another Event
+* `removeTopicID` - marca un tema como no visto si ya ha sido visto.
+* `mas_eraseTopic` - elimina un evento de su base de datos persistente y de la base de datos de bloqueo
+* `mas_transferTopic` - transfiere los datos y los datos de la base de datos de bloqueo de un evento a otro
+* `mas_transferTopicSeen` - transfiere los datos de visto de un evento a otro
 * adjustTopicIDs - removes / transfers an Event's seen status
-* updateTopicIDs - updates a dict of Event's seen statuses
-* updateGameFrom - runs update scripts in the proper order
+* `updateTopicIDs` - actualiza un diccionario del estado visto de los eventos (`Event`).
+* `updateGameFrom` - ejecuta los scripts de actualización en el orden adecuado.
 
 ## updates (updates_topics)
-mapping system for update script migrations
+Sistema de mapeo para las migraciones de los scripts de actualización.
 
 ### 💾 Variables
-* `version_updates` - dict that maps a version to its next update version
-* `topics` - dict that maps a version to the topic adjustments it requires
+* `version_updates` - diccionario que asocia una versión con su siguiente versión de actualización
+* `topics` - diccionario que asocia una versión con los ajustes de temas que requiere
 
 ## global (zz_calendar)
-declares some runtime functions, adds Repeatables to the calendar.
+Declara algunas funciones en tiempo de ejecución, añade eventos repetibles al calendario.
 
 ### 📥 Importaciones
 * mas_calendar
 
 ### ⚙️ Funciones
-* `mas_calDropOverlayShield` - enables input for the calendar overlay
-* `mas_calHideOverlay` - hides the calendar overlay
-* `mas_calIsVisible_ovl` - checks if the calendar overlay is visible
-* `mas_calRaiseOverlayShield` - disables input for the calendar overlay
-* `mas_calShowOverlay` - shows the calendar overlay, if not already showing
+* `mas_calDropOverlayShield` - habilita la entrada para la superposición del calendario
+* `mas_calHideOverlay` - oculta la superposición del calendario
+* `mas_calIsVisible_ovl` - comprueba si la superposición del calendario es visible
+* `mas_calRaiseOverlayShield` - deshabilita la entrada para la superposición del calendario
+* `mas_calShowOverlay` - muestra la superposición del calendario, si no se está mostrando ya
 
 ## `mas_dockstat` (`zz_dockingstation`)
 not core, but still important functions
@@ -1541,30 +1541,30 @@ not core, but still important functions
 * `cPickle`
 
 ### ⚙️ Funciones
-* `setMoniSize` - does some calculating to figure out the appropriate Monika filesize
+* `setMoniSize` - realiza algunos cálculos para determinar el tamaño de archivo de Monika adecuado
 
 ## global (`zz_hotkeys`)
-basically all the hotkey-related functions are here. I'm only listing the public ones.
+Básicamente todas las funciones relacionadas con las teclas de acceso rápido (hotkeys) están aquí. Solo se listan las públicas.
 
 ### ⚙️ Funciones
-* `mas_HKRaiseShield` - disables the t/m/p hotkeys
-* `mas_HKDropShield` - enables the t/m/p hotkeys
-* `mas_HKIsEnabled` - checks if the t/m/p hotkeys are enabled
-* `mas_HKCanQuietMusic` - checks if we can lower or stop the music
-* `enable_esc` - enables the game menu / escape key (via `quick_menu`)
-* `disable_esc` - disables the game menu / escape key (via `quick_menu`)
-* `set_keymaps` - inits the keymaps
+* `mas_HKRaiseShield` - deshabilita las teclas rápidas de hablar/música/jugar (t/m/p)
+* `mas_HKDropShield` - habilita las teclas rápidas de hablar/música/jugar (t/m/p)
+* `mas_HKIsEnabled` - comprueba si las teclas rápidas de hablar/música/jugar (t/m/p) están habilitadas
+* `mas_HKCanQuietMusic` - comprueba si podemos bajar o detener la música
+* `enable_esc` - habilita el menú de juego / tecla Escape (a través de `quick_menu`)
+* `disable_esc` - deshabilita el menú de juego / tecla Escape (a través de `quick_menu`)
+* `set_keymaps` - inicializa el mapa de teclado
 
 ## global (`zz_hotkey_buttons`)
-inits runtime hotkey button functions, as well as shows the buttons
+Inicializa las funciones de los botones de teclas rápidas en tiempo de ejecución, además de mostrar los botones.
 
 ### ⚙️ Funciones
-* `HKBHideButtons` - hides the buttons
-* `HKBShowButtons` - shows the buttons
-* `mas_HKBRaiseShield` - disables the buttons
-* `mas_HKBDropShield` - enables the buttons
-* `mas_HKBIsEnabled` - checks if the buttons are enabled
-* `mas_HKBIsVisible` - checks if the buttons are visible
+* `HKBHideButtons` - oculta los botones
+* `HKBShowButtons` - muestra los botones
+* `mas_HKBRaiseShield` - deshabilita los botones
+* `mas_HKBDropShield` - habilita los botones
+* `mas_HKBIsEnabled` - comprueba si los botones están habilitados
+* `mas_HKBIsVisible` - comprueba si los botones son visibles
 * `MovieOverlayHideButtons` - hides movie buttons
 * `MovieOverlayShowButtons` - shows movie buttons
 
@@ -1578,15 +1578,15 @@ declars music-related functions
 * `dec_musicvol` - decreases music channel volume
 * `inc_musicvol` - increases music channel volume
 * `mute_music` - mutes music channel
-* `play_song` - plays a song onto the music channel
-* `mas_startup_song` - starts playing the `persistent`.current_track
-* `select_music` - runs the music selection menu
+* `play_song` - reproduce una canción en el canal de música
+* `mas_startup_song` - comienza a reproducir `persistent.current_track`
+* `select_music` - ejecuta el menú de selección de música
 
 ## `mas_poems` (`zz_poems`)
-defines poems database
+Define la base de datos de poemas.
 
 ## global (`zz_shields`)
-defines shield functions
+Define las funciones de protección (shield).
 
 ### ⚙️ Funciones
 * `mas_DropShield_core` - enables core interactions
@@ -1597,29 +1597,29 @@ defines shield functions
 * `mas_RaiseShield_mumu` - disables music-menu-breaking interactions
 * `mas_DropShield_idle` - enables idle-breaking interactions
 * `mas_RaiseShield_idle` - disables idle-breaking interactions
-* `mas_MUMUDropShield` - enables the music menu
-* `mas_MUMURaiseShield` - disables the music menu
-* `mas_dlgToIdleShield` - transitions between dlg and idle mode
-* `mas_coreToIdleShield` - transitions between core and idle mode
-* `mas_mumuToIdleShield` - transitions between music menu and idle mode
+* `mas_MUMUDropShield` - habilita el menú de música
+* `mas_MUMURaiseShield` - deshabilita el menú de música
+* `mas_dlgToIdleShield` - realiza la transición entre el modo de diálogo y el modo inactivo (idle)
+* `mas_coreToIdleShield` - realiza la transición entre el modo principal y el modo inactivo (idle)
+* `mas_mumuToIdleShield` - realiza la transición entre el menú de música y el modo inactivo (idle)
 
 ## global (`zz_reactions`)
-Public versions of some key reaction functions
+Versiones públicas de algunas funciones de reacción clave.
 
 ### ⚙️ Funciones
 * `addReaction` - adds file reactions
-* `mas_checkReactions` - checks file reactions
-* `mas_getSpriteObjInfo` - gets sprite info from sprite reactions list
-* `mas_finishSpriteObjInfo` - cleanup actions for sprite reactions
+* `mas_checkReactions` - comprueba las reacciones a archivos
+* `mas_getSpriteObjInfo` - obtiene información de los sprites desde la lista de reacciones a sprites
+* `mas_finishSpriteObjInfo` - acciones de limpieza para las reacciones a sprites
 
 ## `global` (`zz_weather`)
-functions for rolling weather chances
+Funciones para calcular las probabilidades de cambio de clima.
 
 ### ⚙️ Funciones
-* `shouldRainToday` - checks if it should rain today
+* `shouldRainToday` - comprueba si debería llover hoy
 
 ## `global` (`zz_windowreacts`)
-checks for window reactability
+Comprueba la reactividad de la ventana de juego.
 
 ### 📥 Importaciones
 * `os`
@@ -1629,31 +1629,31 @@ checks for window reactability
 * `balloontip` - nix only
 
 ### 💾 Variables
-* `win_notif_quips` - notification quips for windows
-* `other_notif_quips` - notification quips for nix
+* `win_notif_quips` - frases de notificación para Windows
+* `other_notif_quips` - frases de notificación para Linux/macOS
 
 ### ⚙️ Funciones
-* `mas_canCheckActiveWindow` - checks if we can check the active window
-* `mas_getActiveWindow` - gets the active window name
-* `mas_isFocused` - checks if MAS is currently focused
-* `mas_isInActiveWindow` - checks if keywords are in the active window name
+* `mas_canCheckActiveWindow` - comprueba si podemos verificar la ventana activa
+* `mas_getActiveWindow` - obtiene el nombre de la ventana activa
+* `mas_isFocused` - comprueba si MAS está enfocado actualmente
+* `mas_isInActiveWindow` - comprueba si hay palabras clave en el nombre de la ventana activa
 * `mas_clearNotifs` - clears notifications that we generated
-* `mas_checkforWindowReacts` - checks if a windowreaction should occur and queues it
-* `mas_resetWindowReacts` - unlocks window reactions in window react db
-* `mas_updateFilterDict` - updates filter dict
+* `mas_checkforWindowReacts` - comprueba si debería ocurrir una reacción a la ventana y la encola
+* `mas_resetWindowReacts` - desbloquea las reacciones de ventana en la base de datos correspondiente
+* `mas_updateFilterDict` - actualiza el diccionario de filtros
 * `mas_addBlacklistReact` 
 * `mas_removeBlacklistReact`
-* `mas_notifsEnabledforGroup` - checks if notifications are enabled for a group
-* `mas_unlockFailedWRS` - unlocks a window react if it failed to be shown
-* `mas_tryShowNotificationOSX` - trys to show a notification on mac
-* `mas_tryShowNotificationLinux` - trys to show a notification on linux
+* `mas_notifsEnabledforGroup` - comprueba si las notificaciones están habilitadas para un grupo
+* `mas_unlockFailedWRS` - desbloquea una reacción de ventana si no se pudo mostrar
+* `mas_tryShowNotificationOSX` - intenta mostrar una notificación en macOS
+* `mas_tryShowNotificationLinux` - intenta mostrar una notificación en Linux
 
 # 1
 [volver arriba ⬆️](#quicklinks)
 
 ## mas_chess (chess)
-huge number of chess constants, chess dialogue vars, as well as chess checking functions.
-Also initializes the dialogue actions map and the chess quiplists
+Una gran cantidad de constantes de ajedrez, variables de diálogo de ajedrez y funciones de comprobación de ajedrez.
+También inicializa el mapa de acciones de diálogo y las listas de frases de ajedrez.
 
 ### 📥 Importaciones
 * `os`
@@ -1663,56 +1663,56 @@ Also initializes the dialogue actions map and the chess quiplists
 * `quit_game` - enables quitting a chess match
 
 ### ⚙️ Funciones
-* `isInProgressGame` - checks if a pgn game is valid and in progress
+* `isInProgressGame` - comprueba si una partida pgn es válida y está en progreso
 
 ## global (defintions)
-Properly sets `persistent.steam`
+Configura correctamente `persistent.steam`.
 
 ## mas_randchat (definitions)
-Sets up the random chatter functions and constants
+Configura las funciones y constantes de la charla aleatoria.
 
 ### ⚙️ Funciones
 * `adjustRandFreq` - adjusts random chatter frequency given a slider value
 * `getRandChatDisp` - converts random chatter frequency into a display string
 
 ## evhand (event-handler)
-Core action functions for `Event`'s usage. All of this stuff should be internal only.
+Funciones de acción centrales para el uso de `Event`. Todo este contenido debería ser de uso interno únicamente.
 
 # 2
 [volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
-Creates coffee related functions, also various other functions
+Crea funciones relacionadas con el café, y también varias otras funciones.
 
 ### ⚙️ Funciones
 * `mas_brewCoffee` - starts brewing coffee
 * `mas_drinkCoffee` - starts drinking coffee
-* `mas_isCoffeeTime` - checks if its coffee time
+* `mas_isCoffeeTime` - comprueba si es la hora del café
 * `mas_resetCoffee` - resets coffee vars
-* `mas_canShowRisque` - checks if we can show risque content
-* `mas_getPlayerAge` - gets the player age
-* `mas_getRPYFiles` - gets list of rpy files in the game dir
-* `mas_hasRPYFiles` - checks if there are rpy files in the game dir
-* `mas_is18Over` - checks if the player is over 18
-* `mas_isFirstSeshDay` - checks if given date is the first session date
-* `mas_pastOneDay` - checks if a one day has passed since a given `datetime.date` or `datetime.datetime`
-* `mas_timePastSince` - checks if a given amount of time passed since a given `datetime.date` or `datetime.datetime`
+* `mas_canShowRisque` - comprueba si podemos mostrar contenido picante (risque)
+* `mas_getPlayerAge` - obtiene la edad del jugador
+* `mas_getRPYFiles` - obtiene la lista de archivos rpy en el directorio del juego
+* `mas_hasRPYFiles` - comprueba si hay archivos rpy en el directorio del juego
+* `mas_is18Over` - comprueba si el jugador es mayor de 18 años
+* `mas_isFirstSeshDay` - comprueba si la fecha dada es la de la primera sesión
+* `mas_pastOneDay` - comprueba si ha pasado un día desde un objeto `datetime.date` o `datetime.datetime` dado
+* `mas_timePastSince` - comprueba si ha pasado una cantidad de tiempo determinada desde un objeto `datetime.date` o `datetime.datetime` dado
 
 ## global (script-affection)
-Creates the final farewell poem
+Crea el poema de despedida final.
 
 # 4
 [volver arriba ⬆️](#quicklinks)
 
 ## global (definitions)
-makes the `mas_randchat` store globally available
+Hace que el almacenamiento `mas_randchat` esté disponible de forma global.
 
 ## `global` (`event-handler`)
-Maps event databases to codes and cleans yearset baclkist
+Mapea las bases de datos de eventos a códigos y limpia la lista negra del conjunto de años.
 
 ### ⚙️ Funciones
-* `mas_lastSeenInYear` - checks if an event label was last seen in a given year
-* `mas_lastSeenLastYear` - checks if an event label was last seen last year
+* `mas_lastSeenInYear` - comprueba si una etiqueta de evento se vio por última vez en un año determinado
+* `mas_lastSeenLastYear` - comprueba si una etiqueta de evento se vio por última vez el año pasado
 
 ## `mas_gtod` (`script-grammar`)
 grammar tip helper functions
@@ -1722,7 +1722,7 @@ grammar tip helper functions
 * `evhand`
 
 ### ⚙️ Funciones
-* `has_day_past_tip` - checks if a tip has been seen and a day has past
+* `has_day_past_tip` - comprueba si se ha visto un consejo y ha pasado un día
 
 ## global (script-holidays)
 Poems are defined here
@@ -1731,95 +1731,95 @@ Poems are defined here
 adjust islands flag if needed
 
 ## `mas_ptod` (`script-python`)
-declares helper functions for python tips
+Declara funciones auxiliares para los consejos de Python.
 
 ### 📥 Importaciones
 * `datetime`
 * `evhand`
 
 ### ⚙️ Funciones
-* `has_day_past_tip` - checks if a tip has been seen and a day has past
-* `has_day_past_tips` - multiple arg version of above function
+* `has_day_past_tip` - comprueba si se ha visto un consejo y ha pasado un día
+* `has_day_past_tips` - versión con múltiples argumentos de la función anterior
 
 ## global (updates)
-Runs pre-script topics update code. Not really used
+Ejecuta código de actualización de temas antes del script. Realmente no se utiliza.
 
 ## `mas_calendar` (`zz_calendar`)
-calendar functions and season setting
+Funciones de calendario y configuración de la estación del año.
 
 ### ⚙️ Funciones
-* `addSeasonEvents` - adds seasons to calendar
+* `addSeasonEvents` - añade las estaciones del año al calendario
 
 # 5
 [volver arriba ⬆️](#quicklinks)
 
-Every topic is created at this init level. Avoid using this init level for anything else.
-We also use this init to generate the backup notes.
+Cada tema se crea a este nivel de init. Evita usar este nivel de init para cualquier otra cosa.
+También usamos este init para generar las notas de la copia de seguridad.
 
 # 6
 [volver arriba ⬆️](#quicklinks)
 
 ## `global` (`event-handler`)
-Creates all event database, also key functions
+Crea todas las bases de datos de eventos, así como funciones clave.
 
 ### ⚙️ Funciones
-* `mas_getEV` - gets an event object via label
-* `mas_getEVCL` - only for calendar use.
-* `mas_hideEVL` - hides an event, using a code to determine database
-* `mas_lockEVL` - locks an event, using a code to determine database
-* `mas_showEVL` - shows an event, using a code to determine database
-* `mas_stripEVL` - strips conditional and action from an event, also removes from event list
-* `mas_unlockEVL` - unlocks an event, using a code to determine database`
+* `mas_getEV` - obtiene un objeto de evento (`Event`) mediante su etiqueta
+* `mas_getEVCL` - de uso exclusivo para el calendario.
+* `mas_hideEVL` - oculta un evento utilizando un código para determinar la base de datos
+* `mas_lockEVL` - bloquea un evento utilizando un código para determinar la base de datos
+* `mas_showEVL` - muestra un evento utilizando un código para determinar la base de datos
+* `mas_stripEVL` - elimina la condición y acción de un evento, y lo quita de la lista de eventos
+* `mas_unlockEVL` - desbloquea un evento utilizando un código para determinar la base de datos
 
 # 9
 [volver arriba ⬆️](#quicklinks)
 
 ## global (updates_topics)
-Runs the label that inits the `updates` store with update mapping data.
+Ejecuta la etiqueta que inicializa el almacenamiento `updates` con los datos de mapeo de actualización.
 
 # 10
 [volver arriba ⬆️](#quicklinks)
 
 ## mas_anni (script-anniversary)
-Sets up anniversary database as well as key anniversary adjusting functions
+Configura la base de datos de aniversarios, así como funciones clave para el ajuste de aniversarios.
 
 ### 🏷️ Constantes
-* `ANNI_LIST` - list of anniversaries in order of potential appearance
+* `ANNI_LIST` - lista de aniversarios en orden de aparición potencial
 
 ### 💾 Variables
-* `anni_db` - `Event` database for anniversaries
+* `anni_db` - base de datos de `Event` para los aniversarios
 
 ### ⚙️ Funciones
-* `_month_adjuster` - adjusts months for a new start date
-* `_day_adjuster` - adjust days for a new start date
-* `add_cal_annis` - adds anniversaries to the calendar
-* `clean_cal_annis` - cleans anniversaries from the calendar
+* `_month_adjuster` - ajusta los meses para una nueva fecha de inicio
+* `_day_adjuster` - ajusta los días para una nueva fecha de inicio
+* `add_cal_annis` - añade aniversarios al calendario
+* `clean_cal_annis` - limpia aniversarios del calendario
 * `reset_annis` - resets all anniversaries using a new start date
-* `unlock_past_annis` - unlocks all anniversaries that are past the current date
+* `unlock_past_annis` - desbloquea todos los aniversarios que ya pasaron de la fecha actual
 
 ## global (script-greetings)
-This is just for the Listen option for the greetings. It removes seen labels and does resets if necessary.
+Esto es solo para la opción de escuchar de los saludos. Elimina las etiquetas vistas y realiza reinicios si es necesario.
 
 ## global (updater)
-Declares the background update check function
+Declara la función de comprobación de actualizaciones en segundo plano.
 
 ### ⚙️ Funciones
-* `mas_backgroundUpdateCheck` - launches the background update check thread
+* `mas_backgroundUpdateCheck` - inicia el hilo de comprobación de actualizaciones en segundo plano
 
 ## global (updates)
-Runs the version update migration scripts.
+Ejecuta los scripts de migración de actualización de versión.
 
 ## global (`zz_hangman`)
-Inits the wordlists for hangman
+Inicializa las listas de palabras para el ahorcado (hangman).
 
 ## songs (zz_music_selector)
-sets `music_volume` to the current volume of the music channel
+Establece `music_volume` al volumen actual del canal de música.
 
 ## global (zz_music_selector)
-Properly sets the custom music directory, current track and the available music choices.
+Configura correctamente el directorio de música personalizada, la pista actual y las opciones de música disponibles.
 
 ## global (`zz_poems`)
-defines `MASPoem` class
+Define la clase `MASPoem`.
 
 ## global (`zz_weather`)
 Weather class
@@ -1831,24 +1831,24 @@ Weather class
 [volver arriba ⬆️](#quicklinks)
 
 ## global (script-topics)
-Initializes the seen lists. They are not built until later.
+Inicializa las listas de vistos. No se construyen hasta más tarde.
 
 ### 💾 Variables
-* `mas_rev_unseen` - list of unseen `Event`s
-* `mas_rev_seen` - list of seen `Event`s
-* `mas_rev_mostseen` - list of most seen `Event`s
+* `mas_rev_unseen` - lista de eventos (`Event`s) no vistos
+* `mas_rev_seen` - lista de eventos (`Event`s) vistos
+* `mas_rev_mostseen` - lista de eventos (`Event`s) más vistos
 
 ## `mas_poems` (`zz_poems`)
-defines key poem-realted functions
+Define funciones clave relacionadas con poemas.
 
 # 15
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_affection` (`script-affection`)
-Contains all the affection programming points, the logic to run those programming points, and wrapper functions around the core affection state comparators.
-Also initializes the variying talk / play menu quips
-**NOTE:** Makes a reference copy of the `persistent`
-**NOTE:** Makes a reference copy of the `layout` store.
+Contiene todos los puntos de programación de afecto, la lógica para ejecutarlos y funciones de envoltura alrededor de los comparadores principales de estados de afecto.
+También inicializa los diálogos variantes de los menús de hablar y jugar.
+**NOTA:** Realiza una copia de referencia de `persistent`.
+**NOTA:** Realiza una copia de referencia del almacenamiento `layout`.
 
 ### 📥 Importaciones
 * `store`
@@ -1856,15 +1856,15 @@ Also initializes the variying talk / play menu quips
 * `mas_layout`
 
 ### ⚙️ Funciones
-**NOTE:** Most of these are programming points. No need to list them here
-* `runAffPPs` - runs the affection state programming points
-* `runAffGPPs` - runs the affection state group programming points
+**NOTA:** La mayoría de estos son puntos de programación. No hay necesidad de listarlos aquí.
+* `runAffPPs` - ejecuta los puntos de programación del estado de afecto
+* `runAffGPPs` - ejecuta los puntos de programación del grupo de estado de afecto
 
 # 20
 [volver arriba ⬆️](#quicklinks)
 
 ## global (script-affection)
-Declares all the globally available affection functions and poems
+Declara todas las funciones de afecto y poemas disponibles globalmente.
 
 ### 📥 Importaciones
 * `datetime`
@@ -1872,45 +1872,45 @@ Declares all the globally available affection functions and poems
 * `mas_utils`
 
 ### 💾 Variables
-* `mas_apology_reason` - the reason to apologize
+* `mas_apology_reason` - la razón para disculparse
 
 ### ⚙️ Funciones
 * `mas_FreezeGoodAffExp` - freezes affection gains
 * `mas_FreezeBadAffExp` - freezes affection losses
-* `mas_FreezeBothAffExp` - freezes affection gains and losses
+* `mas_FreezeBothAffExp` - congela las ganancias y pérdidas de afecto
 * `mas_UnfreezeGoodAffExp` - unfreezes affection gains
 * `mas_UnfreezeBadAffExp` - unfreezes affection losses
-* `mas_UnfreezeBothAffExp` - unfreezes affection gains and losses
-* `mas_betweenAff` - checks if affection is between 2 states
-* `mas_compareAff` - compare-to function for comparing affection states
-* `mas_compareAffG` - compare-to function for comparing affection group states
-* `mas_isMoniBroken` - checks if current affection is broken (or lower/higher)
-* `mas_isMoniDis` - checks if current affection is distressed (or lower/higher)
-* `mas_isMoniUpset` - checks if current affection is upset (or lower/higher)
-* `mas_isMoniNormal` - checks if current affection is normal (or lower/higher)
-* `mas_isMoniHappy` - checks if current affection is happy (or lower/higher)
-* `mas_isMoniAff` - checks if current affection is affectionate (or lower/higher)
-* `mas_isMoniEnamored` - checks if current affection is enamored (or lower/higher)
-* `mas_isMoniLove` - checks if current affection is love (or lower/higher)
-* `mas_isMoniGSad` - checks if current affection group is sad (or lower/higher)
-* `mas_isMoniGNormal` - checks if current affection group is normal (or lower/higher)
-* `mas_isMoniGHappy` - checks if current affection group is happy (or lower/higher)
-* `mas_updateAffectionExp` - sets the affection states to the correct value and runs affection programming points when appropriate
+* `mas_UnfreezeBothAffExp` - descongela las ganancias y pérdidas de afecto
+* `mas_betweenAff` - comprueba si el afecto está entre 2 estados
+* `mas_compareAff` - función de comparación para contrastar estados de afecto
+* `mas_compareAffG` - función de comparación para contrastar estados de grupos de afecto
+* `mas_isMoniBroken` - comprueba si el afecto actual está roto (o es menor/mayor)
+* `mas_isMoniDis` - comprueba si el afecto actual está en angustiado (o es menor/mayor)
+* `mas_isMoniUpset` - comprueba si el afecto actual está molesto (o es menor/mayor)
+* `mas_isMoniNormal` - comprueba si el afecto actual es normal (o es menor/mayor)
+* `mas_isMoniHappy` - comprueba si el afecto actual es feliz (o es menor/mayor)
+* `mas_isMoniAff` - comprueba si el afecto actual es cariñoso (o es menor/mayor)
+* `mas_isMoniEnamored` - comprueba si el afecto actual es enamorado (o es menor/mayor)
+* `mas_isMoniLove` - comprueba si el afecto actual es amor (o es menor/mayor)
+* `mas_isMoniGSad` - comprueba si el grupo de afecto actual está triste (o es menor/mayor)
+* `mas_isMoniGNormal` - comprueba si el grupo de afecto actual es normal (o es menor/mayor)
+* `mas_isMoniGHappy` - comprueba si el grupo de afecto actual es feliz (o es menor/mayor)
+* `mas_updateAffectionExp` - establece los estados de afecto al valor correcto y ejecuta los puntos de programación cuando es apropiado
 * `mas_gainAffection` - increases affection
 * `mas_loseAffection` - decreases affection
-* `mas_setAffection` - sets affection to a value
+* `mas_setAffection` - establece el afecto a un valor determinado
 * `mas_checkAffection` - pushes an appropriate event based on affection level
 * `mas_setApologyReason` - enables an apology
-* `_mas_getAffection` - gets raw affection value
-* `_mas_getBadExp` - gets bad aff exp setting
-* `_mas_getGoodExp` - gets good aff exp setting
+* `_mas_getAffection` - obtiene el valor bruto de afecto
+* `_mas_getBadExp` - obtiene la configuración de experiencia negativa de afecto
+* `_mas_getGoodExp` - obtiene la configuración de experiencia positiva de afecto
 * `_mas_getTodayExp` - gest today aff exp setting
 
 # 21
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites_json` (`zz_spritejsons`)
-Initializes key sprite json related constants
+Inicializa constantes clave relacionadas con el archivo JSON de sprites.
 
 ### 📥 Importaciones
 * `json` 
@@ -1918,30 +1918,30 @@ Initializes key sprite json related constants
 * `mas_utils`
 
 ### 🏷️ Constantes
-* `SP_ACS` - sprite type for ACS
-* `SP_HAIR` - sprite type for hair
-* `SP_CLOTHES` - sprite type for clothes
-* `SP_CONSTS` - tuple of all spriet types
-* `SP_STR` - sprite type to string name mapping (for debug use)
+* `SP_ACS` - tipo de sprite para ACS (accesorios)
+* `SP_HAIR` - tipo de sprite para peinado (hair)
+* `SP_CLOTHES` - tipo de sprite para ropa (clothes)
+* `SP_CONSTS` - tupla de todos los tipos de sprites
+* `SP_STR` - mapeo de tipo de sprite a nombre de cadena (para uso de depuración)
 * `SP_UF_STR` - sprite type user friendly string name mapping
-* `SP_PP` - sprite type to prog point format
-* `SP_RL` - sprite type to reaction label format
+* `SP_PP` - mapeo de tipo de sprite a formato de punto de programación
+* `SP_RL` - mapeo de tipo de sprite a formato de etiqueta de reacción
 
 ### 💾 Variables
-* `giftname_map` - maps giftnames to sprite type and name
-* `namegift_map` - maps sprite type and name to giftname
+* `giftname_map` - asocia nombres de regalos con su tipo de sprite y nombre
+* `namegift_map` - asocia tipo de sprite y nombre con el nombre del regalo
 
 # 100
 [volver arriba ⬆️](#quicklinks)
 
 ## global (screens)
-sets up the appropriate layout vars for ui text
+Configura las variables de diseño adecuadas para el texto de la interfaz de usuario.
 
 ## global (zz_calendar)
-declars a function for adjusting the conditional of the start date `Event`
+Declara una función para ajustar la condición del `Event` de la fecha de inicio.
 
 ### ⚙️ Funciones
-* `mas_chgCalEVul` - literally just changes conditional for the state date `Event`
+* `mas_chgCalEVul` - literalmente solo cambia la condición para el `Event` de la fecha de estado
 
 # 189
 [volver arriba ⬆️](#quicklinks)
@@ -1957,13 +1957,13 @@ json parsing functions
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_sprites_json` (`zz_spritejsons`)
-Checks for JSON sprites and adds them
+Comprueba los sprites JSON y los añade.
 
 # 200
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_dockstat` (`zz_dockingstation`)
-Declares Monika's dockingstation function
+Declares la función dockingstation de Monika.
 
 ### 📥 Importaciones
 * `store`
@@ -1982,12 +1982,12 @@ Declares Monika's dockingstation function
 * `findMonika` - finds Monika's character file
 * `init_findMonka` - find Monika, init version
 * `parseMoniData` - parses monika character file data into components
-* `selectReturnHomeGreeting` - picks an appropriate greeting if we are returning monika to characters folder
+* `selectReturnHomeGreeting` - elige un saludo adecuado si estamos devolviendo a Monika a la carpeta characters
 * `diffCheckTimes` - returns a timedelta difference between last checkin/checkout times
-* `packageCheck` - more generic package checking function that can do either `signForPackage` and `createPackageSlip`
-* `checkinMonika` - checks Monika into the docking station
-* `checkoutMonika` - checks Monika out of the docking station
-* `getCheckTimes` - gets a corresponding checkin/checkout time for a given checksum
+* `packageCheck` - función de comprobación de paquetes más genérica que puede realizar `signForPackage` o `createPackageSlip`
+* `checkinMonika` - ingresa (check-in) a Monika en la docking station
+* `checkoutMonika` - retira (check-out) a Monika de la docking station
+* `getCheckTimes` - obtiene el tiempo de ingreso/retiro correspondiente para una suma de comprobación dada
 
 ## `mas_selspr` (`zz_selector`)
 Loads selectable data.
@@ -1996,17 +1996,17 @@ Loads selectable data.
 [volver arriba ⬆️](#quicklinks)
 
 ## `mas_dockstat` (`zz_dockingstation`)
-Declares async promises.
+Declara promesas asíncronas.
 
 ### 📥 Importaciones
 * `mas_threading`
 
 ### 💾 Variables
-* `monikagen_promise` - `MASAsyncWrapper` object for generation Monika
-* `monikafind_promise` - `MASAsyncWrapper` object for finding Monika
+* `monikagen_promise` - objeto `MASAsyncWrapper` para la generación de Monika
+* `monikafind_promise` - objeto `MASAsyncWrapper` para la búsqueda de Monika
 
 ### ⚙️ Funciones
-* `abortGenPromise` - specifically aborts the generation promise in case we aborted it.
+* `abortGenPromise` - aborta específicamente la promesa de generación en caso de que la hayamos cancelado.
 
 # 500
 [volver arriba ⬆️](#quicklinks)
@@ -2017,7 +2017,7 @@ All images are built at this init level.
 [volver arriba ⬆️](#quicklinks)
 
 ## global (zz_overlays)
-Declares overlay-related functions
+Declara funciones relacionadas con superposiciones (overlays).
 
 ### ⚙️ Funciones
 * `mas_OVLDropShield` - enables all overlay screens
@@ -2029,15 +2029,15 @@ Declares overlay-related functions
 [volver arriba ⬆️](#quicklinks)
 
 ## mas_piano_keys (zz_pianokeys)
-Holds the functions for adding JSON songs to piano
+Contiene las funciones para añadir canciones JSON al piano.
 
 ### 📥 Importaciones
 * `json`
 
 ### ⚙️ Funciones
-* `addSong` - adds a song to the `PianoNoteMatchList` database
-* `addCustomSongs` - parses the custom song folder for songs and adds them to the `PianoNoteMatchList` database
-* `addStockSongs` - adds a preset list of songs to the `PianoNoteMatchList` database
+* `addSong` - añade una canción a la base de datos `PianoNoteMatchList`
+* `addCustomSongs` - analiza la carpeta de canciones personalizadas y las añade a la base de datos `PianoNoteMatchList`
+* `addStockSongs` - añade una lista predefinida de canciones a la base de datos `PianoNoteMatchList`
 
 # 800
 [volver arriba ⬆️](#quicklinks)
@@ -2046,56 +2046,56 @@ Holds the functions for adding JSON songs to piano
 background changing functions
 
 ## `mas_piano_keys` (`zz_pianokeys`)
-Adds the stock and custom songs to the `PianoNoteMatchList` database. Also declares a function for generating the piano song menu.
+Añade las canciones predeterminadas y personalizadas a la base de datos `PianoNoteMatchList`. También declara una función para generar el menú de canciones de piano.
 
 ### ⚙️ Funciones
-* `getSongChoices` - generates a list of tuples for the piano song selection menu
+* `getSongChoices` - genera una lista de tuplas para el menú de selección de canciones de piano
 
 ## global (`zz_reactions`)
-Deletes files of reactions that failed to be deleted.
+Elimina archivos de reacciones que no pudieron ser eliminados.
 
 ## global (`zz_weather`)
-Global weather functions, as well as setting the initial weather
+Funciones climáticas globales, así como la configuración del clima inicial.
 
 ### ⚙️ Funciones
-* `mas_setWeather` - sets the weather without calling exit programming points
-* `mas_changeWeather` - sets the weather calling both entry and exit programming points
+* `mas_setWeather` - establece el clima sin llamar a los puntos de programación de salida
+* `mas_changeWeather` - establece el clima llamando tanto a los puntos de programación de entrada como de salida
 
 # 810
 [volver arriba ⬆️](#quicklinks)
 
 ## global (zz_pianokeys)
-Creates the piano displayable
+Crea el visualizable de piano.
 
 ### 📥 Importaciones
 * `mas_piano_keys`
 
 ### 🧩 Clases
-* `PianoDisplayable` - displayable that runs the piano
+* `PianoDisplayable` - visualizable que ejecuta el minijuego de piano
 
 ### ⚙️ Funciones
-* `pnmlLoadTuples` - loads `PianoNoteMatchList` data from `persistent` into corresponding objects in the `PianoNoteMatchList` database
-* `pnmlSaveTuples` - saves `PianoNoteMatchList` data into `persistent` from corresponding objects in the `PianoNoteMatchList` database
+* `pnmlLoadTuples` - carga datos de `PianoNoteMatchList` desde el `persistent` en los objetos correspondientes de la base de datos
+* `pnmlSaveTuples` - guarda datos de `PianoNoteMatchList` en `persistent` desde los objetos correspondientes de la base de datos
 
 # 899
 [volver arriba ⬆️](#quicklinks)
 
 ## global (chess)
-inits the chess quiplist
+Inicializa la lista de diálogos rápidos de ajedrez.
 
 # 900
 [volver arriba ⬆️](#quicklinks)
 
-In general, all DelayedAction constructor functions are built here.
+En general, todas las funciones constructoras de DelayedAction se crean aquí.
 
 ## global (screens)
-Inits the quit messages for layout
+Inicializa los mensajes de salida para el diseño.
 
 # 970
 [volver arriba ⬆️](#quicklinks)
 
 ## global (script-ch30)
-Checks for:
+Comprueba si:
 * monika's file
 * file reactions
 * bday stuff
@@ -2108,23 +2108,23 @@ Checks for:
 [volver arriba ⬆️](#quicklinks)
 
 ## mas_delact (event-handler)
-Sets up the DelayedAction map 
+Configura el mapa de DelayedAction. 
 
 ### 🏷️ Constantes
-* `MAP` - Maps DelayedAction IDs to constructor functions
+* `MAP` - asocia IDs de DelayedAction con funciones constructoras
 
 ### ⚙️ Funciones
-* `loadDelayedActionMap` - generates the runtime map of DelayedActions from `persistent`
-* `saveDelayedActionMap` - saves the runtime map of DelayedActions to `persistent`
+* `loadDelayedActionMap` - genera el mapa de DelayedActions en tiempo de ejecución a partir de `persistent`
+* `saveDelayedActionMap` - guarda el mapa de DelayedActions en tiempo de ejecución en `persistent`
 
 # 995
 [volver arriba ⬆️](#quicklinks)
 
 ## global (event-handler)
-Runs DelayedActions at the init stage
+Ejecuta las DelayedActions en la etapa de init.
 
 # 999
 [volver arriba ⬆️](#quicklinks)
 
 ## global (updates)
-Runs the late update scripts
+Ejecuta los scripts de actualización tardía.

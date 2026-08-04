@@ -3,10 +3,10 @@
 > [!NOTE]
 > Si has sido dirigido a esta página, significa que un desarrollador o colaborador oficial necesita algún archivo para poder investigar y solucionar un problema de tu instalación. A continuación encontrarás las instrucciones para acceder a cada uno. 🕵️
 
-## 📁 Términos
+# 📁 Términos
 * **Instalación de MAS (<MAS Install>):** Directorio donde tienes instalados DDLC y el mod de MAS. El archivo ejecutable `DDLC.exe` se encuentra en esta ubicación.
 
-# 📂 Lista de archivos
+## 📂 Lista de archivos
 * [aff_log (Registro de afecto)](#-aff_log)
 * [ev_dump (Resumen de eventos)](#-ev_dump)
 * [mas_log (Registro general)](#-mas_log)
@@ -17,7 +17,7 @@
 * [mfgen (Registro de salida)](#-mfgen)
 * [mfread (Registro de regreso)](#-mfread)
 
-# 📈 `aff_log`
+## 📈 `aff_log`
 
 Este archivo contiene un registro detallado de cuándo se gana o pierde afecto con Monika. También funciona como registro del inicio de cada sesión de juego. 💖
 
@@ -27,7 +27,7 @@ Este archivo contiene un registro detallado de cuándo se gana o pierde afecto c
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 📊 `ev_dump`
+## 📊 `ev_dump`
 
 Este archivo contiene la duración de la sesión, datos resumidos sobre los temas de conversación tratados y estadísticas de temas menores.
 
@@ -44,7 +44,7 @@ Si estás utilizando una versión normal, deberás seguir estos pasos para gener
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 📝 `mas_log`
+## 📝 `mas_log`
 
 Este archivo contiene mensajes generales del sistema de juego y la depuración del mod de MAS. ⚙️
 
@@ -54,7 +54,7 @@ Este archivo contiene mensajes generales del sistema de juego y la depuración d
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 🔌 `submod_log`
+## 🔌 `submod_log`
 
 Este archivo contiene mensajes de depuración de los submods que tengas instalados en el juego. También reporta qué submods están instalados y registrados, junto a sus números de versión. 🔌
 
@@ -63,7 +63,7 @@ Este archivo contiene mensajes de depuración de los submods que tengas instalad
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 💾 `persistent`
+## 💾 `persistent`
 
 > [!IMPORTANT]
 > **El archivo persistent contiene todos los datos guardados de tu partida en MAS. Es extremadamente importante.**
@@ -73,7 +73,7 @@ Este archivo contiene mensajes de depuración de los submods que tengas instalad
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 🎹 `pnm`
+## 🎹 `pnm`
 
 Este archivo registra las advertencias y mensajes de error al cargar canciones de piano personalizadas en el minijuego. 🎹
 
@@ -82,7 +82,7 @@ Este archivo registra las advertencias y mensajes de error al cargar canciones d
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 👘 `spj`
+## 👘 `spj`
 
 Este archivo registra mensajes y errores encontrados al analizar y cargar paquetes de sprites (*spritepacks*). 🎗️
 
@@ -91,7 +91,7 @@ Este archivo registra mensajes y errores encontrados al analizar y cargar paquet
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 📥 `mfgen`
+## 📥 `mfgen`
 
 Este archivo contiene mensajes del sistema generados cuando Monika se convierte a sí misma en un archivo para que te la lleves de viaje. 📁
 
@@ -100,7 +100,7 @@ Este archivo contiene mensajes del sistema generados cuando Monika se convierte 
 
 [Volver arriba ⬆️](#lista-de-archivos)
 
-# 📤 `mfread`
+## 📤 `mfread`
 
 Este archivo contiene mensajes del sistema generados cuando devuelves el archivo de Monika a la carpeta para reanudar el juego. 🚪
 

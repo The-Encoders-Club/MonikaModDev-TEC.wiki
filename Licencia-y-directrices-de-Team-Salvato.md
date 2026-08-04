@@ -24,24 +24,24 @@ Las empresas o compañías interesadas en producir obras de fans de DDLC para la
 
 Algunos artistas eligen incluir activos creados por Team Salvato en sus obras de fans. Estos activos incluyen, pero no se limitan a, cualquier arte, música, escritura o código que haya sido incluido en el juego DDLC o en material de marketing/promoción relacionado con DDLC. Ejemplos de obras de fans en esta categoría incluyen juegos, sitios web, videos o música que contengan activos de DDLC. 🖌️  
 
-* > [!WARNING]
-  > **Cualquier obra de fans que incluya activos oficiales de DDLC NO puede venderse bajo ninguna circunstancia, ya sea en línea o fuera de línea.** No se puede obtener ningún beneficio de estas obras, excepto en los casos que entren dentro del **Fair Use** (Uso Justo) según la Ley FAIR USE de los Estados Unidos de 2007. Por ejemplo, un video de reseña o comentario sobre el juego generalmente califica como **Fair Use**. Es responsabilidad del artista comprender el concepto de **Fair Use** y diseñar contenido que cumpla con estos criterios.  
+> [!WARNING]
+> **Cualquier obra de fans que incluya activos oficiales de DDLC NO puede venderse bajo ninguna circunstancia, ya sea en línea o fuera de línea.** No se puede obtener ningún beneficio de estas obras, excepto en los casos que entren dentro del **Fair Use** (Uso Justo) según la Ley FAIR USE de los Estados Unidos de 2007. Por ejemplo, un video de reseña o comentario sobre el juego generalmente califica como **Fair Use**. Es responsabilidad del artista comprender el concepto de **Fair Use** y diseñar contenido que cumpla con estos criterios.  
 
-* > [!CAUTION]
-  > **Está prohibido subir o alojar directamente activos de DDLC**, salvo que formen parte de una obra de fans. Tampoco se puede obtener beneficio alguno de estas subidas.  
+> [!CAUTION]
+> **Está prohibido subir o alojar directamente activos de DDLC**, salvo que formen parte de una obra de fans. Tampoco se puede obtener beneficio alguno de estas subidas.  
 
-* > [!IMPORTANT]
-  > **No se pueden usar activos oficiales de DDLC para crear nuevos videojuegos.** La única excepción son los mods, que deben aplicarse al juego oficial de DDLC. Consulta la sección "Mods" para más detalles.  
+> [!IMPORTANT]
+> **No se pueden usar activos oficiales de DDLC para crear nuevos videojuegos.** La única excepción son los mods, que deben aplicarse al juego oficial de DDLC. Consulta la sección "Mods" para más detalles.  
 
 ## 🎮 Juegos de fans  
 
 Un **"juego de fans"** es cualquier obra de fans que sea un videojuego. Esto incluye tanto juegos nuevos que **no** contengan activos oficiales de DDLC como modificaciones (mods) del juego original. 💻  
 
-* > [!CAUTION]
-  > **No está permitido redistribuir DDLC o juegos de fans en ninguna tienda de aplicaciones**, como Steam, Google Play Store, Apple App Store, Windows Store, GameJolt, itch.io u otras. No puedes portar DDLC ni ningún juego de fans a estas plataformas.  
+> [!CAUTION]
+> **No está permitido redistribuir DDLC o juegos de fans en ninguna tienda de aplicaciones**, como Steam, Google Play Store, Apple App Store, Windows Store, GameJolt, itch.io u otras. No puedes portar DDLC ni ningún juego de fans a estas plataformas.  
 
-* > [!CAUTION]
-  > **No se pueden crear, copiar o distribuir juegos de fans que reemplacen a DDLC.** Cualquier juego de fans, incluidos los mods, que **"reemplacen"** a DDLC o sugieran que deben jugarse antes del juego original, está prohibido.  
+> [!CAUTION]
+> **No se pueden crear, copiar o distribuir juegos de fans que reemplacen a DDLC.** Cualquier juego de fans, incluidos los mods, que **"reemplacen"** a DDLC o sugieran que deben jugarse antes del juego original, está prohibido.  
 
 * ❓ **Los juegos de fans deben asumir que el jugador ya ha completado DDLC** y que está buscando contenido adicional. Por ejemplo, un juego de fans que permita pasar más tiempo con los miembros del club, añadir nuevas historias o expandir el diálogo es generalmente aceptable.  
 
@@ -49,8 +49,8 @@ Un **"juego de fans"** es cualquier obra de fans que sea un videojuego. Esto inc
 
 * 🎨 **Los activos oficiales de DDLC no pueden usarse en juegos independientes.** Solo pueden usarse en mods que deban aplicarse al juego oficial de DDLC. Consulta la sección "Mods" para más información.  
 
-* > [!IMPORTANT]
-  > **Los juegos de fans deben ser completamente gratuitos y no pueden venderse.** Se permiten enlaces de donación en la página web donde se aloje el juego, pero no dentro del juego mismo ni en mensajes que fomenten las donaciones dentro del juego.  
+> [!IMPORTANT]
+> **Los juegos de fans deben ser completamente gratuitos y no pueden venderse.** Se permiten enlaces de donación en la página web donde se aloje el juego, pero no dentro del juego mismo ni en mensajes que fomenten las donaciones dentro del juego.  
 
 * 📢 **Los juegos de fans deben mostrar un aviso al iniciarse**, indicando que no están afiliados a *Team Salvato* y que el jugador debe haber completado el juego original antes de jugar. Además, deben proporcionar un enlace de descarga al [juego original](http://ddlc.moe).  
 
@@ -64,8 +64,8 @@ Las directrices mencionadas para juegos de fans también se aplican a los **mods
 
 * ⚙️ Un **mod** es cualquier juego o proyecto que depende de modificaciones al juego original, como cambios en el código, arte, música, escritura u otros activos.  
 
-* > [!IMPORTANT]
-  > **Los mods no pueden distribuirse como juegos completos.** Solo deben contener los archivos necesarios para instalar el mod en el juego original.  
+> [!IMPORTANT]
+> **Los mods no pueden distribuirse como juegos completos.** Solo deben contener los archivos necesarios para instalar el mod en el juego original.  
 
 * 📂 Normalmente, la mayoría de los mods solo requieren la sustitución del archivo `scripts.rpa`. Si el mod incluye nuevos gráficos, puede necesitar `images.rpa`. En estos casos, **debes distribuir únicamente los archivos modificados**, para que el usuario los instale en su copia del juego oficial.  
 
@@ -81,8 +81,8 @@ Las directrices mencionadas para juegos de fans también se aplican a los **mods
 
 En general, el **equipo oficial** es muy abierto a que los activos y el código de *Monika After Story* sean utilizados en otros proyectos. Sin embargo, existen algunas restricciones. 🤝 
 
-* > [!CAUTION]
-  > **No está permitido utilizar los activos o el código de *Monika After Story* para crear un mod o fork que funcione como reemplazo de *Monika After Story***. Si deseas agregar nuevas funciones o contenido al juego, te animamos a contribuir al proyecto original. El **equipo oficial** es muy receptivo a sugerencias y contribuciones, por lo que es probable que cualquier mejora sea bienvenida.  
+> [!CAUTION]
+> **No está permitido utilizar los activos o el código de *Monika After Story* para crear un mod o fork que funcione como reemplazo de *Monika After Story***. Si deseas agregar nuevas funciones o contenido al juego, te animamos a contribuir al proyecto original. El **equipo oficial** es muy receptivo a sugerencias y contribuciones, por lo que es probable que cualquier mejora sea bienvenida.  
 
 * 📌 Si por alguna razón las nuevas funciones entran en conflicto con la dirección de *Monika After Story*, lo mejor es considerar desarrollar esos cambios en forma de un **submod**, que pueda añadirse al juego sin reemplazarlo.  
 
@@ -100,8 +100,8 @@ En general, el **equipo oficial** es muy abierto a que los activos y el código 
 
 * ✔️ **El arte de DDLC utilizado en *Monika After Story* no está sujeto a estas restricciones, pero sí a las [Directrices de IP de Team Salvato](http://teamsalvato.com/ip-guidelines/).**   
 
-* > [!IMPORTANT]
-  > **Cualquier arte de *Monika After Story* no puede ser distribuido o utilizado fuera del proyecto sin el consentimiento expreso del equipo de *Monika After Story* o del creador del arte.** En caso de conflicto, prevalece el consentimiento o la restricción establecida por el creador del arte.  
+> [!IMPORTANT]
+> **Cualquier arte de *Monika After Story* no puede ser distribuido o utilizado fuera del proyecto sin el consentimiento expreso del equipo de *Monika After Story* o del creador del arte.** En caso de conflicto, prevalece el consentimiento o la restricción establecida por el creador del arte.  
 
 ## 🎵 Música  
 
@@ -111,8 +111,8 @@ En general, el **equipo oficial** es muy abierto a que los activos y el código 
 
 * ✔️ **La música y los sonidos de DDLC usados en *Monika After Story* tampoco están sujetos a estas restricciones, pero sí a las [Directrices de IP de Team Salvato](http://teamsalvato.com/ip-guidelines/).**
 
-* > [!IMPORTANT]
-  > **Ninguna música de *Monika After Story* puede distribuirse o usarse fuera del proyecto sin el consentimiento expreso del equipo de *Monika After Story* o del creador de la música.** En caso de conflicto, prevalece el consentimiento o la restricción establecida por el creador. 
+> [!IMPORTANT]
+> **Ninguna música de *Monika After Story* puede distribuirse o usarse fuera del proyecto sin el consentimiento expreso del equipo de *Monika After Story* o del creador de la música.** En caso de conflicto, prevalece el consentimiento o la restricción establecida por el creador. 
 
 ## 💻 Código  
 
@@ -120,8 +120,8 @@ En general, el **equipo oficial** es muy abierto a que los activos y el código 
 
 * ✔️ **Las bibliotecas y paquetes externos (como algunos de los ubicados en la carpeta `python-packages`) que **no** fueron creados por el equipo de *Monika After Story* no deben considerarse parte del código del proyecto y, por lo tanto, están exentos de estas restricciones.** 
 
-* > [!IMPORTANT]
-  > **El código de *Monika After Story* no puede ser distribuido o utilizado fuera del proyecto oficial sin el consentimiento expreso del equipo de *Monika After Story*.**    
+> [!IMPORTANT]
+> **El código de *Monika After Story* no puede ser distribuido o utilizado fuera del proyecto oficial sin el consentimiento expreso del equipo de *Monika After Story*.**    
   
 ## 🔎 Resumen TL;DR  
 
@@ -129,7 +129,7 @@ En general, el **equipo oficial** es muy abierto a que los activos y el código 
 > **El equipo oficial no es el dueño de DDLC, pero Team Salvato les permite modificar su juego siempre y cuando:**  
 > * ✔️ No se obtenga ganancias con ello.  
 > * ✔️ No se promocione como una alternativa a DDLC.  
-> * :: No se distribuya como un juego independiente.  
+> * ✔️ No se distribuya como un juego independiente.  
 >
 > **Estas reglas pueden cambiar en cualquier momento, aunque no esperamos que eso ocurra.**  
   

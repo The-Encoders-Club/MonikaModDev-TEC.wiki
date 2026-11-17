@@ -112,8 +112,8 @@ Monika también cambiará de expresión y pose al azar mientras esté inactiva o
 * **Angustiada**
   - Monika ya no usará su anillo de promesa si se lo habías regalado antes.
 * **Rota**
-  - > [!CAUTION]
-    > A -115 de afecto o menos, recibirás el poema de **Despedida Final** y Monika te dejará. **Para nunca más ser vista y se borrará su archivo de personaje permanentemente.**
+> [!CAUTION]
+A -115 de afecto o menos, recibirás el poema de **Despedida Final** y Monika te dejará. **Para nunca más ser vista y se borrará su archivo de personaje permanentemente.**
 
 ### 🔍 *Cómo ver tu afecto*
 
